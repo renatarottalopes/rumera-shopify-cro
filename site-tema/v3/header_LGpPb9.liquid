@@ -1,0 +1,139 @@
+<script>window.requestIdleCallback=window.requestIdleCallback||function(c){return setTimeout(function(){c({didTimeout:false,timeRemaining:function(){return 0}})},1)};window.cancelIdleCallback=window.cancelIdleCallback||function(i){clearTimeout(i)};</script>
+{%- unless request.design_mode -%}<script>(function(){var done=false;function load(){if(done)return;done=true;(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zcke95dwu3");window.clarity('consent');}
+function ok(){try{return window.Shopify&&Shopify.customerPrivacy&&Shopify.customerPrivacy.analyticsProcessingAllowed()}catch(e){return false}}
+document.addEventListener('visitorConsentCollected',function(e){if(e.detail&&e.detail.analyticsAllowed)load();});
+function init(){if(window.Shopify&&Shopify.loadFeatures){Shopify.loadFeatures([{name:'consent-tracking-api',version:'0.1'}],function(err){if(!err&&ok())load();});}}
+if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',init)}else{init()}})();</script>{%- endunless -%}
+{%- if template.name == 'index' -%}<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"{{ shop.url }}/#org","name":"Rumera","url":"{{ shop.url }}","logo":"{{ settings.logo | image_url: width: 600 | prepend: 'https:' }}","description":"Consultoria de marca e conversão exclusiva para lojas Shopify.","areaServed":"BR","knowsAbout":["Shopify","CRO","Google Analytics 4","Microsoft Clarity","SEO","Branding"]},{"@type":"WebSite","@id":"{{ shop.url }}/#site","url":"{{ shop.url }}","name":"Rumera","inLanguage":"{{ request.locale.iso_code }}","publisher":{"@id":"{{ shop.url }}/#org"}}]}</script>{%- endif -%}
+{%- unless page_image -%}{%- assign rx_og = 'rumera-og.jpg' | file_url -%}<meta property="og:image" content="https:{{ rx_og | remove: 'https:' }}"><meta property="og:image:secure_url" content="https:{{ rx_og | remove: 'https:' }}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="628"><meta name="twitter:image" content="https:{{ rx_og | remove: 'https:' }}">{%- endunless -%}
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap"></noscript>
+<style>
+:root{--rx-f:#0E3B2E;--rx-f2:#082A20;--rx-g:#8EB648;--rx-gl:#B9DA7E;--rx-gd:#4E7322;--rx-s:#D9E1CE;--rx-s2:#EBF0E3;--rx-w:#F7F6F1;--rx-m:#55665C;--rx-ln:rgba(14,59,46,.12);--rx-lnd:rgba(217,225,206,.16);--rx-r:24px;--rx-e:cubic-bezier(.2,.7,.2,1);--rx-hd:84px}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{background:var(--rx-w)}
+main:not(:has(.rx-page)){padding-top:104px}
+.rx,.rx-hd,.rx-ft,.rx-bar{font-family:Inter,system-ui,-apple-system,sans-serif;color:var(--rx-f);-webkit-font-smoothing:antialiased;font-size:16px;line-height:1.55}
+.rx *,.rx-hd *,.rx-ft *,.rx-bar *{box-sizing:border-box}
+.rx h1,.rx h2,.rx h3,.rx-ft h2{font-family:"Inter Tight",Inter,sans-serif;font-weight:700;letter-spacing:-.035em;line-height:1;margin:0;text-wrap:balance;color:inherit}
+.rx p{margin:0}
+.rx a{color:inherit}
+.rx-w{width:100%;max-width:1240px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left));padding-right:max(20px,env(safe-area-inset-right))}
+.rx-sec{padding-block:clamp(72px,10vw,128px)}
+.rx-dark{background:var(--rx-f);color:var(--rx-w)}
+.rx-k{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;letter-spacing:.02em;color:var(--rx-gd);margin-bottom:18px}
+.rx-k:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--rx-g);box-shadow:0 0 0 4px rgba(142,182,72,.22)}
+.rx-dark .rx-k{color:var(--rx-gl)}
+.rx-h2{font-size:clamp(36px,5.6vw,72px)}
+.rx-lead{font-size:clamp(17px,1.5vw,20px);line-height:1.55;color:var(--rx-m);max-width:620px;margin-top:20px!important}
+.rx-dark .rx-lead{color:var(--rx-s)}
+.rx-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none!important;border:1px solid transparent;cursor:pointer;transition:transform .25s var(--rx-e),background .25s,box-shadow .25s,color .25s;white-space:nowrap;font-family:inherit}
+.rx-btn:hover{transform:translateY(-2px)}
+.rx-btn:focus-visible,.rx a:focus-visible,.rx-hd a:focus-visible,.rx summary:focus-visible{outline:2px solid var(--rx-g);outline-offset:3px}
+.rx-btn-dark{background:var(--rx-f);color:var(--rx-w)!important}
+.rx-btn-dark:hover{box-shadow:0 10px 30px -10px rgba(14,59,46,.6)}
+.rx-btn-lime{background:var(--rx-g);color:var(--rx-f)!important}
+.rx-btn-lime:hover{background:var(--rx-gl);box-shadow:0 10px 30px -10px rgba(142,182,72,.7)}
+.rx-btn-ghost{border-color:var(--rx-ln);color:var(--rx-f)!important;background:rgba(255,255,255,.4)}
+.rx-dark .rx-btn-ghost{border-color:var(--rx-lnd);color:var(--rx-w)!important;background:rgba(255,255,255,.04)}
+.rx-btn .rx-ar{transition:transform .25s var(--rx-e)}
+.rx-btn:hover .rx-ar{transform:translateX(3px)}
+.rx-chip{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;padding:6px 12px;border-radius:999px;background:var(--rx-s2);color:var(--rx-f)}
+.rx-js [data-rx]{opacity:0;transform:translateY(28px);transition:opacity .9s var(--rx-e),transform .9s var(--rx-e)}
+.rx-js [data-rx].in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rx-js [data-rx]{opacity:1;transform:none;transition:none}*{animation:none!important;scroll-behavior:auto!important}}
+.rx-skip{position:absolute;left:-9999px;top:8px;z-index:100;background:var(--rx-f);color:var(--rx-w);padding:10px 16px;border-radius:999px}
+.rx-skip:focus{left:12px}
+.rx-hd{position:fixed;top:12px;left:0;right:0;z-index:50;padding-left:max(12px,env(safe-area-inset-left));padding-right:max(12px,env(safe-area-inset-right));pointer-events:none}
+.rx-hd-in{pointer-events:auto;max-width:1180px;margin:0 auto;display:flex;align-items:center;gap:16px;height:64px;padding:0 8px 0 20px;border-radius:999px;background:rgba(247,246,241,.74);backdrop-filter:blur(18px) saturate(1.5);-webkit-backdrop-filter:blur(18px) saturate(1.5);border:1px solid rgba(255,255,255,.55);box-shadow:0 1px 0 rgba(14,59,46,.04),0 12px 40px -18px rgba(8,42,32,.45);transition:background .3s,box-shadow .3s}
+.rx-hd{transition:transform .35s cubic-bezier(.2,.7,.2,1)}.rx-hd.is-hidden{transform:translateY(calc(-100% - 16px))}@media (prefers-reduced-motion:reduce){.rx-hd{transition:none}}
+.rx-hd.is-scrolled .rx-hd-in{background:rgba(247,246,241,.92);box-shadow:0 12px 40px -14px rgba(8,42,32,.35)}
+.rx-logo{display:flex;align-items:center;flex:0 0 auto}
+.rx-logo img{height:34px;width:auto;display:block}
+.rx-nav{display:flex;gap:4px;margin:0 auto}
+.rx-nav a{font-size:15px;font-weight:500;color:var(--rx-f);text-decoration:none;padding:10px 14px;border-radius:999px;transition:background .2s}
+.rx-nav a:hover{background:rgba(14,59,46,.07)}
+.rx-hd-cta{display:flex;align-items:center;gap:8px;margin-left:auto}
+.rx-hd .rx-btn{min-height:46px;padding:0 20px}
+.rx-menu{display:none;position:relative}
+.rx-menu summary{list-style:none;width:46px;height:46px;border-radius:50%;display:grid;place-content:center;gap:5px;cursor:pointer;background:var(--rx-f)}
+.rx-menu summary::-webkit-details-marker{display:none}
+.rx-menu summary span{display:block;width:18px;height:2px;background:var(--rx-w);border-radius:2px;transition:transform .3s var(--rx-e)}
+.rx-menu[open] summary span:first-child{transform:translateY(3.5px) rotate(45deg)}
+.rx-menu[open] summary span:last-child{transform:translateY(-3.5px) rotate(-45deg)}
+.rx-menu-p{position:absolute;right:0;top:58px;width:min(320px,calc(100vw - 24px));background:var(--rx-w);border:1px solid var(--rx-ln);border-radius:24px;padding:10px;box-shadow:0 30px 60px -20px rgba(8,42,32,.4);display:grid;gap:2px}
+.rx-menu-p a{display:block;padding:14px 16px;border-radius:14px;font-weight:600;font-size:17px;color:var(--rx-f);text-decoration:none}
+.rx-menu-p a:hover{background:var(--rx-s2)}
+.rx-menu-p .rx-btn{margin-top:8px;width:100%}
+.rx-lang{display:flex;gap:2px;padding:3px;border-radius:999px;background:rgba(14,59,46,.07)}
+.rx-lang-f{margin:0;display:contents}
+.rx-lang button{font:inherit;font-size:13px;font-weight:700;letter-spacing:.04em;min-width:44px;height:40px;border:0;border-radius:999px;background:transparent;color:var(--rx-m);cursor:pointer}
+.rx-lang button[aria-current]{background:var(--rx-f);color:var(--rx-w)}
+.rx-lang button:focus-visible{outline:2px solid var(--rx-g);outline-offset:2px}
+@media(max-width:960px){.rx-hd-cta > .rx-lang{display:none}.rx-menu-p .rx-lang{justify-content:center;margin:4px 6px 8px}.rx-nav,.rx-hide-s{display:none}.rx-menu{display:block}}
+@media(max-width:420px){.rx-lang button{min-width:38px}.rx-logo img{height:28px}.rx-hd .rx-btn{padding:0 16px}}
+</style>
+<style>
+.rx-bot{border-radius:28px;background:radial-gradient(420px 260px at 90% 0%,rgba(142,182,72,.28),transparent 70%),var(--rx-f);color:var(--rx-w);padding:20px;box-shadow:0 40px 80px -40px rgba(8,42,32,.7)}
+.rx-bot-top{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.rx-bot-av{flex:none;width:44px;height:44px;border-radius:14px;background:var(--rx-g);display:grid;place-items:center}
+.rx-bot-av svg{width:24px;height:24px}
+.rx-bot-top b{display:block;font-family:"Inter Tight",Inter,sans-serif;font-size:17px;letter-spacing:-.01em}
+.rx-bot-top small{font-size:13px;color:var(--rx-s);display:flex;align-items:center;gap:6px}
+.rx-bot-top small i{width:8px;height:8px;border-radius:50%;background:var(--rx-g);box-shadow:0 0 0 3px rgba(142,182,72,.25)}
+.rx-bot-log{display:flex;flex-direction:column;gap:10px;height:clamp(260px,40vh,380px);overflow-y:auto;padding:4px 2px 12px;scroll-behavior:smooth}
+.rx-msg{max-width:88%;padding:12px 16px;border-radius:20px;line-height:1.5;font-size:15px;animation:rxIn .3s var(--rx-e)}
+.rx-msg p{margin:0}.rx-msg p+p{margin-top:8px}
+.rx-msg-bot{align-self:flex-start;background:var(--rx-w);color:var(--rx-f);border-bottom-left-radius:6px}
+.rx-msg-me{align-self:flex-end;background:var(--rx-g);color:var(--rx-f);font-weight:600;border-bottom-right-radius:6px}
+.rx-msg a{color:var(--rx-gd);font-weight:700}
+@keyframes rxIn{from{opacity:0;transform:translateY(8px)}}
+.rx-typing{display:inline-flex;gap:4px;padding:4px 0}
+.rx-typing i{width:6px;height:6px;border-radius:50%;background:var(--rx-f);opacity:.35;animation:rxDot 1s infinite}
+.rx-typing i:nth-child(2){animation-delay:.15s}.rx-typing i:nth-child(3){animation-delay:.3s}
+@keyframes rxDot{50%{opacity:1;transform:translateY(-3px)}}
+.rx-chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 12px;scrollbar-width:none}
+.rx-chips::-webkit-scrollbar{display:none}
+.rx-chip-b{flex:none;min-height:40px;padding:0 14px;border:1px solid var(--rx-lnd);border-radius:999px;background:rgba(255,255,255,.06);color:var(--rx-w);font:inherit;font-weight:600;font-size:13px;cursor:pointer;white-space:nowrap;transition:background .2s,border-color .2s}
+.rx-chip-b:hover{background:rgba(142,182,72,.2);border-color:var(--rx-g)}
+.rx-msg .rx-chip-b{margin:8px 6px 0 0;background:var(--rx-s2);color:var(--rx-f);border-color:transparent}
+.rx-bot-f{position:relative;display:flex;gap:8px;align-items:center;background:var(--rx-w);border-radius:999px;padding:6px 6px 6px 18px}
+.rx-bot-f:focus-within{outline:2px solid var(--rx-g);outline-offset:2px}
+.rx-bot-f input{flex:1;min-width:0;border:0;background:transparent;font:inherit;font-size:16px;color:var(--rx-f);min-height:40px;outline:none}
+.rx-bot-f input::-webkit-search-cancel-button{display:none}
+.rx-bot-send{flex:none;width:44px;height:44px;border:0;border-radius:50%;background:var(--rx-f);cursor:pointer;display:grid;place-items:center}
+.rx-bot-send svg{width:20px;height:20px;stroke:var(--rx-g);fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.rx-sug{position:absolute;left:0;right:0;bottom:calc(100% + 8px);background:var(--rx-w);border-radius:18px;box-shadow:0 20px 40px -10px rgba(0,0,0,.4);padding:6px;list-style:none;margin:0;z-index:5}
+.rx-sug button{display:block;width:100%;min-height:44px;padding:8px 12px;border:0;border-radius:12px;background:none;text-align:left;font:inherit;font-size:15px;color:var(--rx-f);cursor:pointer}
+.rx-sug button:hover,.rx-sug button:focus{background:var(--rx-s2);outline:none}
+.rx-allq{margin-top:14px;border:0!important}
+.rx-allq > summary{font-size:16px!important;padding:18px 0!important}
+.rx-js .rx-bot-mount:empty + .rx-allq{margin-top:0}
+@media (prefers-reduced-motion:reduce){.rx-msg,.rx-typing i{animation:none}}
+@media(max-width:640px){.rx-bot{padding:16px;border-radius:24px}.rx-msg{max-width:94%}}
+</style>
+{%- liquid
+  assign en = false
+  if request.locale.iso_code == 'en'
+    assign en = true
+  endif
+  assign rt = routes.root_url
+  if rt == '/'
+    assign rt = ''
+  endif
+-%}
+{%- capture rx_lang -%}<div class="rx-lang" role="group" aria-label="{% if en %}Language{% else %}Idioma{% endif %}">{%- for l in localization.available_languages -%}{%- form 'localization', class: 'rx-lang-f' -%}<input type="hidden" name="language_code" value="{{ l.iso_code }}"><button type="submit" lang="{{ l.iso_code }}"{% if l.iso_code == request.locale.iso_code %} aria-current="true"{% endif %}>{% if l.iso_code == 'en' %}EN{% else %}PT{% endif %}</button>{%- endform -%}{%- endfor -%}</div>{%- endcapture -%}
+<a class="rx-skip" href="#MainContent">{% if en %}Skip to content{% else %}Pular para o conteúdo{% endif %}</a>
+<header class="rx-hd" id="rx-hd"><div class="rx-hd-in">
+<a class="rx-logo" href="{{ routes.root_url }}" aria-label="{% if en %}Rumera, home{% else %}Rumera, página inicial{% endif %}">{% if settings.logo %}<img src="{{ settings.logo | image_url: width: 256 }}" alt="Rumera" width="128" height="34">{% else %}<strong>rumera</strong>{% endif %}</a>
+{%- if en -%}
+<nav class="rx-nav" aria-label="Main"><a href="{{ rt }}/#como">How it works</a><a href="{{ rt }}/#pacotes">Packages</a><a href="{{ rt }}/pages/case">Case</a><a href="{{ rt }}/#duvidas">FAQ</a></nav>
+<div class="rx-hd-cta">{% if localization.available_languages.size > 1 %}{{ rx_lang }}{% endif %}<a class="rx-btn rx-btn-ghost rx-hide-s" href="{{ rt }}/pages/contato#agenda">Book a call</a><a class="rx-btn rx-btn-dark" href="{{ rt }}/#pacotes">See packages</a>
+<details class="rx-menu"><summary aria-label="Open menu"><span></span><span></span></summary><nav class="rx-menu-p" aria-label="Menu">{% if localization.available_languages.size > 1 %}{{ rx_lang }}{% endif %}<a href="{{ rt }}/#como">How it works</a><a href="{{ rt }}/#pacotes">Packages and pricing</a><a href="{{ rt }}/pages/case">See a case</a><a href="{{ rt }}/#duvidas">FAQ</a><a href="{{ rt }}/pages/contato">Contact</a><a class="rx-btn rx-btn-lime" href="{{ rt }}/#raiox">Get a free X-ray</a></nav></details></div>
+{%- else -%}
+<nav class="rx-nav" aria-label="Principal"><a href="{{ rt }}/#como">Como funciona</a><a href="{{ rt }}/#pacotes">Pacotes</a><a href="{{ rt }}/pages/case">Case</a><a href="{{ rt }}/#duvidas">Dúvidas</a></nav>
+<div class="rx-hd-cta">{% if localization.available_languages.size > 1 %}{{ rx_lang }}{% endif %}<a class="rx-btn rx-btn-ghost rx-hide-s" href="{{ rt }}/pages/contato">Conversar</a><a class="rx-btn rx-btn-dark" href="{{ rt }}/#pacotes">Ver pacotes</a>
+<details class="rx-menu"><summary aria-label="Abrir menu"><span></span><span></span></summary><nav class="rx-menu-p" aria-label="Menu">{% if localization.available_languages.size > 1 %}{{ rx_lang }}{% endif %}<a href="{{ rt }}/#como">Como funciona</a><a href="{{ rt }}/#pacotes">Pacotes e preços</a><a href="{{ rt }}/pages/case">Veja um case</a><a href="{{ rt }}/#duvidas">Dúvidas</a><a href="{{ rt }}/pages/contato">Contato</a><a class="rx-btn rx-btn-lime" href="{{ rt }}/#raiox">Pedir Raio-X grátis</a></nav></details></div>
+{%- endif -%}
+</div></header>
+<script>document.documentElement.classList.add('rx-js');(function(){var h=document.getElementById('rx-hd');var ly=window.scrollY,tk=false;function s(){var y=window.scrollY,m=h.querySelector('details[open]');h.classList.toggle('is-scrolled',y>24);if(m||y<120){h.classList.remove('is-hidden')}else if(y>ly+6){h.classList.add('is-hidden')}else if(y<ly-6){h.classList.remove('is-hidden')}ly=y;tk=false}s();window.addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(s)}},{passive:true});h.addEventListener('focusin',function(){h.classList.remove('is-hidden')});document.querySelectorAll('.rx-menu-p a').forEach(function(a){a.addEventListener('click',function(){a.closest('details').removeAttribute('open')})})})();</script>

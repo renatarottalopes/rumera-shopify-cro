@@ -1,0 +1,17 @@
+# OS
+.DS_Store
+*.webloc
+
+# Media — code-only repo
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.mp4
+*.mov
+*.pdf
+*.zip
+
+# Large inline base64 bundle
+imgs.js

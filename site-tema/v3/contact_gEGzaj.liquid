@@ -1,0 +1,93 @@
+{%- comment -%} Cole aqui o link do evento do Cal.com, ex.: rumera/30min {%- endcomment -%}
+{%- assign cal_link = 'rumera/30min' -%}
+<style>
+.rx-ct{padding-top:calc(var(--rx-hd) + 64px);padding-bottom:clamp(64px,8vw,112px);background:radial-gradient(700px 400px at 10% 0%,rgba(142,182,72,.18),transparent 70%),var(--rx-w)}
+.rx-ct-g{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:56px;align-items:start}
+.rx-ct h1{font-size:clamp(42px,6vw,80px);letter-spacing:-.045em;line-height:.96}
+.rx-opts{display:grid;gap:10px;margin-top:32px}
+.rx-opt{display:flex;gap:16px;align-items:center;padding:18px 20px;border-radius:20px;background:#fff;border:1px solid var(--rx-ln);text-decoration:none;color:var(--rx-f);cursor:pointer;transition:border-color .2s,transform .3s var(--rx-e),box-shadow .3s;font:inherit;text-align:left;width:100%}
+.rx-opt:hover{transform:translateX(4px)}
+.rx-opt.is-on{border-color:var(--rx-f);box-shadow:0 0 0 1px var(--rx-f)}
+.rx-opt i{flex:0 0 44px;height:44px;border-radius:14px;display:grid;place-items:center;background:var(--rx-s2);font-style:normal;font-size:20px}
+.rx-opt.is-on i{background:var(--rx-g)}
+.rx-opt b{display:block;font-family:"Inter Tight",Inter,sans-serif;font-size:19px;letter-spacing:-.02em}
+.rx-opt span{font-size:14px;color:var(--rx-m)}
+.rx-fm{border-radius:32px;background:var(--rx-f);color:var(--rx-w);padding:clamp(24px,4vw,44px);box-shadow:0 40px 80px -40px rgba(8,42,32,.7)}
+.rx-fm h2{font-size:clamp(28px,3vw,38px)}
+.rx-fm > p{color:var(--rx-s);margin-top:10px!important}
+.rx-f{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;margin-top:28px}
+.rx-f label{display:grid;gap:8px;font-size:14px;font-weight:600;color:var(--rx-s)}
+.rx-f .full{grid-column:1/-1}
+.rx-f input,.rx-f textarea,.rx-f select{font:inherit;font-size:16px;padding:14px 16px;border-radius:14px;border:1px solid var(--rx-lnd);background:rgba(255,255,255,.06);color:var(--rx-w);width:100%}
+.rx-f select option{color:var(--rx-f)}
+.rx-f input::placeholder,.rx-f textarea::placeholder{color:rgba(217,225,206,.5)}
+.rx-f input:focus,.rx-f textarea:focus,.rx-f select:focus{outline:2px solid var(--rx-g);outline-offset:0;background:rgba(255,255,255,.1)}
+.rx-f .rx-btn{grid-column:1/-1;min-height:56px;font-size:16px}
+.rx-msg{grid-column:1/-1;padding:16px 18px;border-radius:16px;font-weight:600}
+.rx-msg.ok{background:rgba(142,182,72,.2);border:1px solid rgba(142,182,72,.5)}
+.rx-msg.er{background:rgba(179,38,30,.18);border:1px solid rgba(255,138,128,.5)}
+.rx-fm small{display:block;margin-top:14px;color:rgba(217,225,206,.7);font-size:13px}
+.rx-cal{margin-top:24px;border-radius:20px;overflow:hidden;background:var(--rx-w);min-height:560px}
+.rx-cal[hidden],.rx-cal-alt[hidden],.rx-f[hidden]{display:none!important}
+.rx-cal-alt{display:inline-block;margin-top:14px;color:var(--rx-gl)!important;font-weight:600;font-size:14px;cursor:pointer;background:none;border:0;padding:0;font-family:inherit;text-decoration:underline}
+@media(max-width:900px){.rx-ct-g{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.rx-f{grid-template-columns:minmax(0,1fr)}}
+</style>
+{%- assign rt = routes.root_url -%}{%- if rt == '/' -%}{%- assign rt = '' -%}{%- endif -%}
+{%- if request.locale.iso_code == 'en' -%}
+<div class="rx rx-page" lang="en"><section class="rx-ct"><div class="rx-w rx-ct-g">
+<div data-rx><span class="rx-k">Contact</span><h1>Let's talk about your store.</h1><p class="rx-lead">Choose your path. We reply within 1 business day.</p>
+<div class="rx-opts">
+<button type="button" class="rx-opt" data-rk="Book a 30-minute call" data-mode="cal" id="rx-opt-cal"><i>◷</i><div><b>Book a call</b><span>30 minutes, free, before you decide.</span></div></button>
+<button type="button" class="rx-opt is-on" data-rk="Request an invoice (USD)" id="rx-opt-inv" data-default><i>$</i><div><b>Request an invoice</b><span>Pay in US dollars by card, PayPal or bank transfer.</span></div></button>
+<button type="button" class="rx-opt" data-rk="I have a question"><i>?</i><div><b>Ask a question</b><span>Anything about the packages.</span></div></button>
+</div></div>
+<div class="rx-fm" id="form" data-rx data-cal-t="Pick a time" data-cal-p="30 minutes, free, by video. The confirmation arrives in your email."><span id="agenda"></span><h2 id="rx-fm-t">Request an invoice</h2><p id="rx-fm-p">Tell us about your store. For an invoice, pick the package below and we send a secure invoice in US dollars (card, PayPal or bank transfer).</p>
+{%- form 'contact', class: 'rx-f' -%}
+{%- if form.posted_successfully? -%}<p class="rx-msg ok" role="status">Thanks! Rumera will get back to you within 1 business day.</p>{%- endif -%}
+{%- if form.errors -%}<p class="rx-msg er" role="alert">Please check the fields: {{ form.errors | default_errors }}</p>{%- endif -%}
+<input type="hidden" name="contact[Preferencia]" id="rk-pref" value="Request an invoice (USD)">
+<input type="hidden" name="contact[Idioma]" value="EN">
+<label>Your name<input type="text" name="contact[name]" autocomplete="name" required></label>
+<label>Email<input type="email" name="contact[email]" autocomplete="email" required></label>
+<label>Your store link<input type="text" inputmode="url" autocapitalize="off" autocorrect="off" spellcheck="false" name="contact[Loja]" placeholder="mystore.com"></label>
+<label>Package<select name="contact[Pacote]" id="rk-pk"><option value="Not sure yet">Not sure yet</option><option value="Store Diagnosis ($490)" data-k="diagnostico">Store Diagnosis · $490</option><option value="Conversion Package ($1,490)" data-k="conversao">Conversion Package · $1,490</option><option value="Brand Refresh Package ($1,490)" data-k="revitalizacao">Brand Refresh Package · $1,490</option><option value="Complete Package ($2,490)" data-k="completo">Complete Package · $2,490</option><option value="Ongoing Conversion ($490/month)" data-k="continua">Ongoing Conversion · $490/month</option></select></label>
+<label class="full">Message (optional)<textarea name="contact[body]" rows="4" placeholder="E.g.: my store gets traffic but converts poorly on mobile"></textarea></label>
+<button class="rx-btn rx-btn-lime" type="submit">Send <span class="rx-ar">→</span></button>
+{%- endform -%}
+{%- if cal_link != blank -%}<div class="rx-cal" id="rx-cal" hidden></div><button type="button" class="rx-cal-alt" id="rx-cal-alt" hidden>I'd rather send a message</button>{%- endif -%}
+<small>Your details are used only to reply to you.</small></div>
+</div></section></div>
+{%- else -%}
+<div class="rx rx-page"><section class="rx-ct"><div class="rx-w rx-ct-g">
+<div data-rx><span class="rx-k">Contato</span><h1>Vamos conversar sobre a sua loja?</h1><p class="rx-lead">Você escolhe o caminho. Respondemos em até 1 dia útil.</p>
+<div class="rx-opts">
+<a class="rx-opt" href="{{ rt }}/#pacotes"><i>→</i><div><b>Contratar agora</b><span>Escolha o pacote e pague com Pix ou cartão.</span></div></a>
+<button type="button" class="rx-opt is-on" data-rk="Quero que a Rumera me ligue" data-default><i>☎</i><div><b>Quero que me liguem</b><span>Deixe nome e WhatsApp. A gente liga.</span></div></button>
+<button type="button" class="rx-opt" data-rk="Quero marcar uma conversa de 30 minutos" data-mode="cal" id="rx-opt-cal"><i>◷</i><div><b>Marcar uma conversa</b><span>30 minutos, sem custo, antes de fechar.</span></div></button>
+<button type="button" class="rx-opt" data-rk="Tenho uma dúvida"><i>?</i><div><b>Tirar uma dúvida</b><span>Pergunte o que quiser sobre os pacotes.</span></div></button>
+</div></div>
+<div class="rx-fm" id="form" data-rx data-cal-t="Escolha um horário" data-cal-p="30 minutos, sem custo, por vídeo. A confirmação chega no seu e-mail."><span id="agenda"></span><h2 id="rx-fm-t">Quero que me liguem</h2><p id="rx-fm-p">Conte o básico da sua loja e o melhor jeito de falar com você.</p>
+{%- form 'contact', class: 'rx-f' -%}
+{%- if form.posted_successfully? -%}<p class="rx-msg ok" role="status">Recebemos seu contato. A Rumera fala com você em até 1 dia útil.</p>{%- endif -%}
+{%- if form.errors -%}<p class="rx-msg er" role="alert">Confira os campos: {{ form.errors | default_errors }}</p>{%- endif -%}
+<input type="hidden" name="contact[Preferencia]" id="rk-pref" value="Quero que a Rumera me ligue">
+<label>Seu nome<input type="text" name="contact[name]" autocomplete="name" required></label>
+<label>WhatsApp<input type="tel" name="contact[phone]" autocomplete="tel" placeholder="(11) 90000-0000" required></label>
+<label>E-mail<input type="email" name="contact[email]" autocomplete="email" required></label>
+<label>Link da sua loja<input type="text" inputmode="url" autocapitalize="off" autocorrect="off" spellcheck="false" name="contact[Loja]" placeholder="minhaloja.com.br"></label>
+<label class="full">Mensagem (opcional)<textarea name="contact[body]" rows="4" placeholder="Ex.: minha loja recebe visitas mas vende pouco no celular"></textarea></label>
+<button class="rx-btn rx-btn-lime" type="submit">Enviar contato <span class="rx-ar">→</span></button>
+{%- endform -%}
+{%- if cal_link != blank -%}<div class="rx-cal" id="rx-cal" hidden></div><button type="button" class="rx-cal-alt" id="rx-cal-alt" hidden>Prefiro deixar meu contato</button>{%- endif -%}
+<small>Seus dados são usados só para responder o seu contato.</small></div>
+</div></section></div>
+{%- endif -%}
+<script>(function(){var t=document.getElementById('rx-fm-t'),tp=document.getElementById('rx-fm-p'),h=document.getElementById('rk-pref'),f=document.querySelector('#form form'),cal=document.getElementById('rx-cal'),alt=document.getElementById('rx-cal-alt'),bs=document.querySelectorAll('.rx-opt[data-rk]'),loaded=false,P0=tp?tp.textContent:'';
+function loadCal(){if(loaded||!cal)return;loaded=true;(function(C,A,L){var p=function(a,ar){a.q.push(ar)};var d=C.document;C.Cal=C.Cal||function(){var cal=C.Cal;var ar=arguments;if(!cal.loaded){cal.ns={};cal.q=cal.q||[];d.head.appendChild(d.createElement('script')).src=A;cal.loaded=true}if(ar[0]===L){var api=function(){p(api,arguments)};var ns=ar[1];api.q=api.q||[];if(typeof ns==='string'){cal.ns[ns]=cal.ns[ns]||api;p(cal.ns[ns],ar);p(cal,['initNamespace',ns])}else p(cal,ar);return}p(cal,ar)}})(window,'https://app.cal.com/embed/embed.js','init');
+Cal('init','rumera',{origin:'https://cal.com'});Cal.ns.rumera('inline',{elementOrSelector:'#rx-cal',calLink:{{ cal_link | json }},config:{layout:'month_view'}});Cal.ns.rumera('ui',{cssVarsPerTheme:{light:{'cal-brand':'#0E3B2E'}},hideEventTypeDetails:false,layout:'month_view'})}
+function pick(b,scroll){bs.forEach(function(x){x.classList.remove('is-on')});b.classList.add('is-on');h.value=b.dataset.rk;var isCal=b.dataset.mode==='cal'&&cal;if(cal){cal.hidden=!isCal;alt.hidden=!isCal;f.hidden=isCal}var F=document.getElementById('form');t.textContent=isCal?F.dataset.calT:b.querySelector('b').textContent;if(tp)tp.textContent=isCal?F.dataset.calP:P0;if(isCal)loadCal();if(scroll&&window.innerWidth<900)document.getElementById('form').scrollIntoView({behavior:'smooth'})}
+bs.forEach(function(b){b.addEventListener('click',function(){pick(b,true)})});
+if(alt)alt.addEventListener('click',function(){pick(document.querySelector('.rx-opt[data-default]'),false)});
+var qs=new URLSearchParams(location.search).get('pacote'),pk=document.getElementById('rk-pk');if(qs&&pk){var o=pk.querySelector('option[data-k="'+qs+'"]');if(o)pk.value=o.value}
+if(location.hash==='#agenda'){var c=document.getElementById('rx-opt-cal');if(c)pick(c,true)}})();</script>

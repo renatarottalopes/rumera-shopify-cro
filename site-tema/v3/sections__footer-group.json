@@ -1,0 +1,347 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "footer",
+  "name": "t:names.footer",
+  "sections": {
+    "custom_liquid_H4GEDU": {
+      "type": "custom-liquid",
+      "name": "t:names.custom_liquid",
+      "settings": {
+        "custom_liquid": "<style>\nheader-actions cart-drawer-component,header-actions .header-actions__cart-icon,.header-actions__cart-icon,a[href$=\"/cart\"].header-actions__action,cart-drawer-component{display:none!important}\n.rx-ft{background:var(--rx-f2);color:var(--rx-s);padding-top:clamp(64px,8vw,104px);overflow:hidden}\n.rx-ft a{color:var(--rx-w);text-decoration:none}.rx-ft a:hover{color:var(--rx-g)}\n.rx-ft-g{display:grid;grid-template-columns:minmax(0,1.6fr) repeat(3,minmax(0,1fr));gap:40px}\n.rx-ft h2{font-size:clamp(28px,3.4vw,44px);color:var(--rx-w);max-width:440px}\n.rx-ft h4{margin:0 0 16px;font-size:13px;font-weight:600;color:var(--rx-gl)}\n.rx-ft ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:15px}\n.rx-ft .rx-btn{margin-top:24px}\n.rx-ft-wm{margin-top:72px;margin-bottom:40px;display:flex;justify-content:center}\n.rx-ft-wm img{display:block;width:100%;max-width:1100px;height:auto}\n.rx-ft-b{border-top:1px solid var(--rx-lnd);padding-block:22px;display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;font-size:13px}\n.rx-ft-b ul{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px}\n.rx-bar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:none;grid-template-columns:1fr 1fr;gap:4px;padding:5px max(10px,env(safe-area-inset-right)) calc(5px + env(safe-area-inset-bottom)) max(10px,env(safe-area-inset-left));background:rgba(8,42,32,.95);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--rx-lnd);box-shadow:0 -10px 30px -16px rgba(0,0,0,.5);transform:translateY(105%);transition:transform .28s var(--rx-e)}\n.rx-bar.on{transform:none}\n.rx-bar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:46px;border-radius:12px;color:var(--rx-s)!important;text-decoration:none;font-size:12px;font-weight:600;line-height:1.1;letter-spacing:.01em;transition:background .2s}\n.rx-bar a:active{background:rgba(255,255,255,.08)}\n.rx-bar a:focus-visible{outline:2px solid var(--rx-g);outline-offset:-2px}\n.rx-bar a.rx-bar-p{color:var(--rx-gl)!important}\n.rx-bar svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}\n@media (prefers-reduced-motion:reduce){.rx-bar{transition:none}}\n@media(max-width:900px){.rx-ft-g{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.rx-ft-g > div:first-child{grid-column:1/-1}.rx-bar{display:grid}.rx-ft-b{padding-bottom:calc(22px + 60px + env(safe-area-inset-bottom))}}\n</style>\n{%- liquid\n  assign en = false\n  if request.locale.iso_code == 'en'\n    assign en = true\n  endif\n  assign rt = routes.root_url\n  if rt == '/'\n    assign rt = ''\n  endif\n-%}\n<footer class=\"rx-ft\"><div class=\"rx-w\">\n<div class=\"rx-ft-g\">\n{%- if en -%}\n<div><h2>Your Shopify store, ready for a new era.</h2><a class=\"rx-btn rx-btn-lime\" href=\"{{ rt }}/#raiox\">Get a free X-ray <span class=\"rx-ar\">→</span></a></div>\n<div><h4>Packages</h4><ul><li><a href=\"{{ rt }}/products/diagnostico-da-loja\">Store Diagnosis</a></li><li><a href=\"{{ rt }}/products/pacote-conversao\">Conversion Package</a></li><li><a href=\"{{ rt }}/products/pacote-revitalizacao\">Brand Refresh Package</a></li><li><a href=\"{{ rt }}/products/pacote-completo-marca-conversao\">Complete Package</a></li><li><a href=\"{{ rt }}/products/conversao-continua-mensal\">Ongoing Conversion</a></li><li><a href=\"{{ rt }}/pages/loja-do-zero\">Store from Scratch</a></li></ul></div>\n<div><h4>Rumera</h4><ul><li><a href=\"{{ rt }}/#como\">How it works</a></li><li><a href=\"{{ rt }}/pages/case\">See a case</a></li><li><a href=\"{{ rt }}/#duvidas\">FAQ</a></li><li><a href=\"{{ rt }}/pages/contato\">Contact</a></li></ul></div>\n<div><h4>Talk to us</h4><ul><li><a href=\"{{ rt }}/pages/contato#agenda\">Book a 30-minute call</a></li><li><a href=\"{{ rt }}/pages/contato\">Request an invoice</a></li><li>Reply within 1 business day</li></ul></div>\n{%- else -%}\n<div><h2>Sua loja Shopify pronta para uma nova era.</h2><a class=\"rx-btn rx-btn-lime\" href=\"{{ rt }}/#raiox\">Pedir Raio-X grátis <span class=\"rx-ar\">→</span></a></div>\n<div><h4>Pacotes</h4><ul><li><a href=\"{{ rt }}/products/diagnostico-da-loja\">Diagnóstico da loja</a></li><li><a href=\"{{ rt }}/products/pacote-conversao\">Pacote Conversão</a></li><li><a href=\"{{ rt }}/products/pacote-revitalizacao\">Pacote Revitalização</a></li><li><a href=\"{{ rt }}/products/pacote-completo-marca-conversao\">Pacote Completo</a></li><li><a href=\"{{ rt }}/products/conversao-continua-mensal\">Conversão Contínua</a></li><li><a href=\"{{ rt }}/pages/loja-do-zero\">Loja do Zero</a></li></ul></div>\n<div><h4>A Rumera</h4><ul><li><a href=\"{{ rt }}/#como\">Como funciona</a></li><li><a href=\"{{ rt }}/pages/case\">Veja um case</a></li><li><a href=\"{{ rt }}/#duvidas\">Dúvidas</a></li><li><a href=\"{{ rt }}/pages/contato\">Contato</a></li></ul></div>\n<div><h4>Fale com a gente</h4><ul><li><a href=\"{{ rt }}/pages/contato#agenda\">Marcar uma conversa</a></li><li><a href=\"{{ rt }}/pages/contato\">Quero que me liguem</a></li><li>Resposta em até 1 dia útil</li></ul></div>\n{%- endif -%}\n</div>\n<div class=\"rx-ft-wm\"><img src=\"{{ 'rumera-logo-footer.png' | file_url }}\" alt=\"{% if en %}Rumera, Shopify consulting{% else %}Rumera, consultoria Shopify{% endif %}\" width=\"1800\" height=\"589\" loading=\"lazy\"></div>\n<div class=\"rx-ft-b\"><span>© {{ 'now' | date: '%Y' }} Rumera · {% if en %}Shopify stores only{% else %}Exclusivo para lojas Shopify{% endif %}<br>RW Serviços de Tecnologia e Consultoria Ltda. · CNPJ 65.689.054/0001-51 · Jundiaí/SP</span><ul>{% for p in shop.policies %}<li><a href=\"{{ p.url }}\">{{ p.title }}</a></li>{% endfor %}</ul></div>\n</div></footer>\n<style>.rx-wa{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(20px,env(safe-area-inset-bottom));z-index:45;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 12px 28px -8px rgba(8,42,32,.45);transition:transform .2s}.rx-wa:hover{transform:scale(1.06)}.rx-wa:focus-visible{outline:3px solid #0E3B2E;outline-offset:3px}.rx-wa svg{width:30px;height:30px;fill:#fff}@media(max-width:900px){.rx-wa{bottom:calc(env(safe-area-inset-bottom) + 70px);width:52px;height:52px}}@media print{.rx-wa{display:none}}</style>\n{%- if en -%}{%- assign wa_txt = \"Hi! I found Rumera's website and I'd like to talk about my Shopify store.\" -%}{%- assign wa_lbl = 'Talk to Rumera on WhatsApp' -%}{%- else -%}{%- assign wa_txt = 'Olá! Vim pelo site da Rumera e quero conversar sobre a minha loja Shopify.' -%}{%- assign wa_lbl = 'Fale com a Rumera no WhatsApp' -%}{%- endif -%}\n<a class=\"rx-wa\" id=\"rx-wa\" href=\"https://wa.me/5511995359553?text={{ wa_txt | url_encode | replace: '+', '%20' }}\" target=\"_blank\" rel=\"noopener\" aria-label=\"{{ wa_lbl }}\" title=\"{{ wa_lbl }}\"><svg viewBox=\"0 0 32 32\" aria-hidden=\"true\"><path d=\"M16.04 3C8.86 3 3.03 8.82 3.03 16c0 2.29.6 4.53 1.74 6.5L3 29l6.68-1.75A12.96 12.96 0 0 0 16.04 29C23.2 29 29 23.18 29 16S23.2 3 16.04 3Zm0 23.8c-2 0-3.95-.54-5.66-1.55l-.4-.24-3.96 1.04 1.06-3.86-.26-.4A10.77 10.77 0 0 1 5.2 16c0-5.96 4.86-10.8 10.84-10.8 5.97 0 10.8 4.84 10.8 10.8 0 5.97-4.84 10.8-10.8 10.8Zm5.93-8.09c-.33-.16-1.93-.95-2.23-1.06-.3-.11-.52-.16-.74.17-.22.32-.85 1.06-1.04 1.28-.19.22-.38.24-.71.08-.33-.16-1.38-.51-2.63-1.62-.97-.87-1.63-1.94-1.82-2.27-.19-.33-.02-.5.14-.67.15-.15.33-.38.49-.57.17-.19.22-.33.33-.55.11-.22.06-.41-.03-.57-.08-.16-.74-1.78-1.01-2.44-.27-.64-.54-.55-.74-.56h-.63c-.22 0-.57.08-.87.41-.3.33-1.14 1.11-1.14 2.71s1.17 3.15 1.33 3.37c.16.22 2.3 3.51 5.57 4.92.78.34 1.39.54 1.86.69.78.25 1.49.21 2.05.13.63-.09 1.93-.79 2.2-1.55.27-.76.27-1.42.19-1.55-.08-.14-.3-.22-.63-.38Z\"/></svg></a>\n<script>(function(){var a=document.getElementById('rx-wa');if(!a)return;a.addEventListener('click',function(){try{if(window.Shopify&&Shopify.analytics&&Shopify.analytics.publish){Shopify.analytics.publish('rumera_whatsapp_click',{page:location.pathname})}}catch(e){}})})();</script>\n{%- if en -%}<nav class=\"rx-bar\" id=\"rx-bar\" aria-label=\"Shortcuts\"><a class=\"rx-bar-p\" href=\"{% if page.handle == 'loja-do-zero' %}#precos{% else %}{{ rt }}/#pacotes{% endif %}\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"3.5\" y=\"3.5\" width=\"7\" height=\"7\" rx=\"1.8\"/><rect x=\"13.5\" y=\"3.5\" width=\"7\" height=\"7\" rx=\"1.8\"/><rect x=\"3.5\" y=\"13.5\" width=\"7\" height=\"7\" rx=\"1.8\"/><rect x=\"13.5\" y=\"13.5\" width=\"7\" height=\"7\" rx=\"1.8\"/></svg><span>{% if page.handle == 'loja-do-zero' %}See pricing{% else %}See packages{% endif %}</span></a><a href=\"{{ rt }}/pages/contato#agenda\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M20.5 11.6a8.4 8.4 0 0 1-12.2 7.5L3.5 20.5l1.4-4.6a8.4 8.4 0 1 1 15.6-4.3Z\"/></svg><span>Book a call</span></a></nav>{%- else -%}<nav class=\"rx-bar\" id=\"rx-bar\" aria-label=\"Atalhos\"><a class=\"rx-bar-p\" href=\"{% if page.handle == 'loja-do-zero' %}#precos{% else %}{{ rt }}/#pacotes{% endif %}\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"3.5\" y=\"3.5\" width=\"7\" height=\"7\" rx=\"1.8\"/><rect x=\"13.5\" y=\"3.5\" width=\"7\" height=\"7\" rx=\"1.8\"/><rect x=\"3.5\" y=\"13.5\" width=\"7\" height=\"7\" rx=\"1.8\"/><rect x=\"13.5\" y=\"13.5\" width=\"7\" height=\"7\" rx=\"1.8\"/></svg><span>{% if page.handle == 'loja-do-zero' %}Ver preços{% else %}Ver pacotes{% endif %}</span></a><a href=\"{{ rt }}/pages/contato\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M20.5 11.6a8.4 8.4 0 0 1-12.2 7.5L3.5 20.5l1.4-4.6a8.4 8.4 0 1 1 15.6-4.3Z\"/></svg><span>Conversar</span></a></nav>{%- endif -%}\n<script>(function(){function rxInit(){var els=document.querySelectorAll('[data-rx]:not(.in)');if(!('IntersectionObserver' in window)){els.forEach(function(el){el.classList.add('in')});return}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'});els.forEach(function(el,i){el.style.transitionDelay=(i%4)*80+'ms';io.observe(el)})}rxInit();document.addEventListener('shopify:section:load',rxInit);setTimeout(function(){document.querySelectorAll('[data-rx]:not(.in)').forEach(function(el){var r=el.getBoundingClientRect();if(r.top<window.innerHeight)el.classList.add('in')})},2500);\nvar b=document.getElementById('rx-bar');if(b){var hide=/\\/(cart|checkout|pages\\/contato|products)/.test(location.pathname);var tm;function t(){b.classList.toggle('on',!hide&&window.scrollY>window.innerHeight*.8)}t();window.addEventListener('scroll',function(){if(b.contains(document.activeElement))return;b.classList.remove('on');clearTimeout(tm);tm=setTimeout(t,350)},{passive:true})}})();</script>\n<script>function rxBot(){var M=document.querySelector('.rx-bot-mount');if(!M)return;var EN=M.dataset.lang==='en';var box=M.nextElementSibling;var qs=[].map.call(box.querySelectorAll('.rx-allq-in > details'),function(d){var s=d.querySelector('summary').cloneNode(true);var ic=s.querySelector('i');if(ic)ic.remove();return {q:s.textContent.trim(),a:d.querySelector('p').outerHTML,c:d.dataset.chip||''}});if(!qs.length)return;\nvar T=EN?{name:'Rumera assistant',live:'replies instantly',hi:'<p>Hi! I\\'m the Rumera assistant.</p><p>Tap a topic or type your question.</p>',ph:'Type your question, e.g.: timeline',send:'Send question',lbl:'Type your question',topics:'Common topics',more:'You may also want to know:',none:'<p>Hmm, I couldn\\'t find that one.</p><p><a href=\"'+M.dataset.contact+'\">Send us your question</a> or <a href=\"'+M.dataset.call+'\">book a 30-minute call</a>. We reply within 1 business day.</p>',typing:'typing',aria:'Rumera question assistant'}:{name:'Assistente Rumera',live:'responde na hora',hi:'<p>Oi! Eu sou o assistente da Rumera.</p><p>Toque num assunto ou digite sua dúvida.</p>',ph:'Digite sua dúvida, ex.: prazo',send:'Enviar pergunta',lbl:'Digite sua dúvida',topics:'Assuntos frequentes',more:'Você também pode querer saber:',none:'<p>Hmm, não encontrei essa por aqui.</p><p><a href=\"'+M.dataset.contact+'\">Mande sua pergunta</a> ou <a href=\"'+M.dataset.call+'\">marque 30 minutos</a>. A Rumera responde em até 1 dia útil.</p>',typing:'digitando',aria:'Assistente de dúvidas da Rumera'};\nvar AV='<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 4h9l5 2v14l-5-2H5z\" fill=\"#0E3B2E\"/><path d=\"M8 20c2-3 4-5 9-6\" fill=\"none\" stroke=\"#F7F6F1\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>',SEND='<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"/></svg>';\nfunction esc(s){return String(s).replace(/[&<>\"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;'}[c]})}function norm(s){return String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'')}\nvar stop=EN?{the:1,a:1,an:1,do:1,does:1,i:1,my:1,is:1,are:1,to:1,of:1,for:1,and:1,or:1,you:1,your:1,can:1,how:1,what:1,which:1,with:1,in:1,on:1,it:1,be:1,there:1}:{o:1,a:1,os:1,as:1,de:1,do:1,da:1,dos:1,das:1,e:1,um:1,uma:1,que:1,como:1,qual:1,quais:1,para:1,pra:1,com:1,eu:1,no:1,na:1,em:1,se:1,tem:1,meu:1,minha:1,por:1,voces:1,vcs:1,quanto:1,quando:1,posso:1,preciso:1,e:1};\nvar SYN=EN?{price:'pay',cost:'pay',card:'pay',paypal:'pay',invoice:'pay',days:'long',time:'long',deadline:'long',call:'meetings',meeting:'meetings',contract:'lock',cancel:'lock',instagram:'social',facebook:'social',google:'ads',login:'password',access:'password',refund:'diagnosis',guarantee:'diagnosis',free:'x-ray',xray:'x-ray',create:'scratch',build:'scratch'}:{preco:'pago',valor:'pago',pix:'pago',cartao:'pago',parcela:'pago',parcelado:'pago',dias:'tempo',demora:'tempo',prazo:'tempo',reuniao:'reunioes',call:'reunioes',chamada:'reunioes',contrato:'fidelidade',cancelar:'fidelidade',instagram:'redes',facebook:'redes',trafego:'anuncios',acesso:'senha',login:'senha',devolucao:'diagnostico',reembolso:'diagnostico',garantia:'diagnostico',gratis:'raio',nuvemshop:'shopify',plataforma:'shopify',criar:'zero',montar:'zero',abrir:'zero'};\nfunction score(it,t){var w=norm(t).split(/[^a-z0-9-]+/).filter(function(x){return x.length>1&&!stop[x]}).map(function(x){return SYN[x]||x});if(!w.length)return 0;var Q=norm(it.q+' '+it.c),A=norm(it.a.replace(/<[^>]+>/g,' ')),s=0;w.forEach(function(x){var r=x.length>4?x.slice(0,-1):x;if(Q.indexOf(r)>=0)s+=3;else if(A.indexOf(r)>=0)s+=1});return s}\nfunction find(t){return qs.map(function(it,i){return [score(it,t),i]}).filter(function(x){return x[0]>0}).sort(function(a,b){return b[0]-a[0]}).map(function(x){return x[1]})}\nvar m=document.createElement('section');m.className='rx-bot';m.setAttribute('aria-label',T.aria);m.innerHTML='<div class=\"rx-bot-top\"><span class=\"rx-bot-av\">'+AV+'</span><div><b>'+T.name+'</b><small><i></i>'+T.live+'</small></div></div><div class=\"rx-bot-log\" role=\"log\" aria-live=\"polite\"></div><div class=\"rx-chips\" role=\"group\" aria-label=\"'+T.topics+'\"></div><form class=\"rx-bot-f\" role=\"search\"><label for=\"rx-q\" class=\"visually-hidden\">'+T.lbl+'</label><input id=\"rx-q\" type=\"search\" autocomplete=\"off\" enterkeyhint=\"send\" placeholder=\"'+T.ph+'\"><button class=\"rx-bot-send\" type=\"submit\" aria-label=\"'+T.send+'\">'+SEND+'</button><ul class=\"rx-sug\" hidden></ul></form>';M.appendChild(m);\nvar log=m.querySelector('.rx-bot-log'),inp=m.querySelector('input'),sug=m.querySelector('.rx-sug'),chips=m.querySelector('.rx-chips'),used={};\nqs.forEach(function(it,i){if(i<8)chips.insertAdjacentHTML('beforeend','<button type=\"button\" class=\"rx-chip-b\" data-i=\"'+i+'\">'+esc(it.c||it.q)+'</button>')});\nvar RM=matchMedia('(prefers-reduced-motion: reduce)').matches;\nfunction add(c,h){var d=document.createElement('div');d.className='rx-msg rx-msg-'+c;d.innerHTML=h;log.appendChild(d);log.scrollTop=log.scrollHeight;return d}\nfunction reply(h){var t=add('bot','<span class=\"rx-typing\" role=\"img\" aria-label=\"'+T.typing+'\"><i></i><i></i><i></i></span>');setTimeout(function(){t.innerHTML=h;log.scrollTop=log.scrollHeight},RM?0:650)}\nfunction more(ex){var r=qs.map(function(x,i){return i}).filter(function(i){return ex.indexOf(i)<0&&!used[i]}).slice(0,2);return r.length?'<p style=\"font-size:13px;margin-top:10px;opacity:.8\">'+T.more+'</p>'+r.map(function(i){return '<button type=\"button\" class=\"rx-chip-b\" data-i=\"'+i+'\">'+esc(qs[i].c||qs[i].q)+'</button>'}).join(''):''}\nfunction ask(i,t){used[i]=1;add('me',esc(t||qs[i].q));reply(qs[i].a+more([i]))}\nadd('bot',T.hi);\nfunction hide(){sug.hidden=true;sug.innerHTML=''}\ninp.addEventListener('input',function(){var v=inp.value.trim();if(v.length<2){hide();return}var r=find(v).slice(0,4);if(!r.length){hide();return}sug.innerHTML=r.map(function(i){return '<li><button type=\"button\" data-i=\"'+i+'\">'+esc(qs[i].q)+'</button></li>'}).join('');sug.hidden=false});\ninp.addEventListener('keydown',function(e){if(e.key==='ArrowDown'&&!sug.hidden){e.preventDefault();sug.querySelector('button').focus()}if(e.key==='Escape')hide()});\nsug.addEventListener('keydown',function(e){var b=document.activeElement,li=b.parentElement;if(e.key==='ArrowDown'&&li.nextElementSibling){e.preventDefault();li.nextElementSibling.firstChild.focus()}if(e.key==='ArrowUp'){e.preventDefault();(li.previousElementSibling?li.previousElementSibling.firstChild:inp).focus()}if(e.key==='Escape'){hide();inp.focus()}});\nm.querySelector('form').addEventListener('submit',function(e){e.preventDefault();var v=inp.value.trim();if(!v)return;hide();inp.value='';var r=find(v);add('me',esc(v));if(r.length){used[r[0]]=1;reply(qs[r[0]].a+more([r[0]]))}else{reply(T.none)}});\nm.addEventListener('click',function(e){var b=e.target.closest('[data-i]');if(!b)return;hide();inp.value='';ask(+b.dataset.i)});\ndocument.addEventListener('click',function(e){if(!m.contains(e.target))hide()})}if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',rxBot)}else{rxBot()}</script>",
+        "background_color": "",
+        "section_width": "full-width",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
+    "media_with_content_RqxiU3": {
+      "type": "media-with-content",
+      "blocks": {
+        "media": {
+          "type": "_media-without-appearance",
+          "static": true,
+          "settings": {
+            "media_type": "image",
+            "link": "",
+            "video_loop": true,
+            "video_autoplay": false,
+            "image_position": "cover",
+            "video_position": "cover"
+          },
+          "blocks": {}
+        },
+        "content": {
+          "type": "_content-without-appearance",
+          "static": true,
+          "settings": {
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "center",
+            "gap": 24
+          },
+          "blocks": {
+            "text_tPnNpR": {
+              "type": "text",
+              "name": "t:names.heading",
+              "settings": {
+                "text": "<p>Join our Newsletter — Get Updates, Offers and Invites.</p>",
+                "width": "fit-content",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "h3",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "text_color": "",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "email_signup_zxrhUw": {
+              "type": "email-signup",
+              "name": "t:names.email_signup",
+              "settings": {
+                "width": "fill",
+                "custom_width": 100,
+                "heading": "",
+                "heading_text_color": "",
+                "heading_preset": "h3",
+                "border_style": "all",
+                "input_style": "custom",
+                "border_width": 0,
+                "border_radius": 100,
+                "input_background_color": "{{ settings.color_palette.background }}",
+                "input_text_color": "{{ settings.color_palette.foreground }}",
+                "input_border_color": "{{ settings.color_palette.foreground }}",
+                "input_type_preset": "paragraph",
+                "style_class": "button",
+                "custom_button_background": "{{ settings.color_palette.foreground }}",
+                "custom_button_text": "{{ settings.color_palette.background }}",
+                "custom_button_border": "{{ settings.color_palette.background }}",
+                "link_text_color": "",
+                "display_type": "arrow",
+                "label": "Sign up",
+                "integrated_button": false,
+                "button_type_preset": "paragraph",
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "text_tPnNpR",
+            "email_signup_zxrhUw"
+          ]
+        }
+      },
+      "disabled": true,
+      "name": "t:names.media_with_text",
+      "settings": {
+        "media_position": "left",
+        "media_width": "medium",
+        "media_height": "auto",
+        "section_width": "full-width",
+        "extend_media": true,
+        "background_color": "{{ settings.color_palette.color4 }}",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "menu_8tJbUk": {
+          "type": "menu",
+          "settings": {
+            "menu": "footer",
+            "heading": "Shop",
+            "menu_spacing": 12,
+            "show_as_accordion": false,
+            "accordion_icon": "caret",
+            "accordion_dividers": false,
+            "background_color": "",
+            "text_color": "",
+            "heading_preset": "h3",
+            "link_preset": "paragraph",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "menu_jRmAQi": {
+          "type": "menu",
+          "settings": {
+            "menu": "",
+            "heading": "Help",
+            "menu_spacing": 12,
+            "show_as_accordion": false,
+            "accordion_icon": "caret",
+            "accordion_dividers": false,
+            "background_color": "",
+            "text_color": "",
+            "heading_preset": "h3",
+            "link_preset": "paragraph",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "menu_6jWwP4": {
+          "type": "menu",
+          "name": "t:names.menu",
+          "settings": {
+            "menu": "",
+            "heading": "About",
+            "menu_spacing": 12,
+            "show_as_accordion": false,
+            "accordion_icon": "caret",
+            "accordion_dividers": false,
+            "background_color": "",
+            "text_color": "",
+            "heading_preset": "h3",
+            "link_preset": "paragraph",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "group_hAzkCn": {
+          "type": "group",
+          "settings": {
+            "content_direction": "column",
+            "vertical_on_mobile": false,
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "center",
+            "align_baseline": false,
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "flex-start",
+            "gap": 24,
+            "width": "fill",
+            "custom_width": 35,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fill",
+            "custom_height": 100,
+            "background_media": "none",
+            "background_color": "",
+            "video_position": "cover",
+            "background_image_position": "cover",
+            "toggle_overlay": false,
+            "overlay_color": "#00000026",
+            "overlay_style": "solid",
+            "gradient_direction": "to top",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_color": "",
+            "border_radius": 0,
+            "link": "",
+            "open_in_new_tab": false,
+            "placeholder": "",
+            "padding-block-start": 0,
+            "padding-block-end": 4,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "text_jBr8nr": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Stay Connected</p>",
+                "width": "100%",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "h3",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "text_color": "",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 10,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "social_links_JBkCiP": {
+              "type": "social-links",
+              "name": "t:names.social_media_links",
+              "settings": {
+                "icon_color": "",
+                "facebook_url": "https://facebook.com",
+                "instagram_url": "https://instagram.com",
+                "youtube_url": "",
+                "tiktok_url": "https://tiktok.com",
+                "twitter_url": "https://x.com",
+                "threads_url": "",
+                "linkedin_url": "",
+                "bluesky_url": "",
+                "snapchat_url": "",
+                "pinterest_url": "",
+                "tumblr_url": "",
+                "vimeo_url": "",
+                "custom_url": ""
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "text_jBr8nr",
+            "social_links_JBkCiP"
+          ]
+        }
+      },
+      "block_order": [
+        "menu_8tJbUk",
+        "menu_jRmAQi",
+        "menu_6jWwP4",
+        "group_hAzkCn"
+      ],
+      "disabled": true,
+      "name": "t:names.footer",
+      "settings": {
+        "section_width": "page-width",
+        "gap": 12,
+        "background_color": "{{ settings.color_palette.color2 }}",
+        "padding-block-start": 36,
+        "padding-block-end": 18
+      }
+    },
+    "utilities": {
+      "type": "footer-utilities",
+      "blocks": {
+        "copyright": {
+          "type": "footer-copyright",
+          "settings": {
+            "show_powered_by": true,
+            "text_color": "",
+            "font_size": "0.75rem",
+            "case": "none"
+          },
+          "blocks": {}
+        },
+        "footer_policy_list_rfGrqz": {
+          "type": "footer-policy-list",
+          "name": "t:names.policy_list",
+          "settings": {
+            "text_color": "",
+            "font_size": "0.75rem",
+            "case": "none"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "copyright",
+        "footer_policy_list_rfGrqz"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_width": "page-width",
+        "gap": 24,
+        "background_color": "{{ settings.color_palette.color2 }}",
+        "divider_thickness": 1,
+        "divider_color": "",
+        "padding-block-start": 20,
+        "padding-block-end": 18
+      }
+    }
+  },
+  "order": [
+    "custom_liquid_H4GEDU",
+    "media_with_content_RqxiU3",
+    "footer",
+    "utilities"
+  ]
+}

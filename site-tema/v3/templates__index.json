@@ -1,0 +1,794 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "hero_iLBwPd": {
+      "type": "hero",
+      "blocks": {
+        "group_mATTUY": {
+          "type": "group",
+          "name": "t:names.group",
+          "settings": {
+            "content_direction": "row",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "flex-end",
+            "align_baseline": true,
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "center",
+            "gap": 12,
+            "width": "fill",
+            "custom_width": 100,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "custom_height": 100,
+            "background_media": "none",
+            "background_color": "",
+            "video_position": "cover",
+            "background_image_position": "cover",
+            "toggle_overlay": false,
+            "overlay_color": "#00000026",
+            "overlay_style": "solid",
+            "gradient_direction": "to top",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_color": "",
+            "border_radius": 0,
+            "link": "",
+            "open_in_new_tab": false,
+            "placeholder": "",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "group_U86Qji": {
+              "type": "group",
+              "name": "t:names.group",
+              "settings": {
+                "content_direction": "column",
+                "vertical_on_mobile": true,
+                "horizontal_alignment": "flex-start",
+                "vertical_alignment": "center",
+                "align_baseline": false,
+                "horizontal_alignment_flex_direction_column": "flex-start",
+                "vertical_alignment_flex_direction_column": "center",
+                "gap": 0,
+                "width": "custom",
+                "custom_width": 100,
+                "width_mobile": "fill",
+                "custom_width_mobile": 100,
+                "height": "fit",
+                "custom_height": 100,
+                "background_media": "none",
+                "background_color": "",
+                "video_position": "cover",
+                "background_image_position": "cover",
+                "toggle_overlay": false,
+                "overlay_color": "#00000026",
+                "overlay_style": "solid",
+                "gradient_direction": "to top",
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_color": "",
+                "border_radius": 0,
+                "link": "",
+                "open_in_new_tab": false,
+                "placeholder": "",
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {
+                "text_nptTQe": {
+                  "type": "text",
+                  "name": "t:names.heading",
+                  "settings": {
+                    "text": "<h2><em>Introducing</em></h2>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "custom",
+                    "font": "var(--font-accent--family)",
+                    "font_size": "1.5rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "text_color": "{{ settings.color_palette.background }}",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                },
+                "text_m9AcWC": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<h1>Our Newest Arrivals </h1>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "h2",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "text_color": "{{ settings.color_palette.background }}",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "text_nptTQe",
+                "text_m9AcWC"
+              ]
+            },
+            "text_ebNxhf": {
+              "type": "text",
+              "name": "t:names.text",
+              "settings": {
+                "text": "<p>Bring order to the chaos. When all your tech essentials have a dedicated spot on your desk, you don’t have to waste any time searching for them. </p>",
+                "width": "fit-content",
+                "max_width": "none",
+                "alignment": "left",
+                "type_preset": "rte",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "text_color": "{{ settings.color_palette.background }}",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "group_U86Qji",
+            "text_ebNxhf"
+          ]
+        }
+      },
+      "block_order": [
+        "group_mATTUY"
+      ],
+      "disabled": true,
+      "name": "t:names.hero",
+      "settings": {
+        "media_type_1": "image",
+        "media_type_2": "image",
+        "stack_media_on_mobile": false,
+        "custom_mobile_media": false,
+        "media_type_1_mobile": "image",
+        "media_type_2_mobile": "image",
+        "link": "",
+        "open_in_new_tab": false,
+        "content_direction": "column",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "flex-start",
+        "vertical_alignment_flex_direction_column": "flex-end",
+        "gap": 16,
+        "section_width": "page-width",
+        "section_height": "large",
+        "section_height_custom": 50,
+        "background_color": "{{ settings.color_palette.foreground }}",
+        "toggle_overlay": true,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
+        "blurred_reflection": false,
+        "reflection_opacity": 75,
+        "padding-block-start": 0,
+        "padding-block-end": 31
+      }
+    },
+    "product_list_EDUBdR": {
+      "type": "product-list",
+      "blocks": {
+        "static-header": {
+          "type": "_product-list-content",
+          "static": true,
+          "settings": {
+            "content_direction": "column",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "center",
+            "align_baseline": false,
+            "horizontal_alignment_flex_direction_column": "center",
+            "vertical_alignment_flex_direction_column": "center",
+            "gap": 12,
+            "width": "fill",
+            "custom_width": 100,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "custom_height": 100,
+            "background_media": "none",
+            "background_color": "",
+            "video_position": "cover",
+            "background_image_position": "cover",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_color": "",
+            "border_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "product_list_text_qK4EWG": {
+              "type": "_product-list-text",
+              "name": "t:names.collection_title",
+              "settings": {
+                "text": "<h3>Make Your Workspace Yours</h3>",
+                "width": "fit-content",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "h2",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "text_color": "",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "product_list_text_qK4EWG"
+          ]
+        },
+        "static-product-card": {
+          "type": "_product-card",
+          "name": "t:names.product_card",
+          "static": true,
+          "settings": {
+            "product_card_gap": 0,
+            "background_color": "{{ settings.color_palette.color4 }}",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_color": "",
+            "border_radius": 10,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "product_card_gallery_hpki3q": {
+              "type": "_product-card-gallery",
+              "name": "t:names.product_card_media",
+              "settings": {
+                "image_ratio": "square",
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_color": "",
+                "border_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "group_jHUdWN": {
+              "type": "_product-card-group",
+              "name": "t:names.group",
+              "settings": {
+                "content_direction": "column",
+                "vertical_on_mobile": true,
+                "horizontal_alignment": "flex-start",
+                "vertical_alignment": "center",
+                "align_baseline": false,
+                "horizontal_alignment_flex_direction_column": "flex-start",
+                "vertical_alignment_flex_direction_column": "center",
+                "gap": 4,
+                "width": "fill",
+                "custom_width": 100,
+                "width_mobile": "fill",
+                "custom_width_mobile": 100,
+                "height": "fit",
+                "custom_height": 100,
+                "background_media": "none",
+                "background_color": "",
+                "video_position": "cover",
+                "background_image_position": "cover",
+                "toggle_overlay": false,
+                "overlay_color": "#00000026",
+                "overlay_style": "solid",
+                "gradient_direction": "to top",
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_color": "",
+                "border_radius": 0,
+                "link": "",
+                "open_in_new_tab": false,
+                "padding-block-start": 24,
+                "padding-block-end": 24,
+                "padding-inline-start": 24,
+                "padding-inline-end": 24
+              },
+              "blocks": {
+                "product_title_gH3cpy": {
+                  "type": "product-title",
+                  "name": "t:names.product_title",
+                  "settings": {
+                    "width": "fit-content",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "paragraph",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "text_color": "",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                },
+                "price_anAima": {
+                  "type": "price",
+                  "name": "t:names.product_price",
+                  "settings": {
+                    "show_sale_price_first": true,
+                    "show_installments": false,
+                    "show_tax_info": false,
+                    "type_preset": "paragraph",
+                    "width": "100%",
+                    "alignment": "left",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "text_color": "",
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                },
+                "swatches_eYcKAz": {
+                  "type": "swatches",
+                  "name": "t:names.swatches",
+                  "settings": {
+                    "product_swatches_alignment": "flex-start",
+                    "product_swatches_alignment_mobile": "flex-start",
+                    "hide_padding": false,
+                    "product_swatches_padding_top": 4,
+                    "product_swatches_padding_bottom": 0,
+                    "product_swatches_padding_left": 0,
+                    "product_swatches_padding_right": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "product_title_gH3cpy",
+                "price_anAima",
+                "swatches_eYcKAz"
+              ]
+            }
+          },
+          "block_order": [
+            "product_card_gallery_hpki3q",
+            "group_jHUdWN"
+          ]
+        }
+      },
+      "disabled": true,
+      "name": "t:names.product_list",
+      "settings": {
+        "collection": "all",
+        "layout_type": "grid",
+        "carousel_on_mobile": false,
+        "max_products": 8,
+        "columns": 4,
+        "mobile_columns": "2",
+        "mobile_card_size": "60cqw",
+        "columns_gap": 12,
+        "rows_gap": 12,
+        "icons_style": "arrow",
+        "icons_shape": "none",
+        "section_width": "page-width",
+        "horizontal_alignment": "flex-start",
+        "gap": 28,
+        "background_color": "{{ settings.color_palette.background }}",
+        "padding-block-start": 48,
+        "padding-block-end": 64
+      }
+    },
+    "media_with_content_LfPdEJ": {
+      "type": "media-with-content",
+      "blocks": {
+        "media": {
+          "type": "_media-without-appearance",
+          "static": true,
+          "settings": {
+            "media_type": "video",
+            "link": "",
+            "video_loop": true,
+            "video_autoplay": true,
+            "image_position": "cover",
+            "video_position": "cover"
+          },
+          "blocks": {}
+        },
+        "content": {
+          "type": "_content-without-appearance",
+          "static": true,
+          "settings": {
+            "horizontal_alignment_flex_direction_column": "center",
+            "vertical_alignment_flex_direction_column": "center",
+            "gap": 24
+          },
+          "blocks": {
+            "image_y4ApqF": {
+              "type": "image",
+              "name": "t:names.image",
+              "settings": {
+                "link": "",
+                "image_ratio": "adapt",
+                "width": "fill",
+                "custom_width": 100,
+                "width_mobile": "fill",
+                "custom_width_mobile": 100,
+                "height": "fit",
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_color": "",
+                "border_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "text_Hf79zK": {
+              "type": "text",
+              "name": "t:names.heading",
+              "settings": {
+                "text": "<h2>Productivity Essentials</h2>",
+                "width": "fit-content",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "h3",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "text_color": "",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "text_jxGhdJ": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Objects that partner with your digital tools so you can focus on your most important work.</p>",
+                "width": "fit-content",
+                "max_width": "narrow",
+                "alignment": "left",
+                "type_preset": "rte",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "text_color": "",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "button_zg4nUF": {
+              "type": "button",
+              "settings": {
+                "label": "Shop Now",
+                "link": "shopify://collections/all",
+                "open_in_new_tab": false,
+                "style_class": "button-secondary",
+                "custom_button_background": "{{ settings.color_palette.foreground }}",
+                "custom_button_text": "{{ settings.color_palette.background }}",
+                "custom_button_border": "{{ settings.color_palette.background }}",
+                "link_text_color": "",
+                "width": "fit-content",
+                "custom_width": 100,
+                "width_mobile": "fit-content",
+                "custom_width_mobile": 100
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "image_y4ApqF",
+            "text_Hf79zK",
+            "text_jxGhdJ",
+            "button_zg4nUF"
+          ]
+        }
+      },
+      "disabled": true,
+      "name": "t:names.media_with_text",
+      "settings": {
+        "media_position": "left",
+        "media_width": "medium",
+        "media_height": "50svh",
+        "section_width": "page-width",
+        "extend_media": true,
+        "background_color": "{{ settings.color_palette.color3 }}",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
+    "collection_list_xpBxCm": {
+      "type": "collection-list",
+      "blocks": {
+        "group_mfTd9p": {
+          "type": "group",
+          "name": "t:names.header",
+          "settings": {
+            "content_direction": "column",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "center",
+            "align_baseline": false,
+            "horizontal_alignment_flex_direction_column": "center",
+            "vertical_alignment_flex_direction_column": "center",
+            "gap": 16,
+            "width": "fill",
+            "custom_width": 100,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "custom_height": 100,
+            "background_media": "none",
+            "background_color": "",
+            "video_position": "cover",
+            "background_image_position": "cover",
+            "toggle_overlay": false,
+            "overlay_color": "#00000026",
+            "overlay_style": "solid",
+            "gradient_direction": "to top",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_color": "",
+            "border_radius": 0,
+            "link": "",
+            "open_in_new_tab": false,
+            "placeholder": "",
+            "padding-block-start": 0,
+            "padding-block-end": 16,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "text_AYrwfM": {
+              "type": "text",
+              "name": "t:names.text",
+              "settings": {
+                "text": "<h2>Shop by Collection</h2>",
+                "width": "fit-content",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "h2",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "text_color": "",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "text_AYrwfM"
+          ]
+        },
+        "static-collection-card": {
+          "type": "_collection-card",
+          "name": "t:names.collection_card",
+          "static": true,
+          "settings": {
+            "placement": "on_image",
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "flex-start",
+            "collection_card_gap": 8,
+            "background_color": "",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_color": "",
+            "border_radius": 10
+          },
+          "blocks": {
+            "collection_title_zyBdAJ": {
+              "type": "collection-title",
+              "name": "t:names.collection_title",
+              "settings": {
+                "width": "fit-content",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "h5",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "background": false,
+                "background_color": "#00000026",
+                "text_color": "{{ settings.color_palette.foreground }}",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "collection-card-image": {
+              "type": "_collection-card-image",
+              "static": true,
+              "settings": {
+                "image_ratio": "portrait",
+                "toggle_overlay": false,
+                "overlay_color": "#00000026",
+                "overlay_style": "solid",
+                "gradient_direction": "to top",
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_color": "",
+                "border_radius": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "collection_title_zyBdAJ"
+          ]
+        }
+      },
+      "block_order": [
+        "group_mfTd9p"
+      ],
+      "disabled": true,
+      "name": "t:names.collection_list",
+      "settings": {
+        "collection_list": [],
+        "layout_type": "bento",
+        "carousel_on_mobile": true,
+        "columns": 4,
+        "mobile_columns": "2",
+        "mobile_card_size": "60cqw",
+        "columns_gap": 16,
+        "bento_gap": 12,
+        "rows_gap": 16,
+        "max_collections": 4,
+        "icons_style": "arrow",
+        "icons_shape": "none",
+        "section_width": "page-width",
+        "gap": 12,
+        "background_color": "{{ settings.color_palette.background }}",
+        "padding-block-start": 48,
+        "padding-block-end": 64
+      }
+    },
+    "custom_liquid_RiEqqF": {
+      "type": "custom-liquid",
+      "name": "t:names.custom_liquid",
+      "settings": {
+        "custom_liquid": "<style>\n.rx-hero{position:relative;overflow:hidden;background:radial-gradient(900px 520px at 78% 18%,rgba(142,182,72,.22),transparent 60%),radial-gradient(700px 500px at 0% 100%,rgba(185,218,126,.10),transparent 60%),linear-gradient(180deg,var(--rx-f2),var(--rx-f));color:var(--rx-w);padding-top:calc(var(--rx-hd) + 64px);padding-bottom:clamp(56px,7vw,96px)}\n.rx-hero:before{content:\"\";position:absolute;inset:0;background-image:linear-gradient(rgba(217,225,206,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(217,225,206,.06) 1px,transparent 1px);background-size:64px 64px;-webkit-mask-image:radial-gradient(ellipse at 60% 30%,#000 10%,transparent 70%);mask-image:radial-gradient(ellipse at 60% 30%,#000 10%,transparent 70%);pointer-events:none}\n.rx-hero-g{position:relative;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:32px;align-items:center}\n.rx-pill{display:inline-flex;align-items:center;gap:10px;padding:8px 14px 8px 10px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid var(--rx-lnd);font-size:13px;font-weight:600;color:var(--rx-s)}\n.rx-pill i{width:8px;height:8px;border-radius:50%;background:var(--rx-g);box-shadow:0 0 0 0 rgba(142,182,72,.6);animation:rxPulse 2.2s infinite}\n@keyframes rxPulse{0%{box-shadow:0 0 0 0 rgba(142,182,72,.55)}80%,100%{box-shadow:0 0 0 10px rgba(142,182,72,0)}}\n.rx-hero h1{font-size:clamp(44px,6.2vw,88px);line-height:.95;margin:26px 0 0!important;letter-spacing:-.045em}\n.rx-hero h1 em{font-style:normal;color:var(--rx-g);position:relative;white-space:nowrap}\n.rx-hero h1 em svg{position:absolute;left:0;right:0;bottom:-.12em;width:100%;height:.28em;overflow:visible}\n.rx-hero h1 em path{stroke-dasharray:420;stroke-dashoffset:420;animation:rxDraw 1.4s .6s var(--rx-e) forwards}\n@keyframes rxDraw{to{stroke-dashoffset:0}}\n.rx-hero .rx-lead{color:var(--rx-s);max-width:540px}\n.rx-rx{margin-top:32px;max-width:580px;padding:8px;border-radius:24px;background:rgba(255,255,255,.07);border:1px solid var(--rx-lnd);backdrop-filter:blur(10px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;gap:8px}\n.rx-rx input{min-width:0;height:52px;border-radius:16px;border:1px solid transparent;background:rgba(247,246,241,.96);padding:0 16px;font:inherit;font-size:16px;color:var(--rx-f)}\n.rx-rx input:focus{outline:2px solid var(--rx-g);outline-offset:0}\n.rx-rx .rx-btn{height:52px;border-radius:16px}\n.rx-rx-n{margin-top:12px;font-size:13px;color:rgba(217,225,206,.8);display:flex;flex-wrap:wrap;gap:6px 16px}\n.rx-rx-n b{color:var(--rx-gl);font-weight:600}\n.rx-ok{margin-top:24px;max-width:580px;padding:16px 18px;border-radius:18px;background:rgba(142,182,72,.16);border:1px solid rgba(142,182,72,.45);color:var(--rx-w);font-weight:600}\n.rx-hero-alt{margin-top:22px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}\n.rx-hero-alt a.rx-lk{color:var(--rx-w);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(247,246,241,.35);padding-bottom:2px}\n.rx-hero-alt a.rx-lk:hover{border-color:var(--rx-g)}\n.rx-art{position:relative;aspect-ratio:1/0.92;max-width:620px;justify-self:end;width:100%}\n.rx-art svg.rx-scene{position:absolute;inset:0;width:100%;height:100%;overflow:visible}\n.rx-pl1{transform-origin:30% 80%;animation:rxRise 1.2s .1s var(--rx-e) both}\n.rx-pl2{transform-origin:60% 80%;animation:rxRise 1.2s .25s var(--rx-e) both}\n@keyframes rxRise{from{opacity:0;transform:translateY(40px) skewY(4deg)}to{opacity:1;transform:none}}\n.rx-road{animation:rxFade 1.2s .45s var(--rx-e) both}\n@keyframes rxFade{from{opacity:0}to{opacity:1}}\n.rx-dash{stroke-dasharray:10 16;animation:rxRun 2.4s linear infinite}\n@keyframes rxRun{to{stroke-dashoffset:-104}}\n.rx-door{animation:rxGlow 3.5s ease-in-out infinite}\n@keyframes rxGlow{50%{opacity:.75}}\n.rx-fc{position:absolute;background:rgba(247,246,241,.94);color:var(--rx-f);border-radius:20px;padding:14px 16px;box-shadow:0 24px 50px -20px rgba(0,0,0,.55);font-size:13px;animation:rxFloat 6s ease-in-out infinite,rxFade 1s .9s both}\n.rx-fc b{display:block;font-size:14px;margin-bottom:6px;font-family:\"Inter Tight\",Inter,sans-serif}\n.rx-fc ul{list-style:none;margin:0;padding:0;display:grid;gap:5px}\n.rx-fc li{display:flex;gap:8px;align-items:center}\n.rx-fc li:before{content:\"\";width:16px;height:16px;border-radius:50%;flex:0 0 16px;background:var(--rx-g) url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 8.5l2.2 2.2 4.8-5.2' fill='none' stroke='%230E3B2E' stroke-width='1.8'/%3E%3C/svg%3E\")}\n.rx-fc1{left:-4%;top:6%}\n.rx-fc2{right:0;bottom:4%;width:200px;animation-delay:-3s,1.1s}\n.rx-fc2 svg{display:block;width:100%;height:56px;margin-top:4px}\n.rx-fc3{left:10%;bottom:12%;padding:10px 14px;border-radius:999px;font-weight:700;display:flex;gap:8px;align-items:center;animation-delay:-1.5s,1.3s}\n@keyframes rxFloat{50%{transform:translateY(-10px)}}\n.rx-tk{background:var(--rx-g);color:var(--rx-f);overflow:hidden;padding-block:18px;border-block:1px solid rgba(14,59,46,.15)}\n.rx-tk-t{display:flex;width:max-content;animation:rxTk 38s linear infinite}\n.rx-tk-t span{display:flex;align-items:center;gap:28px;padding-right:28px;font-family:\"Inter Tight\",Inter,sans-serif;font-weight:700;font-size:clamp(18px,2vw,24px);letter-spacing:-.02em;white-space:nowrap}\n.rx-tk-t span:after{content:\"\";width:10px;height:10px;border-radius:3px;background:var(--rx-f);transform:rotate(45deg)}\n@keyframes rxTk{to{transform:translateX(-50%)}}\n.rx-tk:hover .rx-tk-t{animation-play-state:paused}\n.rx-pb-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:56px}\n.rx-pb{padding:30px;border-radius:var(--rx-r);background:#fff;border:1px solid var(--rx-ln);display:flex;flex-direction:column;gap:14px;min-height:240px}\n.rx-pb .rx-n{font-family:\"Inter Tight\",Inter,sans-serif;font-weight:800;font-size:15px;color:var(--rx-gd)}\n.rx-pb h3{font-size:clamp(22px,2.2vw,28px);line-height:1.08}\n.rx-pb p{color:var(--rx-m)}\n.rx-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:24px}\n.rx-bt{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;margin-top:56px}\n.rx-b{position:relative;overflow:hidden;border-radius:var(--rx-r);padding:28px;background:#fff;border:1px solid var(--rx-ln);display:flex;flex-direction:column;gap:10px;min-height:300px;transition:transform .4s var(--rx-e),box-shadow .4s}\n.rx-b:hover{transform:translateY(-4px);box-shadow:0 30px 60px -30px rgba(8,42,32,.35)}\n.rx-b h3{font-size:clamp(22px,2.2vw,30px);line-height:1.05}\n.rx-b p{color:var(--rx-m);max-width:420px}\n.rx-b-4{grid-column:span 4}.rx-b-2{grid-column:span 2}\n.rx-b.rx-dk{background:var(--rx-f);color:var(--rx-w);border-color:transparent}\n.rx-b.rx-dk p{color:var(--rx-s)}\n.rx-b.rx-lm{background:var(--rx-s2)}\n.rx-vis{margin-top:auto;padding-top:18px}\n.rx-mk{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;align-items:center;background:rgba(247,246,241,.06);border:1px solid var(--rx-lnd);border-radius:18px;padding:14px;max-width:460px}\n.rx-mk-img{aspect-ratio:1;border-radius:12px;background:linear-gradient(135deg,var(--rx-gl),var(--rx-g))}\n.rx-mk small{display:block;font-size:12px;color:var(--rx-s)}\n.rx-mk strong{display:block;font-family:\"Inter Tight\",Inter,sans-serif;font-size:24px;letter-spacing:-.02em}\n.rx-mk .rx-bar2{height:8px;border-radius:9px;background:rgba(247,246,241,.14);margin:10px 0 6px;overflow:hidden}\n.rx-mk .rx-bar2 i{display:block;height:100%;width:0;background:var(--rx-g);border-radius:9px;transition:width 1.6s .3s var(--rx-e)}\n.rx-b.in .rx-bar2 i,.rx-b .rx-bar2 i.go{width:72%}\n.rx-mk .rx-buy{margin-top:10px;display:inline-flex;height:38px;align-items:center;padding:0 16px;border-radius:999px;background:var(--rx-g);color:var(--rx-f);font-weight:700;font-size:13px}\n.rx-sw{display:flex;gap:8px}\n.rx-sw i{flex:1;height:64px;border-radius:14px;transition:flex .5s var(--rx-e)}\n.rx-b:hover .rx-sw i:first-child{flex:2}\n.rx-aa{font-family:\"Inter Tight\",Inter,sans-serif;font-weight:800;font-size:64px;letter-spacing:-.05em;line-height:1;margin-bottom:12px;color:var(--rx-f)}\n.rx-spark{width:100%;height:90px;display:block}\n.rx-spark path.l{stroke-dasharray:400;stroke-dashoffset:400;transition:stroke-dashoffset 1.8s .2s var(--rx-e)}\n.rx-b.in .rx-spark path.l{stroke-dashoffset:0}\n.rx-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}\n.rx-rc{font-size:13px;border-radius:14px;background:var(--rx-w);border:1px dashed rgba(14,59,46,.25);padding:12px 14px;display:grid;gap:6px}\n.rx-rc div{display:flex;justify-content:space-between;gap:10px}\n.rx-rc .tt{border-top:1px dashed rgba(14,59,46,.25);padding-top:6px;font-weight:700}\n.rx-rc .ok{color:var(--rx-gd);font-weight:700}\n.rx-gs{font-size:13px;border-radius:14px;background:var(--rx-w);border:1px solid var(--rx-ln);padding:14px}\n.rx-gs u{text-decoration:none;color:#1a0dab;font-size:16px;display:block;margin:2px 0}\n.rx-gs small{color:var(--rx-gd)}\n.rx-tr{background:var(--rx-f)}\n.rx-tr-top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:end}\n.rx-big{font-family:\"Inter Tight\",Inter,sans-serif;font-weight:800;font-size:clamp(96px,16vw,220px);line-height:.8;letter-spacing:-.06em;color:var(--rx-g)}\n.rx-big small{display:block;font-size:.16em;letter-spacing:-.01em;color:var(--rx-s);font-weight:600;margin-top:12px;text-align:right}\n.rx-steps{position:relative;margin-top:64px;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:12px}\n.rx-steps:before{content:\"\";position:absolute;left:0;right:0;top:15px;height:2px;background:var(--rx-lnd)}\n.rx-steps:after{content:\"\";position:absolute;left:0;top:15px;height:2px;width:0;background:var(--rx-g);transition:width 2.4s .2s var(--rx-e)}\n.rx-steps.in:after{width:100%}\n.rx-st{position:relative;padding-top:48px}\n.rx-st:before{content:\"\";position:absolute;left:0;top:6px;width:20px;height:20px;border-radius:50%;background:var(--rx-f);border:2px solid var(--rx-g)}\n.rx-st.rx-meet:before{background:var(--rx-g);box-shadow:0 0 0 6px rgba(142,182,72,.22)}\n.rx-st small{display:inline-block;font-size:12px;font-weight:700;color:var(--rx-gl);letter-spacing:.04em;text-transform:uppercase}\n.rx-st h3{font-size:20px;margin:8px 0 6px!important;line-height:1.1;color:var(--rx-w)}\n.rx-st p{font-size:14px;color:var(--rx-s);line-height:1.5}\n.rx-st .rx-mt{display:inline-flex;margin-top:10px;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;background:var(--rx-g);color:var(--rx-f)}\n.rx-pk{background:var(--rx-s2)}\n.rx-pk-g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:56px;align-items:stretch}\n.rx-p{position:relative;display:flex;flex-direction:column;gap:14px;padding:26px;border-radius:var(--rx-r);background:#fff;border:1px solid var(--rx-ln);transition:transform .4s var(--rx-e),box-shadow .4s}\n.rx-p:hover{transform:translateY(-6px);box-shadow:0 30px 60px -30px rgba(8,42,32,.4)}\n.rx-p h3{font-size:24px;line-height:1.05}\n.rx-p .rx-chip,.rx-cont .rx-chip{align-self:flex-start}\n.rx-p .rx-pr{font-family:\"Inter Tight\",Inter,sans-serif;font-weight:800;font-size:40px;letter-spacing:-.04em;line-height:1}\n.rx-p .rx-pr small{font-size:14px;font-weight:600;letter-spacing:0;color:var(--rx-m)}\n.rx-p > p{color:var(--rx-m);font-size:15px}\n.rx-p ul{list-style:none;margin:0;padding:14px 0 0;border-top:1px solid var(--rx-ln);display:grid;gap:8px;font-size:14px}\n.rx-p li{display:flex;gap:8px}\n.rx-p li:before{content:\"✓\";color:var(--rx-gd);font-weight:800}\n.rx-p .rx-act{margin-top:auto;display:grid;gap:8px;padding-top:8px}\n.rx-p .rx-act a.rx-dt{font-size:14px;font-weight:600;text-align:center;color:var(--rx-f);text-decoration:none;padding:6px}\n.rx-p .rx-act a.rx-dt:hover{text-decoration:underline}\n.rx-p.rx-hot{background:var(--rx-f);color:var(--rx-w);border-color:transparent;box-shadow:0 0 0 2px var(--rx-g),0 40px 80px -40px rgba(8,42,32,.7)}\n.rx-p.rx-hot > p,.rx-p.rx-hot .rx-pr small{color:var(--rx-s)}\n.rx-p.rx-hot ul{border-color:var(--rx-lnd)}\n.rx-p.rx-hot li:before{color:var(--rx-g)}\n.rx-p.rx-hot .rx-act a.rx-dt{color:var(--rx-w)}\n.rx-badge{position:absolute;top:-13px;left:26px;background:var(--rx-g);color:var(--rx-f);font-size:12px;font-weight:800;padding:6px 12px;border-radius:999px}\n.rx-cont{margin-top:14px;display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:24px;align-items:center;padding:24px 28px;border-radius:var(--rx-r);background:#fff;border:1px solid var(--rx-ln)}\n.rx-cont h3{font-size:22px}\n.rx-cont p{color:var(--rx-m);font-size:15px;margin-top:4px!important}\n.rx-cont .rx-pr{font-family:\"Inter Tight\",Inter,sans-serif;font-weight:800;font-size:32px;letter-spacing:-.03em;white-space:nowrap}\n.rx-cont .rx-pr small{font-size:14px;font-weight:600;color:var(--rx-m);letter-spacing:0}\n.rx-swipe{display:none;justify-content:center;font-size:13px;font-weight:600;color:var(--rx-gd);margin:0}\n.rx-note{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px 20px;font-size:14px;color:var(--rx-m)}\n.rx-note a{font-weight:600}\n.rx-cmp{margin-top:48px;border-radius:var(--rx-r);border:1px solid var(--rx-ln);overflow:hidden;background:#fff}\n.rx-cmp-sc{overflow-x:auto}\n.rx-cmp table{width:100%;border-collapse:collapse;min-width:720px;font-size:15px}\n.rx-cmp th,.rx-cmp td{padding:18px 22px;text-align:left;border-bottom:1px solid var(--rx-ln);vertical-align:top}\n.rx-cmp thead th{font-family:\"Inter Tight\",Inter,sans-serif;font-size:18px;letter-spacing:-.01em;background:var(--rx-w)}\n.rx-cmp tbody th{font-weight:600;color:var(--rx-m);width:20%}\n.rx-cmp td.rx-us,.rx-cmp th.rx-us{width:30%}\n.rx-cmp .rx-us{background:rgba(142,182,72,.12);font-weight:600}\n.rx-cmp thead .rx-us{background:var(--rx-f);color:var(--rx-w)}\n.rx-cmp tr:last-child th,.rx-cmp tr:last-child td{border-bottom:0}\n.rx-cs{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:0;border-radius:32px;overflow:hidden;background:var(--rx-f);color:var(--rx-w)}\n.rx-cs-t{padding:clamp(32px,5vw,64px);display:flex;flex-direction:column;gap:18px}\n.rx-cs-t h2{font-size:clamp(32px,4vw,52px)}\n.rx-cs-t p{color:var(--rx-s);font-size:17px;max-width:480px}\n.rx-cs-v{position:relative;background:radial-gradient(500px 300px at 70% 30%,rgba(142,182,72,.35),transparent 70%),var(--rx-f2);display:grid;place-items:center;padding:40px}\n.rx-rcpt{width:min(320px,100%);background:var(--rx-w);color:var(--rx-f);border-radius:20px;padding:22px;font-size:14px;display:grid;gap:10px;box-shadow:0 40px 80px -30px rgba(0,0,0,.6);transform:rotate(-3deg)}\n.rx-rcpt b{font-family:\"Inter Tight\",Inter,sans-serif;font-size:16px}\n.rx-rcpt div{display:flex;justify-content:space-between;gap:10px}\n.rx-rcpt .rx-bad{color:#B3261E;font-weight:700}\n.rx-rcpt .rx-strk{text-decoration:line-through;color:var(--rx-m)}\n.rx-rcpt .rx-fix{margin-top:6px;padding:10px 12px;border-radius:12px;background:var(--rx-s2);font-weight:600}\n.rx-fq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px;align-items:start}\n.rx-fq-l{position:sticky;top:120px}\n.rx-fq details{border-bottom:1px solid var(--rx-ln)}\n.rx-fq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;align-items:center;padding:24px 0;font-family:\"Inter Tight\",Inter,sans-serif;font-weight:600;font-size:clamp(18px,1.8vw,22px);letter-spacing:-.015em}\n.rx-fq summary::-webkit-details-marker{display:none}\n.rx-fq summary i{flex:0 0 36px;height:36px;border-radius:50%;border:1px solid var(--rx-ln);display:grid;place-items:center;font-style:normal;font-size:20px;transition:transform .3s var(--rx-e),background .3s}\n.rx-fq details[open] summary i{transform:rotate(45deg);background:var(--rx-g);border-color:var(--rx-g)}\n.rx-fq details p{padding:0 56px 24px 0;color:var(--rx-m);font-size:16px}\n.rx-end{position:relative;overflow:hidden;background:radial-gradient(800px 400px at 50% 0%,rgba(142,182,72,.25),transparent 70%),var(--rx-f);color:var(--rx-w);text-align:center}\n.rx-end h2{font-size:clamp(40px,7vw,96px);max-width:900px;margin:0 auto!important}\n.rx-end .rx-lead{margin-left:auto!important;margin-right:auto!important}\n.rx-paths{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:48px;text-align:left}\n.rx-path{display:flex;flex-direction:column;gap:10px;padding:26px;border-radius:var(--rx-r);background:rgba(255,255,255,.05);border:1px solid var(--rx-lnd);text-decoration:none;color:var(--rx-w)!important;transition:background .3s,transform .4s var(--rx-e)}\n.rx-path:hover{background:rgba(142,182,72,.14);transform:translateY(-4px)}\n.rx-path b{font-family:\"Inter Tight\",Inter,sans-serif;font-size:22px;letter-spacing:-.02em}\n.rx-path span{color:var(--rx-s);font-size:15px}\n.rx-path em{margin-top:auto;padding-top:10px;font-style:normal;font-weight:700;color:var(--rx-g)}\n@media(max-width:1080px){.rx-pk-g{grid-template-columns:repeat(2,minmax(0,1fr))}.rx-steps{grid-template-columns:repeat(4,minmax(0,1fr));row-gap:32px}.rx-steps:before,.rx-steps:after{display:none}}\n@media(max-width:900px){.rx-hero-g,.rx-cs,.rx-fq{grid-template-columns:minmax(0,1fr)}.rx-art{justify-self:center;max-width:520px}.rx-pb-g,.rx-paths{grid-template-columns:minmax(0,1fr)}.rx-bt{grid-template-columns:minmax(0,1fr)}.rx-b-4,.rx-b-2{grid-column:auto}.rx-b{min-height:0}.rx-fq-l{position:static}.rx-tr-top{grid-template-columns:minmax(0,1fr)}.rx-big small{text-align:left}.rx-cont{grid-template-columns:minmax(0,1fr)}}\n@media(max-width:640px){.rx-rx{grid-template-columns:minmax(0,1fr)}.rx-pk-g{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:calc(-1 * max(20px,env(safe-area-inset-left)));padding:16px max(20px,env(safe-area-inset-left)) 12px;scrollbar-width:none}.rx-pk-g::-webkit-scrollbar{display:none}.rx-p{flex:0 0 84%;scroll-snap-align:center}.rx-pk-g .rx-p:hover{transform:none}.rx-pb{min-height:0;padding:24px}.rx-mk{grid-template-columns:72px minmax(0,1fr)}.rx-mk .rx-buy{white-space:nowrap}.rx-swipe{display:flex!important}.rx-steps{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:calc(-1 * max(20px,env(safe-area-inset-left)));padding-inline:max(20px,env(safe-area-inset-left));padding-bottom:8px}.rx-st{flex:0 0 72%;scroll-snap-align:start;background:rgba(255,255,255,.05);border:1px solid var(--rx-lnd);border-radius:20px;padding:56px 18px 20px}.rx-st:before{left:18px;top:18px}.rx-fc1{left:0;top:0}.rx-fc2{width:170px}.rx-fq details p{padding-right:0}}\n\n.rx-rxc{margin-top:28px;max-width:600px;padding:22px;border-radius:24px;background:#F7F6F1;color:#0E3B2E;box-shadow:0 24px 60px -24px rgba(0,0,0,.55),0 0 0 1px rgba(142,182,72,.55)}\n.rx-rxc-h{display:grid;gap:6px;margin-bottom:16px}\n.rx-rxc-tag{justify-self:start;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#0E3B2E;background:#B9DA7E;border-radius:999px;padding:5px 12px}\n.rx-rxc-h b{font-size:clamp(20px,2.2vw,24px);line-height:1.15;letter-spacing:-.02em;text-wrap:balance}\n.rx-rxc-h small{font-size:15px;line-height:1.45;color:rgba(14,59,46,.75)}\n.rx-rxc-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}\n.rx-rxc-g .rx-full{grid-column:1/-1}\n.rx-rxc-g label{display:grid;gap:6px;font-size:13px;font-weight:600;color:#0E3B2E;min-width:0}\n.rx-rxc-g input,.rx-rxc-g textarea{width:100%;min-width:0;box-sizing:border-box;border-radius:14px;border:1px solid rgba(14,59,46,.22);background:#fff;padding:0 14px;font:inherit;font-size:16px;font-weight:400;color:#0E3B2E}\n.rx-rxc-g input{height:50px}\n.rx-rxc-g textarea{padding:12px 14px;min-height:96px;resize:vertical;line-height:1.45}\n.rx-rxc-g input:focus,.rx-rxc-g textarea:focus{outline:2px solid #4f7d1c;outline-offset:0;border-color:transparent}\n.rx-rxc-g .rx-btn{height:54px;border-radius:16px;justify-content:center;width:100%;font-size:16px}\n.rx-rxc-n{margin-top:12px;font-size:13px;color:rgba(14,59,46,.7);display:flex;flex-wrap:wrap;gap:4px 14px}\n.rx-rxc .rx-ok{margin-top:0;background:rgba(142,182,72,.18);color:#0E3B2E}\n@media (max-width:640px){.rx-rxc{padding:18px;margin-top:24px}.rx-rxc-g{grid-template-columns:minmax(0,1fr)}}\n.rx-hero .rx-art{display:none}.rx-hero-g{align-items:center}@media (min-width:901px){.rx-hero .rx-rxc{margin-top:0;justify-self:end;width:100%}}\n@media (max-width:900px){.rx-hero .rx-hero-alt{display:none}.rx-hero .rx-rxc{margin-top:8px}}\n.rx-btn.rx-btn-pp{background:#FFC439;color:#111;border:0}.rx-btn.rx-btn-pp:hover{background:#f2b52a;color:#111}\n</style>\n{%- assign rt = routes.root_url -%}{%- if rt == '/' -%}{%- assign rt = '' -%}{%- endif -%}\n{%- unless request.locale.iso_code == 'en' -%}\n<div class=\"rx rx-page\">\n<section class=\"rx-hero rx-dark\" id=\"raiox\"><div class=\"rx-w rx-hero-g\">\n<div>\n<span class=\"rx-pill\"><i></i>Exclusivo para lojas Shopify</span>\n<h1>Sua loja Shopify recebe visita, mas <em>vende pouco?<svg viewBox=\"0 0 300 20\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><path d=\"M2 14 C 60 4, 140 4, 298 12\" fill=\"none\" stroke=\"#8EB648\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg></em></h1>\n<p class=\"rx-lead\">A Rumera descobre o que trava suas vendas e conserta: loja pronta para vender, marca com cara nova e números para decidir. Tudo em 10 dias úteis.</p>\n\n<div class=\"rx-hero-alt\"><a class=\"rx-btn rx-btn-ghost\" href=\"#pacotes\">Ver pacotes e preços <span class=\"rx-ar\">→</span></a><a class=\"rx-lk\" href=\"/pages/contato#agenda\">ou marque uma conversa</a></div>\n</div>\n<div class=\"rx-rxc\" id=\"raiox-form\"><div class=\"rx-rxc-h\"><span class=\"rx-rxc-tag\">Raio-X grátis</span><b>Descubra o que trava a venda da sua loja</b><small>Você recebe um documento em PDF com 3 correções para a página que mais vende.</small></div>\n{%- form 'customer', id: 'rx-raiox-form' -%}\n{%- if form.posted_successfully? -%}<p class=\"rx-ok\" role=\"status\">Pedido recebido! Confira seu e-mail: a Rumera responde em até 1 dia útil.</p>{%- else -%}\n<div class=\"rx-who\" role=\"radiogroup\" aria-label=\"Você já tem loja?\"><label><input type=\"radio\" name=\"rx-who\" value=\"tem\" checked>Já tenho loja Shopify</label><label><input type=\"radio\" name=\"rx-who\" value=\"nao\">Ainda não tenho loja</label></div><input type=\"hidden\" name=\"contact[tags]\" value=\"raio-x,raiox-pt,raiox-home\"><input type=\"hidden\" name=\"contact[accepts_marketing]\" value=\"true\">\n<div class=\"rx-rxc-g\"><label for=\"rx-nome\">Seu nome<input id=\"rx-nome\" type=\"text\" name=\"contact[first_name]\" autocomplete=\"name\" required></label><label for=\"rx-mail\">Seu e-mail<input id=\"rx-mail\" type=\"email\" name=\"contact[email]\" autocomplete=\"email\" required></label><label class=\"rx-full\" for=\"rx-loja\">Link da sua loja<input id=\"rx-loja\" type=\"text\" inputmode=\"url\" autocapitalize=\"off\" autocorrect=\"off\" spellcheck=\"false\" name=\"contact[note][Loja]\" placeholder=\"minhaloja.com.br\" required></label><label class=\"rx-full\" for=\"rx-desc\">Conte sobre a sua loja<textarea id=\"rx-desc\" name=\"contact[note][Mensagem]\" rows=\"3\" placeholder=\"O que você vende, há quanto tempo e o que mais te incomoda hoje nas vendas.\" required></textarea></label><button class=\"rx-btn rx-btn-lime rx-full\" type=\"submit\">Pedir meu Raio-X grátis <span class=\"rx-ar\">→</span></button></div><p style=\"margin:10px 0 0;font-size:12px;line-height:1.45;color:rgba(14,59,46,.7)\">Ao pedir, você aceita receber o Raio-X e e-mails da Rumera. Dá para sair quando quiser.</p>\n{%- if form.errors -%}<p class=\"rx-ok\" role=\"alert\">Confira os campos e tente de novo.</p>{%- endif -%}\n{%- endif -%}\n{%- endform -%}\n<div class=\"rx-rxc-n\"><span>Sem custo e sem compromisso</span><span>4 vagas por semana</span></div></div>\n<div class=\"rx-art\" aria-hidden=\"true\">\n<svg class=\"rx-scene\" viewBox=\"0 0 600 560\">\n<defs><linearGradient id=\"rxL\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#C6E58C\"/><stop offset=\"1\" stop-color=\"#8EB648\"/></linearGradient><linearGradient id=\"rxS\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#EAF1DF\"/><stop offset=\"1\" stop-color=\"#C9D8B8\"/></linearGradient><linearGradient id=\"rxR\" x1=\"0\" y1=\"1\" x2=\"1\" y2=\"0\"><stop offset=\"0\" stop-color=\"#F7F6F1\"/><stop offset=\"1\" stop-color=\"#F7F6F1\" stop-opacity=\".7\"/></linearGradient><radialGradient id=\"rxD\" cx=\".5\" cy=\".5\" r=\".5\"><stop offset=\"0\" stop-color=\"#F7F6F1\"/><stop offset=\"1\" stop-color=\"#F7F6F1\" stop-opacity=\"0\"/></radialGradient></defs>\n<g class=\"rx-pl2\"><path d=\"M300 70 L470 150 L470 372 L300 352 Z\" fill=\"url(#rxS)\"/></g>\n<g class=\"rx-pl1\"><path d=\"M96 150 L320 236 L320 420 L96 486 Z\" fill=\"url(#rxL)\"/></g>\n<g class=\"rx-door\"><circle cx=\"520\" cy=\"300\" r=\"70\" fill=\"url(#rxD)\" opacity=\".35\"/><path d=\"M500 252 h44 v74 h-44 z\" fill=\"#0A2E24\" stroke=\"#D9E1CE\" stroke-width=\"4\"/><path d=\"M544 252 l22 -8 v90 l-22 -8 z\" fill=\"#D9E1CE\"/></g>\n<g class=\"rx-road\"><path d=\"M-10 560 C 120 520, 250 488, 330 420 C 390 368, 420 336, 500 326 L 544 324 C 470 336, 452 360, 404 410 C 330 488, 230 540, 160 580 Z\" fill=\"url(#rxR)\"/>\n<path class=\"rx-dash\" d=\"M90 560 C 200 520, 300 470, 360 412 C 410 364, 440 340, 520 326\" fill=\"none\" stroke=\"#8EB648\" stroke-width=\"4\" stroke-linecap=\"round\"/></g>\n</svg>\n<div class=\"rx-fc rx-fc1\"><b>Raio-X da loja</b><ul><li>Frete e cupom conferidos</li><li>Analytics e Clarity ligados</li><li>SEO revisado</li></ul></div>\n<div class=\"rx-fc rx-fc2\"><b>Vendas com as mesmas visitas</b><svg viewBox=\"0 0 200 56\"><path d=\"M0 46 C 30 44, 50 40, 70 38 S 110 30, 130 22 S 170 10, 200 6\" fill=\"none\" stroke=\"#8EB648\" stroke-width=\"3\"/><path d=\"M0 46 C 30 44, 50 40, 70 38 S 110 30, 130 22 S 170 10, 200 6 L200 56 L0 56Z\" fill=\"#8EB648\" opacity=\".15\"/></svg></div>\n<div class=\"rx-fc rx-fc3\"><span class=\"rx-chip\" style=\"background:#0E3B2E;color:#F7F6F1\">10 dias</span> Loja nova no ar</div>\n</div>\n</div></section>\n<div class=\"rx-tk\" aria-label=\"Diferenciais\"><div class=\"rx-tk-t\"><span>Só lojas Shopify</span><span>10 dias úteis</span><span>Preço na mesa</span><span>Só 2 reuniões</span><span>Analytics, Clarity e SEO</span><span>Sem fidelidade</span><span>Marca e conversão juntas</span><span aria-hidden=\"true\">Só lojas Shopify</span><span aria-hidden=\"true\">10 dias úteis</span><span aria-hidden=\"true\">Preço na mesa</span><span aria-hidden=\"true\">Só 2 reuniões</span><span aria-hidden=\"true\">Analytics, Clarity e SEO</span><span aria-hidden=\"true\">Sem fidelidade</span><span aria-hidden=\"true\">Marca e conversão juntas</span></div></div>\n<section class=\"rx-sec\"><div class=\"rx-w\">\n<div data-rx><span class=\"rx-k\">O problema</span><h2 class=\"rx-h2\">Anúncio traz gente.<br>A loja deixa ir embora.</h2></div>\n<div class=\"rx-pb-g\">\n<div class=\"rx-pb\" data-rx><span class=\"rx-n\">01</span><h3>Muita visita, pouco pedido</h3><p>A pessoa entra, olha e sai. Você paga o clique e não sabe onde ela desistiu.</p></div>\n<div class=\"rx-pb\" data-rx><span class=\"rx-n\">02</span><h3>A loja parece amadora</h3><p>Perto da concorrência, sua marca não passa a confiança que o seu produto merece.</p></div>\n<div class=\"rx-pb\" data-rx><span class=\"rx-n\">03</span><h3>Decisão no achismo</h3><p>Sem números ligados, cada mudança é um chute. E chute custa caro.</p></div>\n</div></div></section>\n<section class=\"rx-sec\" style=\"padding-top:0\"><div class=\"rx-w\">\n<div class=\"rx-head\" data-rx><div><span class=\"rx-k\">O que a Rumera faz</span><h2 class=\"rx-h2\">Mais vendas com<br>as mesmas visitas.</h2></div><p class=\"rx-lead\" style=\"max-width:420px\">Marca, loja e dados resolvidos no mesmo passe, por uma pessoa sênior, numa trilha com começo, meio e entrega.</p></div>\n<div class=\"rx-bt\">\n<article class=\"rx-b rx-b-4 rx-dk\" data-rx><h3>Loja que vende</h3><p>Página inicial, produto, sacola e finalização da compra arrumadas para a cliente achar, entender e comprar. Tudo testado no celular.</p>\n<div class=\"rx-vis\"><div class=\"rx-mk\"><div class=\"rx-mk-img\"></div><div><small>Produto em destaque</small><strong>R$ 89,90</strong><div class=\"rx-bar2\"><i></i></div><small>Faltam R$ 30 para o frete grátis</small><span class=\"rx-buy\">Comprar agora</span></div></div></div></article>\n<article class=\"rx-b rx-b-2 rx-lm\" data-rx><div class=\"rx-aa\">Aa</div><h3>Marca com cara nova</h3><p>Posicionamento, cores, letras e textos que passam confiança.</p><div class=\"rx-vis rx-sw\"><i style=\"background:#0E3B2E\"></i><i style=\"background:#8EB648\"></i><i style=\"background:#D9E1CE\"></i><i style=\"background:#F7F6F1;border:1px solid rgba(14,59,46,.15)\"></i></div></article>\n<article class=\"rx-b rx-b-2\" data-rx><h3>Decisão com dados</h3><p>Analytics, Clarity e Search Console configurados e conferidos.</p><div class=\"rx-vis\"><svg class=\"rx-spark\" viewBox=\"0 0 300 90\" preserveAspectRatio=\"none\"><path d=\"M0 80 C 40 78, 70 70, 100 64 S 160 50, 190 36 S 250 14, 300 8 L300 90 L0 90Z\" fill=\"#8EB648\" opacity=\".14\"/><path class=\"l\" d=\"M0 80 C 40 78, 70 70, 100 64 S 160 50, 190 36 S 250 14, 300 8\" fill=\"none\" stroke=\"#4E7322\" stroke-width=\"3\"/></svg><div class=\"rx-tags\"><span class=\"rx-chip\">Analytics</span><span class=\"rx-chip\">Clarity</span><span class=\"rx-chip\">Search Console</span></div></div></article>\n<article class=\"rx-b rx-b-2\" data-rx><h3>Oferta sem pegadinha</h3><p>Compra de teste para conferir frete, cupom e kit antes da cliente.</p><div class=\"rx-vis rx-rc\"><div><span>Subtotal</span><span>R$ 90,00</span></div><div><span>Cupom</span><span>− R$ 9,00</span></div><div><span>Frete</span><span class=\"ok\">Grátis ✓</span></div><div class=\"tt\"><span>Total</span><span>R$ 81,00</span></div></div></article>\n<article class=\"rx-b rx-b-2\" data-rx><h3>Achada no Google</h3><p>SEO de títulos, descrições e fotos para aparecer melhor na busca.</p><div class=\"rx-vis rx-gs\"><small>sualoja.com.br › produto</small><u>Seu produto | Sua Loja</u><span style=\"color:#55665C\">Descrição clara, com o que a cliente procura…</span></div></article>\n</div></div></section>\n<section class=\"rx-sec rx-tr rx-dark\" id=\"como\"><div class=\"rx-w\">\n<div class=\"rx-tr-top\" data-rx><div><span class=\"rx-k\">Como funciona</span><h2 class=\"rx-h2\">Uma trilha com começo,<br>meio e entrega.</h2><p class=\"rx-lead\">Só duas reuniões. O resto você aprova por mensagem e vídeo curto, sem parar a loja: tudo é feito numa cópia e só vai ao ar com o seu ok.</p></div><div class=\"rx-big\">10<small>dias úteis</small></div></div>\n<div class=\"rx-steps\" data-rx>\n<div class=\"rx-st\"><small>Antes</small><h3>Preparação</h3><p>Primeira leitura da loja, números de partida, briefing e acessos.</p></div>\n<div class=\"rx-st\"><small>Dia 1</small><h3>Medição</h3><p>Analytics, Clarity e Search Console conferidos.</p></div>\n<div class=\"rx-st rx-meet\"><small>Dias 2 e 3</small><h3>Diagnóstico</h3><p>Página por página e compra de teste.</p><span class=\"rx-mt\">Reunião 1</span></div>\n<div class=\"rx-st\"><small>Dias 4 e 5</small><h3>Marca</h3><p>Cara nova aprovada e aplicada na loja.</p></div>\n<div class=\"rx-st\"><small>Dias 6 a 8</small><h3>Loja que vende</h3><p>Vitrine, decisão e fechamento.</p></div>\n<div class=\"rx-st\"><small>Dia 9</small><h3>Publicação</h3><p>SEO, testes no celular e loja no ar.</p></div>\n<div class=\"rx-st rx-meet\"><small>Dia 10</small><h3>Entrega</h3><p>Antes e depois e o plano dos 30 dias seguintes.</p><span class=\"rx-mt\">Reunião 2</span></div>\n</div></div></section>\n<style>\n.rx-p-for{font-size:15px;line-height:1.45;margin:10px 0 2px;color:inherit}.rx-p-for span,.rx-p-end span,.rx-p-lbl{display:block;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;opacity:.7;margin-bottom:4px}\n.rx-p-lbl{margin:14px 0 6px}.rx-p-end{font-size:15px;line-height:1.45;margin:14px 0 0;padding-top:14px;border-top:1px solid rgba(14,59,46,.12)}.rx-hot .rx-p-end{border-color:rgba(247,246,241,.2)}\n.rx-cmp{margin-top:40px;background:#fff;border-radius:24px;padding:8px 0;overflow-x:auto;-webkit-overflow-scrolling:touch}.rx-cmp h3{font-size:18px;margin:16px 20px 8px}\n.rx-cmp table{width:100%;min-width:560px;border-collapse:collapse;font-size:14px}.rx-cmp th,.rx-cmp td{padding:12px 14px;border-top:1px solid rgba(14,59,46,.08);text-align:center}.rx-cmp th[scope=row]{text-align:left;font-weight:500;position:sticky;left:0;background:#fff;min-width:170px}\n.rx-cmp thead th{font-size:13px;font-weight:700;border-top:0;vertical-align:bottom}.rx-cmp thead th.hot{color:#5f8a22}.rx-cmp .y{color:#4f7d1c;font-weight:700;font-size:16px}.rx-cmp .n{color:rgba(14,59,46,.3)}.rx-cmp-p td{font-weight:600}\n@media(max-width:700px){.rx-cmp th[scope=row]{min-width:150px;font-size:13px}}\n</style>\n<section class=\"rx-sec rx-pk\" id=\"pacotes\"><div class=\"rx-w\">\n{% render 'rx-lz-home', part: 'switch' %}\n<div class=\"rx-head\" data-rx><div><span class=\"rx-k\">Pacotes e preços</span><h2 class=\"rx-h2\">Qual pacote resolve<br>o problema da sua loja?</h2></div><p class=\"rx-lead\" style=\"max-width:420px\">Comece pelo problema que você sente hoje. Cada pacote tem preço, prazo e entrega fechados. Pix ou cartão parcelado. Na dúvida, <a href=\"/pages/contato#agenda\">marque 30 minutos</a>.</p></div>\n<div class=\"rx-pk-g\" id=\"rx-pk-g\">\n{%- assign p = all_products['diagnostico-da-loja'] -%}\n<article class=\"rx-p\" data-rx><span class=\"rx-chip\">3 dias úteis</span><h3>Diagnóstico da loja</h3><p class=\"rx-p-for\"><span>Para quando</span>você não sabe por que a loja vende pouco.</p><div class=\"rx-pr\">{{ p.price | money_without_trailing_zeros }}</div><p class=\"rx-p-lbl\">O que a Rumera faz</p><ul><li>Analisa marca e loja, página por página</li><li>Faz uma compra de teste (frete, cupom, kit)</li><li>Confere Analytics, Clarity e SEO</li></ul><p class=\"rx-p-end\"><span>No fim, você tem</span>a lista do que consertar, na ordem certa, explicada em 1 reunião.</p><div class=\"rx-act\"><a class=\"rx-btn rx-btn-dark\" href=\"/cart/add?id={{ p.selected_or_first_available_variant.id }}&quantity=1\">Contratar</a><a class=\"rx-dt\" href=\"{{ p.url }}\">Ver detalhes</a></div></article>{%- assign p = all_products['pacote-conversao'] -%}\n<article class=\"rx-p\" data-rx><span class=\"rx-chip\">6 dias úteis</span><h3>Pacote Conversão</h3><p class=\"rx-p-for\"><span>Para quando</span>a marca está boa, mas a visita não vira pedido.</p><div class=\"rx-pr\">{{ p.price | money_without_trailing_zeros }}</div><p class=\"rx-p-lbl\">O que a Rumera faz</p><ul><li>Tudo do Diagnóstico</li><li>Conserta produto, sacola e checkout no seu tema</li><li>Testa no celular e liga Analytics e Clarity</li></ul><p class=\"rx-p-end\"><span>No fim, você tem</span>a loja consertada onde mais trava a venda, com antes e depois medido.</p><div class=\"rx-act\"><a class=\"rx-btn rx-btn-dark\" href=\"/cart/add?id={{ p.selected_or_first_available_variant.id }}&quantity=1\">Contratar</a><a class=\"rx-dt\" href=\"{{ p.url }}\">Ver detalhes</a></div></article>{%- assign p = all_products['pacote-revitalizacao'] -%}\n<article class=\"rx-p\" data-rx><span class=\"rx-chip\">6 dias úteis</span><h3>Pacote Revitalização</h3><p class=\"rx-p-for\"><span>Para quando</span>a loja parece amadora ou igual a todas.</p><div class=\"rx-pr\">{{ p.price | money_without_trailing_zeros }}</div><p class=\"rx-p-lbl\">O que a Rumera faz</p><ul><li>Tudo do Diagnóstico</li><li>Define o que a sua marca promete</li><li>Cria cores, letras e textos novos e aplica na loja</li></ul><p class=\"rx-p-end\"><span>No fim, você tem</span>marca nova na loja inteira e um guia simples para manter o padrão.</p><div class=\"rx-act\"><a class=\"rx-btn rx-btn-dark\" href=\"/cart/add?id={{ p.selected_or_first_available_variant.id }}&quantity=1\">Contratar</a><a class=\"rx-dt\" href=\"{{ p.url }}\">Ver detalhes</a></div></article>{%- assign p = all_products['pacote-completo-marca-conversao'] -%}\n<article class=\"rx-p rx-hot\" data-rx><span class=\"rx-badge\">Mais completo</span><span class=\"rx-chip\" style=\"background:rgba(142,182,72,.2);color:#F7F6F1\">10 dias úteis</span><h3>Pacote Completo</h3><p class=\"rx-p-for\"><span>Para quando</span>você quer arrumar marca e vendas de uma vez.</p><div class=\"rx-pr\">{{ p.price | money_without_trailing_zeros }}</div><p class=\"rx-p-lbl\">O que a Rumera faz</p><ul><li>Tudo dos pacotes Conversão e Revitalização</li><li>Configura Analytics, Clarity e SEO</li><li>Só 2 reuniões: diagnóstico e entrega</li></ul><p class=\"rx-p-end\"><span>No fim, você tem</span>a loja com marca nova e consertada, o Analytics e o Clarity mostrando onde as pessoas desistem e um plano do que fazer nos 30 dias seguintes.</p><div class=\"rx-act\"><a class=\"rx-btn rx-btn-lime\" href=\"/cart/add?id={{ p.selected_or_first_available_variant.id }}&quantity=1\">Contratar</a><a class=\"rx-dt\" href=\"{{ p.url }}\">Ver detalhes</a></div></article>\n</div>\n<p class=\"rx-swipe\" aria-hidden=\"true\">Arraste para ver os 4 pacotes →</p>\n<div class=\"rx-cmp\" data-rx><h3>Compare o que entra em cada pacote</h3><table><thead><tr><th scope=\"col\"><span class=\"visually-hidden\">Item</span></th><th scope=\"col\">Diagnóstico</th><th scope=\"col\">Conversão</th><th scope=\"col\">Revitalização</th><th scope=\"col\" class=\"hot\">Completo</th></tr></thead><tbody><tr><th scope=\"row\">Lista de melhorias por gravidade</th><td><span class=\"y\" aria-label=\"incluso\">✓</span></td><td><span class=\"y\" aria-label=\"incluso\">✓</span></td><td><span class=\"y\" aria-label=\"incluso\">✓</span></td><td><span class=\"y\" aria-label=\"incluso\">✓</span></td></tr><tr><th scope=\"row\">Compra de teste</th><td><span class=\"y\" aria-label=\"incluso\">✓</span></td><td><span class=\"y\" aria-label=\"incluso\">✓</span></td><td><span class=\"y\" aria-label=\"incluso\">✓</span></td><td><span class=\"y\" aria-label=\"incluso\">✓</span></td></tr><tr><th scope=\"row\">Consertos em produto, sacola e checkout</th><td><span class=\"n\" aria-label=\"não incluso\">–</span></td><td><span class=\"y\" aria-label=\"incluso\">✓</span></td><td><span class=\"n\" aria-label=\"não incluso\">–</span></td><td><span class=\"y\" aria-label=\"incluso\">✓</span></td></tr><tr><th scope=\"row\">Marca nova (promessa, cores, textos)</th><td><span class=\"n\" aria-label=\"não incluso\">–</span></td><td><span class=\"n\" aria-label=\"não incluso\">–</span></td><td><span class=\"y\" aria-label=\"incluso\">✓</span></td><td><span class=\"y\" aria-label=\"incluso\">✓</span></td></tr><tr><th scope=\"row\">Analytics e Clarity medindo as mudanças</th><td><span class=\"n\" aria-label=\"não incluso\">–</span></td><td><span class=\"y\" aria-label=\"incluso\">✓</span></td><td><span class=\"n\" aria-label=\"não incluso\">–</span></td><td><span class=\"y\" aria-label=\"incluso\">✓</span></td></tr><tr><th scope=\"row\">SEO configurado</th><td><span class=\"n\" aria-label=\"não incluso\">–</span></td><td><span class=\"n\" aria-label=\"não incluso\">–</span></td><td><span class=\"n\" aria-label=\"não incluso\">–</span></td><td><span class=\"y\" aria-label=\"incluso\">✓</span></td></tr><tr><th scope=\"row\">Antes e depois de cada tela</th><td><span class=\"n\" aria-label=\"não incluso\">–</span></td><td><span class=\"y\" aria-label=\"incluso\">✓</span></td><td><span class=\"y\" aria-label=\"incluso\">✓</span></td><td><span class=\"y\" aria-label=\"incluso\">✓</span></td></tr><tr><th scope=\"row\">Plano dos 30 dias seguintes (próximas melhorias e números a acompanhar)</th><td><span class=\"n\" aria-label=\"não incluso\">–</span></td><td><span class=\"n\" aria-label=\"não incluso\">–</span></td><td><span class=\"n\" aria-label=\"não incluso\">–</span></td><td><span class=\"y\" aria-label=\"incluso\">✓</span></td></tr><tr class=\"rx-cmp-p\"><th scope=\"row\">Prazo</th><td>3 dias</td><td>6 dias</td><td>6 dias</td><td>10 dias</td></tr></tbody></table></div>\n{%- assign p = all_products['conversao-continua-mensal'] -%}\n<div class=\"rx-cont\" data-rx><div><span class=\"rx-chip\">Depois do pacote</span><h3 style=\"margin-top:10px\">Conversão Contínua</h3><p>Para quem já arrumou a loja e quer seguir melhorando todo mês: leitura dos números, o próximo conserto feito e medido e um relatório simples. Pausa quando quiser.</p></div><div class=\"rx-pr\">{{ p.price | money_without_trailing_zeros }} <small>por mês</small></div><a class=\"rx-btn rx-btn-ghost\" href=\"{{ p.url }}\">Saber mais <span class=\"rx-ar\">→</span></a></div>\n<div class=\"rx-note\"><span>✓ Sem fidelidade</span><span>✓ O Diagnóstico vira crédito de 100% em 30 dias</span><span>✓ Pelo menos 15 melhorias ou o Diagnóstico volta</span></div>\n</div></section>\n{% render 'rx-lz-home', part: 'band' %}\n<section class=\"rx-sec\"><div class=\"rx-w\">\n<div data-rx><span class=\"rx-k\">Por que a Rumera</span><h2 class=\"rx-h2\">Nem freela solto,<br>nem agência cara.</h2></div>\n<div class=\"rx-cmp\" data-rx><div class=\"rx-cmp-sc\"><table><thead><tr><th scope=\"col\"><span class=\"visually-hidden\">Critério</span></th><th scope=\"col\" class=\"rx-us\">Rumera</th><th scope=\"col\">Freelancer</th><th scope=\"col\">Agência</th></tr></thead><tbody>\n<tr><th scope=\"row\">Preço</th><td class=\"rx-us\">R$ 1.900 a R$ 9.900, publicado no site</td><td>R$ 100 a R$ 750 por tarefa</td><td>A partir de US$ 5 mil</td></tr>\n<tr><th scope=\"row\">Prazo</th><td class=\"rx-us\">3 a 10 dias úteis</td><td>Depende da agenda</td><td>Costuma levar semanas</td></tr>\n<tr><th scope=\"row\">Marca e conversão</th><td class=\"rx-us\">No mesmo passe, pela mesma pessoa</td><td>Um ou outro</td><td>Times separados</td></tr>\n<tr><th scope=\"row\">Dados configurados</th><td class=\"rx-us\">Sempre: Analytics, Clarity e SEO</td><td>Raramente</td><td>Às vezes</td></tr>\n<tr><th scope=\"row\">Reuniões</th><td class=\"rx-us\">Só 2</td><td>Várias</td><td>Muitas</td></tr>\n</tbody></table></div></div>\n</div></section>\n<section class=\"rx-sec\" style=\"padding-top:0\"><div class=\"rx-w\"><div class=\"rx-cs rx-dark\" data-rx>\n<div class=\"rx-cs-t\"><span class=\"rx-k\">Veja um case da Rumera</span><h2>O banner prometia frete grátis. O checkout cobrava R$ 10.</h2><p>Numa loja de beleza com tudo a R$ 30, uma compra de teste achou a conta que ninguém tinha feito. Veja o que mais mudou.</p><div><a class=\"rx-btn rx-btn-lime\" href=\"/pages/case\">Ver o case completo <span class=\"rx-ar\">→</span></a></div></div>\n<div class=\"rx-cs-v\" aria-hidden=\"true\"><div class=\"rx-rcpt\"><b>Compra de teste</b><div><span>3 itens × R$ 30</span><span>R$ 90,00</span></div><div><span>Cupom 10%</span><span>− R$ 9,00</span></div><div><span>Frete</span><span class=\"rx-bad\">R$ 10,00</span></div><div><span class=\"rx-strk\">\"Frete grátis com 3 itens\"</span></div><div class=\"rx-fix\">Corrigido: frete grátis a partir de R$ 90</div></div></div>\n</div></div></section>\n{% render 'rx-faq-pt', rt: rt %}\n<section class=\"rx-sec rx-end rx-dark\"><div class=\"rx-w\">\n<div data-rx><span class=\"rx-k\">Próximo passo</span><h2>Rumo a uma nova era para a sua loja Shopify.</h2><p class=\"rx-lead\">Escolha o caminho mais confortável para você.</p></div>\n{% render 'rx-video' %}\n<div class=\"rx-paths\">\n<a class=\"rx-path\" href=\"#pacotes\" data-rx><b>Contratar agora</b><span>Escolha o pacote e pague com Pix ou cartão. O trabalho começa com a confirmação.</span><em>Ver pacotes →</em></a>\n<a class=\"rx-path\" href=\"/pages/contato#agenda\" data-rx><b>Marcar uma conversa</b><span>30 minutos, sem custo, para entender a sua loja.</span><em>Escolher horário →</em></a>\n<a class=\"rx-path\" href=\"/pages/contato\" data-rx><b>Quero que me liguem</b><span>Deixe seu contato e a Rumera responde em até 1 dia útil.</span><em>Deixar contato →</em></a>\n</div></div></section>\n</div>\n\n{%- endunless -%}",
+        "background_color": "",
+        "section_width": "full-width",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
+    "custom_liquid_KdmEa6": {
+      "type": "custom-liquid",
+      "name": "t:names.custom_liquid",
+      "settings": {
+        "custom_liquid": "{%- if request.locale.iso_code == 'en' -%}\n{%- assign rt = routes.root_url -%}{%- if rt == '/' -%}{%- assign rt = '' -%}{%- endif -%}\n<div class=\"rx rx-page\" lang=\"en\">\n<section class=\"rx-hero rx-dark\" id=\"raiox\"><div class=\"rx-w rx-hero-g\">\n<div>\n<span class=\"rx-pill\"><i></i>For Shopify stores only</span>\n<h1>Your Shopify store gets visits but <em>doesn't sell?<svg viewBox=\"0 0 300 20\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><path d=\"M2 14 C 60 4, 140 4, 298 12\" fill=\"none\" stroke=\"#8EB648\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg></em></h1>\n<p class=\"rx-lead\">Rumera finds what is holding your sales back and fixes it: a store built to sell, a refreshed brand and the numbers to decide. All in 10 business days.</p>\n\n<div class=\"rx-hero-alt\"><a class=\"rx-btn rx-btn-ghost\" href=\"#pacotes\">See packages and pricing <span class=\"rx-ar\">→</span></a><a class=\"rx-lk\" href=\"{{ rt }}/pages/contato#agenda\">or book a call</a></div>\n</div>\n<div class=\"rx-rxc\" id=\"raiox-form\"><div class=\"rx-rxc-h\"><span class=\"rx-rxc-tag\">Free X-ray</span><b>Find out what's holding back your store's sales</b><small>You get a PDF document with 3 fixes for your best-selling page.</small></div>\n{%- form 'customer', id: 'rx-raiox-form-en' -%}\n{%- if form.posted_successfully? -%}<p class=\"rx-ok\" role=\"status\">Request received! Check your inbox: Rumera will reply within 1 business day.</p>{%- else -%}\n<div class=\"rx-who\" role=\"radiogroup\" aria-label=\"Do you have a store?\"><label><input type=\"radio\" name=\"rx-who\" value=\"tem\" checked>I have a Shopify store</label><label><input type=\"radio\" name=\"rx-who\" value=\"nao\">I don't have a store yet</label></div><input type=\"hidden\" name=\"contact[tags]\" value=\"raio-x,raiox-en,raiox-home\"><input type=\"hidden\" name=\"contact[accepts_marketing]\" value=\"true\">\n<div class=\"rx-rxc-g\"><label for=\"rx-nome-en\">Your name<input id=\"rx-nome-en\" type=\"text\" name=\"contact[first_name]\" autocomplete=\"name\" required></label><label for=\"rx-mail-en\">Your email<input id=\"rx-mail-en\" type=\"email\" name=\"contact[email]\" autocomplete=\"email\" required></label><label class=\"rx-full\" for=\"rx-loja-en\">Your store link<input id=\"rx-loja-en\" type=\"text\" inputmode=\"url\" autocapitalize=\"off\" autocorrect=\"off\" spellcheck=\"false\" name=\"contact[note][Loja]\" placeholder=\"mystore.com\" required></label><label class=\"rx-full\" for=\"rx-desc-en\">Tell us about your store<textarea id=\"rx-desc-en\" name=\"contact[note][Mensagem]\" rows=\"3\" placeholder=\"What you sell, for how long, and what bothers you most about sales today.\" required></textarea></label><button class=\"rx-btn rx-btn-lime rx-full\" type=\"submit\">Get my free X-ray <span class=\"rx-ar\">→</span></button></div><p style=\"margin:10px 0 0;font-size:12px;line-height:1.45;color:rgba(14,59,46,.7)\">By requesting, you agree to receive the X-ray and emails from Rumera. Unsubscribe anytime.</p>\n{%- if form.errors -%}<p class=\"rx-ok\" role=\"alert\">Please check the fields and try again.</p>{%- endif -%}\n{%- endif -%}\n{%- endform -%}\n<div class=\"rx-rxc-n\"><span>Free, no commitment</span><span>4 spots per week</span></div></div>\n<div class=\"rx-art\" aria-hidden=\"true\">\n<svg class=\"rx-scene\" viewBox=\"0 0 600 560\">\n<defs><linearGradient id=\"rxL\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#C6E58C\"/><stop offset=\"1\" stop-color=\"#8EB648\"/></linearGradient><linearGradient id=\"rxS\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#EAF1DF\"/><stop offset=\"1\" stop-color=\"#C9D8B8\"/></linearGradient><linearGradient id=\"rxR\" x1=\"0\" y1=\"1\" x2=\"1\" y2=\"0\"><stop offset=\"0\" stop-color=\"#F7F6F1\"/><stop offset=\"1\" stop-color=\"#F7F6F1\" stop-opacity=\".7\"/></linearGradient><radialGradient id=\"rxD\" cx=\".5\" cy=\".5\" r=\".5\"><stop offset=\"0\" stop-color=\"#F7F6F1\"/><stop offset=\"1\" stop-color=\"#F7F6F1\" stop-opacity=\"0\"/></radialGradient></defs>\n<g class=\"rx-pl2\"><path d=\"M300 70 L470 150 L470 372 L300 352 Z\" fill=\"url(#rxS)\"/></g>\n<g class=\"rx-pl1\"><path d=\"M96 150 L320 236 L320 420 L96 486 Z\" fill=\"url(#rxL)\"/></g>\n<g class=\"rx-door\"><circle cx=\"520\" cy=\"300\" r=\"70\" fill=\"url(#rxD)\" opacity=\".35\"/><path d=\"M500 252 h44 v74 h-44 z\" fill=\"#0A2E24\" stroke=\"#D9E1CE\" stroke-width=\"4\"/><path d=\"M544 252 l22 -8 v90 l-22 -8 z\" fill=\"#D9E1CE\"/></g>\n<g class=\"rx-road\"><path d=\"M-10 560 C 120 520, 250 488, 330 420 C 390 368, 420 336, 500 326 L 544 324 C 470 336, 452 360, 404 410 C 330 488, 230 540, 160 580 Z\" fill=\"url(#rxR)\"/>\n<path class=\"rx-dash\" d=\"M90 560 C 200 520, 300 470, 360 412 C 410 364, 440 340, 520 326\" fill=\"none\" stroke=\"#8EB648\" stroke-width=\"4\" stroke-linecap=\"round\"/></g>\n</svg>\n<div class=\"rx-fc rx-fc1\"><b>Store X-ray</b><ul><li>Shipping and coupons checked</li><li>Analytics and Clarity on</li><li>SEO reviewed</li></ul></div>\n<div class=\"rx-fc rx-fc2\"><b>Sales from the same traffic</b><svg viewBox=\"0 0 200 56\"><path d=\"M0 46 C 30 44, 50 40, 70 38 S 110 30, 130 22 S 170 10, 200 6\" fill=\"none\" stroke=\"#8EB648\" stroke-width=\"3\"/><path d=\"M0 46 C 30 44, 50 40, 70 38 S 110 30, 130 22 S 170 10, 200 6 L200 56 L0 56Z\" fill=\"#8EB648\" opacity=\".15\"/></svg></div>\n<div class=\"rx-fc rx-fc3\"><span class=\"rx-chip\" style=\"background:#0E3B2E;color:#F7F6F1\">10 days</span> New store live</div>\n</div>\n\n</div></section>\n<div class=\"rx-tk\" aria-label=\"Highlights\"><div class=\"rx-tk-t\"><span>Shopify stores only</span><span>10 business days</span><span>Public pricing</span><span>Only 2 meetings</span><span>Analytics, Clarity and SEO</span><span>No lock-in</span><span>Brand and conversion together</span><span aria-hidden=\"true\">Shopify stores only</span><span aria-hidden=\"true\">10 business days</span><span aria-hidden=\"true\">Public pricing</span><span aria-hidden=\"true\">Only 2 meetings</span><span aria-hidden=\"true\">Analytics, Clarity and SEO</span><span aria-hidden=\"true\">No lock-in</span><span aria-hidden=\"true\">Brand and conversion together</span></div></div>\n<section class=\"rx-sec\"><div class=\"rx-w\">\n<div data-rx><span class=\"rx-k\">The problem</span><h2 class=\"rx-h2\">Ads bring people in.<br>Your store lets them go.</h2></div>\n<div class=\"rx-pb-g\">\n<div class=\"rx-pb\" data-rx><span class=\"rx-n\">01</span><h3>Lots of visits, few orders</h3><p>People land, look around and leave. You pay for the click and never learn where they gave up.</p></div>\n<div class=\"rx-pb\" data-rx><span class=\"rx-n\">02</span><h3>The store looks amateur</h3><p>Next to competitors, your brand doesn't convey the trust your product deserves.</p></div>\n<div class=\"rx-pb\" data-rx><span class=\"rx-n\">03</span><h3>Decisions by gut feeling</h3><p>Without tracking in place, every change is a guess. And guessing is expensive.</p></div>\n</div></div></section>\n<section class=\"rx-sec\" style=\"padding-top:0\"><div class=\"rx-w\">\n<div class=\"rx-head\" data-rx><div><span class=\"rx-k\">What Rumera does</span><h2 class=\"rx-h2\">More sales from<br>the same traffic.</h2></div><p class=\"rx-lead\" style=\"max-width:420px\">Brand, store and data handled in one pass by one senior specialist, on a track with a clear start, middle and delivery.</p></div>\n<div class=\"rx-bt\">\n<article class=\"rx-b rx-b-4 rx-dk\" data-rx><h3>A store that sells</h3><p>Homepage, product page, cart and checkout arranged so shoppers can find, understand and buy. All tested on mobile.</p>\n<div class=\"rx-vis\"><div class=\"rx-mk\"><div class=\"rx-mk-img\"></div><div><small>Featured product</small><strong>$24.90</strong><div class=\"rx-bar2\"><i></i></div><small>$8 away from free shipping</small><span class=\"rx-buy\">Buy now</span></div></div></div></article>\n<article class=\"rx-b rx-b-2 rx-lm\" data-rx><div class=\"rx-aa\">Aa</div><h3>A refreshed brand</h3><p>Positioning, colors, type and copy that build trust.</p><div class=\"rx-vis rx-sw\"><i style=\"background:#0E3B2E\"></i><i style=\"background:#8EB648\"></i><i style=\"background:#D9E1CE\"></i><i style=\"background:#F7F6F1;border:1px solid rgba(14,59,46,.15)\"></i></div></article>\n<article class=\"rx-b rx-b-2\" data-rx><h3>Data-driven decisions</h3><p>Analytics, Clarity and Search Console set up and verified.</p><div class=\"rx-vis\"><svg class=\"rx-spark\" viewBox=\"0 0 300 90\" preserveAspectRatio=\"none\"><path d=\"M0 80 C 40 78, 70 70, 100 64 S 160 50, 190 36 S 250 14, 300 8 L300 90 L0 90Z\" fill=\"#8EB648\" opacity=\".14\"/><path class=\"l\" d=\"M0 80 C 40 78, 70 70, 100 64 S 160 50, 190 36 S 250 14, 300 8\" fill=\"none\" stroke=\"#4E7322\" stroke-width=\"3\"/></svg><div class=\"rx-tags\"><span class=\"rx-chip\">Analytics</span><span class=\"rx-chip\">Clarity</span><span class=\"rx-chip\">Search Console</span></div></div></article>\n<article class=\"rx-b rx-b-2\" data-rx><h3>No-surprise offers</h3><p>A test purchase to check shipping, coupons and bundles before your customers do.</p><div class=\"rx-vis rx-rc\"><div><span>Subtotal</span><span>$30.00</span></div><div><span>Coupon</span><span>− $3.00</span></div><div><span>Shipping</span><span class=\"ok\">Free ✓</span></div><div class=\"tt\"><span>Total</span><span>$27.00</span></div></div></article>\n<article class=\"rx-b rx-b-2\" data-rx><h3>Found on Google</h3><p>SEO for titles, descriptions and images to rank better in search.</p><div class=\"rx-vis rx-gs\"><small>yourstore.com › product</small><u>Your product | Your Store</u><span style=\"color:#55665C\">A clear description with what shoppers search for…</span></div></article>\n</div></div></section>\n<section class=\"rx-sec rx-tr rx-dark\" id=\"como\"><div class=\"rx-w\">\n<div class=\"rx-tr-top\" data-rx><div><span class=\"rx-k\">How it works</span><h2 class=\"rx-h2\">A track with a start,<br>a middle and a delivery.</h2><p class=\"rx-lead\">Only two meetings. Everything else is approved by message and short video, without pausing your store: the work happens on a copy and goes live only with your OK.</p></div><div class=\"rx-big\">10<small>business days</small></div></div>\n<div class=\"rx-steps\" data-rx>\n<div class=\"rx-st\"><small>Before</small><h3>Prep</h3><p>First store review, baseline numbers, brief and access.</p></div>\n<div class=\"rx-st\"><small>Day 1</small><h3>Tracking</h3><p>Analytics, Clarity and Search Console verified.</p></div>\n<div class=\"rx-st rx-meet\"><small>Days 2–3</small><h3>Diagnosis</h3><p>Page by page, plus a test purchase.</p><span class=\"rx-mt\">Meeting 1</span></div>\n<div class=\"rx-st\"><small>Days 4–5</small><h3>Brand</h3><p>New look approved and applied to the store.</p></div>\n<div class=\"rx-st\"><small>Days 6–8</small><h3>Store that sells</h3><p>Storefront, decision and checkout flow.</p></div>\n<div class=\"rx-st\"><small>Day 9</small><h3>Launch</h3><p>SEO, mobile testing and store live.</p></div>\n<div class=\"rx-st rx-meet\"><small>Day 10</small><h3>Delivery</h3><p>Before and after, plus a plan for the next 30 days.</p><span class=\"rx-mt\">Meeting 2</span></div>\n</div></div></section>\n<style>\n.rx-p-for{font-size:15px;line-height:1.45;margin:10px 0 2px;color:inherit}.rx-p-for span,.rx-p-end span,.rx-p-lbl{display:block;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;opacity:.7;margin-bottom:4px}\n.rx-p-lbl{margin:14px 0 6px}.rx-p-end{font-size:15px;line-height:1.45;margin:14px 0 0;padding-top:14px;border-top:1px solid rgba(14,59,46,.12)}.rx-hot .rx-p-end{border-color:rgba(247,246,241,.2)}\n.rx-cmp{margin-top:40px;background:#fff;border-radius:24px;padding:8px 0;overflow-x:auto;-webkit-overflow-scrolling:touch}.rx-cmp h3{font-size:18px;margin:16px 20px 8px}\n.rx-cmp table{width:100%;min-width:560px;border-collapse:collapse;font-size:14px}.rx-cmp th,.rx-cmp td{padding:12px 14px;border-top:1px solid rgba(14,59,46,.08);text-align:center}.rx-cmp th[scope=row]{text-align:left;font-weight:500;position:sticky;left:0;background:#fff;min-width:170px}\n.rx-cmp thead th{font-size:13px;font-weight:700;border-top:0;vertical-align:bottom}.rx-cmp thead th.hot{color:#5f8a22}.rx-cmp .y{color:#4f7d1c;font-weight:700;font-size:16px}.rx-cmp .n{color:rgba(14,59,46,.3)}.rx-cmp-p td{font-weight:600}\n@media(max-width:700px){.rx-cmp th[scope=row]{min-width:150px;font-size:13px}}\n</style>\n<section class=\"rx-sec rx-pk\" id=\"pacotes\"><div class=\"rx-w\">\n{% render 'rx-lz-home', part: 'switch' %}\n<div class=\"rx-head\" data-rx><div><span class=\"rx-k\">Packages and pricing</span><h2 class=\"rx-h2\">Which package solves<br>your store's problem?</h2></div><p class=\"rx-lead\" style=\"max-width:420px\">Start with the problem you feel today. Every package has a fixed price, timeline and deliverables. Prices in US dollars, paid through a secure invoice: card or PayPal, or bank transfer via Wise. Not sure? <a href=\"{{ rt }}/pages/contato#agenda\">Book 30 minutes</a>.</p></div>\n<div class=\"rx-pk-g\" id=\"rx-pk-g\"><article class=\"rx-p\" data-rx><span class=\"rx-chip\">3 business days</span><h3>Store Diagnosis</h3><p class=\"rx-p-for\"><span>Best when</span>you don't know why your store sells so little.</p><div class=\"rx-pr\">$490</div><p class=\"rx-p-lbl\">What Rumera does</p><ul><li>Reviews brand and store, page by page</li><li>Makes a test purchase (shipping, coupon, bundle)</li><li>Checks Analytics, Clarity and SEO</li></ul><p class=\"rx-p-end\"><span>In the end, you have</span>the list of what to fix, in the right order, explained in 1 meeting.</p><div class=\"rx-act\"><a class=\"rx-btn rx-btn-dark\" href=\"{{ rt }}/pages/contato?pacote=diagnostico#form\">Request invoice</a><a class=\"rx-btn rx-btn-pp\" href=\"https://www.paypal.com/ncp/payment/6KNQ32UJ9MVDN\" target=\"_blank\" rel=\"noopener\" data-pp>Pay with PayPal</a><a class=\"rx-dt\" href=\"{{ rt }}/products/diagnostico-da-loja\">See details</a></div></article><article class=\"rx-p\" data-rx><span class=\"rx-chip\">6 business days</span><h3>Conversion Package</h3><p class=\"rx-p-for\"><span>Best when</span>your brand is fine, but visits do not turn into orders.</p><div class=\"rx-pr\">$1,490</div><p class=\"rx-p-lbl\">What Rumera does</p><ul><li>Everything in the Diagnosis</li><li>Fixes product page, cart and checkout in your theme</li><li>Tests on mobile and sets up Analytics and Clarity</li></ul><p class=\"rx-p-end\"><span>In the end, you have</span>your store fixed where sales get stuck, with a measured before and after.</p><div class=\"rx-act\"><a class=\"rx-btn rx-btn-dark\" href=\"{{ rt }}/pages/contato?pacote=conversao#form\">Request invoice</a><a class=\"rx-btn rx-btn-pp\" href=\"https://www.paypal.com/ncp/payment/UACRUKAZZMSWJ\" target=\"_blank\" rel=\"noopener\" data-pp>Pay with PayPal</a><a class=\"rx-dt\" href=\"{{ rt }}/products/pacote-conversao\">See details</a></div></article><article class=\"rx-p\" data-rx><span class=\"rx-chip\">6 business days</span><h3>Brand Refresh Package</h3><p class=\"rx-p-for\"><span>Best when</span>your store looks amateur or like everyone else.</p><div class=\"rx-pr\">$1,490</div><p class=\"rx-p-lbl\">What Rumera does</p><ul><li>Everything in the Diagnosis</li><li>Defines what your brand promises</li><li>Creates new colors, type and copy and applies them</li></ul><p class=\"rx-p-end\"><span>In the end, you have</span>a refreshed brand across your store and a simple guide to keep it consistent.</p><div class=\"rx-act\"><a class=\"rx-btn rx-btn-dark\" href=\"{{ rt }}/pages/contato?pacote=revitalizacao#form\">Request invoice</a><a class=\"rx-btn rx-btn-pp\" href=\"https://www.paypal.com/ncp/payment/4DKFMKSWK8QW6\" target=\"_blank\" rel=\"noopener\" data-pp>Pay with PayPal</a><a class=\"rx-dt\" href=\"{{ rt }}/products/pacote-revitalizacao\">See details</a></div></article><article class=\"rx-p rx-hot\" data-rx><span class=\"rx-badge\">Most complete</span><span class=\"rx-chip\" style=\"background:rgba(142,182,72,.2);color:#F7F6F1\">10 business days</span><h3>Complete Package</h3><p class=\"rx-p-for\"><span>Best when</span>you want to fix brand and sales at once.</p><div class=\"rx-pr\">$2,490</div><p class=\"rx-p-lbl\">What Rumera does</p><ul><li>Everything in Conversion and Brand Refresh</li><li>Sets up Analytics, Clarity and SEO</li><li>Only 2 meetings: diagnosis and delivery</li></ul><p class=\"rx-p-end\"><span>In the end, you have</span>a refreshed, fixed store, Analytics and Clarity showing where people drop off, and a plan for the next 30 days.</p><div class=\"rx-act\"><a class=\"rx-btn rx-btn-lime\" href=\"{{ rt }}/pages/contato?pacote=completo#form\">Request invoice</a><a class=\"rx-btn rx-btn-pp\" href=\"https://www.paypal.com/ncp/payment/T66HJCBMCMRN4\" target=\"_blank\" rel=\"noopener\" data-pp>Pay with PayPal</a><a class=\"rx-dt\" href=\"{{ rt }}/products/pacote-completo-marca-conversao\">See details</a></div></article></div>\n<p class=\"rx-swipe\" aria-hidden=\"true\">Swipe to see all 4 packages →</p>\n<div class=\"rx-cmp\" data-rx><h3>Compare what each package includes</h3><table><thead><tr><th scope=\"col\"><span class=\"visually-hidden\">Item</span></th><th scope=\"col\">Diagnosis</th><th scope=\"col\">Conversion</th><th scope=\"col\">Brand Refresh</th><th scope=\"col\" class=\"hot\">Complete</th></tr></thead><tbody><tr><th scope=\"row\">Improvement list ranked by severity</th><td><span class=\"y\" aria-label=\"included\">✓</span></td><td><span class=\"y\" aria-label=\"included\">✓</span></td><td><span class=\"y\" aria-label=\"included\">✓</span></td><td><span class=\"y\" aria-label=\"included\">✓</span></td></tr><tr><th scope=\"row\">Test purchase</th><td><span class=\"y\" aria-label=\"included\">✓</span></td><td><span class=\"y\" aria-label=\"included\">✓</span></td><td><span class=\"y\" aria-label=\"included\">✓</span></td><td><span class=\"y\" aria-label=\"included\">✓</span></td></tr><tr><th scope=\"row\">Fixes to product page, cart and checkout</th><td><span class=\"n\" aria-label=\"not included\">–</span></td><td><span class=\"y\" aria-label=\"included\">✓</span></td><td><span class=\"n\" aria-label=\"not included\">–</span></td><td><span class=\"y\" aria-label=\"included\">✓</span></td></tr><tr><th scope=\"row\">New brand (promise, colors, copy)</th><td><span class=\"n\" aria-label=\"not included\">–</span></td><td><span class=\"n\" aria-label=\"not included\">–</span></td><td><span class=\"y\" aria-label=\"included\">✓</span></td><td><span class=\"y\" aria-label=\"included\">✓</span></td></tr><tr><th scope=\"row\">Analytics and Clarity measuring changes</th><td><span class=\"n\" aria-label=\"not included\">–</span></td><td><span class=\"y\" aria-label=\"included\">✓</span></td><td><span class=\"n\" aria-label=\"not included\">–</span></td><td><span class=\"y\" aria-label=\"included\">✓</span></td></tr><tr><th scope=\"row\">SEO set up</th><td><span class=\"n\" aria-label=\"not included\">–</span></td><td><span class=\"n\" aria-label=\"not included\">–</span></td><td><span class=\"n\" aria-label=\"not included\">–</span></td><td><span class=\"y\" aria-label=\"included\">✓</span></td></tr><tr><th scope=\"row\">Before and after of every screen</th><td><span class=\"n\" aria-label=\"not included\">–</span></td><td><span class=\"y\" aria-label=\"included\">✓</span></td><td><span class=\"y\" aria-label=\"included\">✓</span></td><td><span class=\"y\" aria-label=\"included\">✓</span></td></tr><tr><th scope=\"row\">Plan for the next 30 days (next fixes and numbers to watch)</th><td><span class=\"n\" aria-label=\"not included\">–</span></td><td><span class=\"n\" aria-label=\"not included\">–</span></td><td><span class=\"n\" aria-label=\"not included\">–</span></td><td><span class=\"y\" aria-label=\"included\">✓</span></td></tr><tr class=\"rx-cmp-p\"><th scope=\"row\">Timeline</th><td>3 days</td><td>6 days</td><td>6 days</td><td>10 days</td></tr></tbody></table></div>\n<div class=\"rx-cont\" data-rx><div><span class=\"rx-chip\">After a package</span><h3 style=\"margin-top:10px\">Ongoing Conversion</h3><p>For stores that are already in shape and want to keep improving every month: a read of your numbers, the next fix built and measured, and a simple report. Pause anytime.</p></div><div class=\"rx-pr\">$490 <small>per month</small></div><a class=\"rx-btn rx-btn-ghost\" href=\"{{ rt }}/products/conversao-continua-mensal\">Learn more <span class=\"rx-ar\">→</span></a></div>\n<div class=\"rx-note\"><span>✓ No lock-in</span><span>✓ The Diagnosis becomes 100% credit within 30 days</span><span>✓ At least 15 improvements or the Diagnosis is refunded</span></div>\n</div></section>\n{% render 'rx-lz-home', part: 'band' %}\n<section class=\"rx-sec\"><div class=\"rx-w\">\n<div data-rx><span class=\"rx-k\">Why Rumera</span><h2 class=\"rx-h2\">Not a loose freelancer.<br>Not a pricey agency.</h2></div>\n<div class=\"rx-cmp\" data-rx><div class=\"rx-cmp-sc\"><table><thead><tr><th scope=\"col\"><span class=\"visually-hidden\">Criteria</span></th><th scope=\"col\" class=\"rx-us\">Rumera</th><th scope=\"col\">Freelancer</th><th scope=\"col\">Agency</th></tr></thead><tbody>\n<tr><th scope=\"row\">Price</th><td class=\"rx-us\">$490 to $2,490, published on the site</td><td>Per task, varies widely</td><td>From $5,000</td></tr>\n<tr><th scope=\"row\">Timeline</th><td class=\"rx-us\">3 to 10 business days</td><td>Depends on their schedule</td><td>Usually weeks</td></tr>\n<tr><th scope=\"row\">Brand and conversion</th><td class=\"rx-us\">In one pass, by the same person</td><td>One or the other</td><td>Separate teams</td></tr>\n<tr><th scope=\"row\">Data set up</th><td class=\"rx-us\">Always: Analytics, Clarity and SEO</td><td>Rarely</td><td>Sometimes</td></tr>\n<tr><th scope=\"row\">Meetings</th><td class=\"rx-us\">Only 2</td><td>Several</td><td>Many</td></tr>\n</tbody></table></div></div>\n</div></section>\n<section class=\"rx-sec\" style=\"padding-top:0\"><div class=\"rx-w\"><div class=\"rx-cs rx-dark\" data-rx>\n<div class=\"rx-cs-t\"><span class=\"rx-k\">See a Rumera case</span><h2>The banner promised free shipping. Checkout charged R$ 10.</h2><p>In a beauty store where everything costs R$ 30, a test purchase found the math nobody had done. See what else changed.</p><div><a class=\"rx-btn rx-btn-lime\" href=\"{{ rt }}/pages/case\">Read the full case <span class=\"rx-ar\">→</span></a></div></div>\n<div class=\"rx-cs-v\" aria-hidden=\"true\"><div class=\"rx-rcpt\"><b>Test purchase</b><div><span>3 items × R$ 30</span><span>R$ 90.00</span></div><div><span>10% coupon</span><span>− R$ 9.00</span></div><div><span>Shipping</span><span class=\"rx-bad\">R$ 10.00</span></div><div><span class=\"rx-strk\">\"Free shipping on 3 items\"</span></div><div class=\"rx-fix\">Fixed: free shipping from R$ 90</div></div></div>\n</div></div></section>\n{% render 'rx-faq-en', rt: rt %}\n<section class=\"rx-sec rx-end rx-dark\"><div class=\"rx-w\">\n<div data-rx><span class=\"rx-k\">Next step</span><h2>Set course for a new era of your Shopify store.</h2><p class=\"rx-lead\">Choose the path that works best for you.</p></div>\n<div class=\"rx-paths\">\n<a class=\"rx-path\" href=\"{{ rt }}/pages/contato?pacote=completo#form\" data-rx><b>Request an invoice</b><span>Pick a package and pay in US dollars by card, PayPal or bank transfer.</span><em>Request invoice →</em></a>\n<a class=\"rx-path\" href=\"{{ rt }}/pages/contato#agenda\" data-rx><b>Book a call</b><span>30 minutes, free, to understand your store.</span><em>Pick a time →</em></a>\n<a class=\"rx-path\" href=\"{{ rt }}/pages/contato\" data-rx><b>Ask a question</b><span>Send a message and Rumera replies within 1 business day.</span><em>Send a message →</em></a>\n</div></div></section>\n</div>\n\n{%- endif -%}",
+        "background_color": "",
+        "section_width": "full-width",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    }
+  },
+  "order": [
+    "hero_iLBwPd",
+    "product_list_EDUBdR",
+    "media_with_content_LfPdEJ",
+    "collection_list_xpBxCm",
+    "custom_liquid_RiEqqF",
+    "custom_liquid_KdmEa6"
+  ]
+}

@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plano da Loja Rumera · Modelo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<!--
+  MODELO DO PLANO DA SUA LOJA + PROPOSTA · Rumera · Loja do Zero
+  Como usar: troque tudo o que estiver marcado em verde-limão tracejado (classe "ph").
+  Para gerar o PDF: Chrome > Imprimir > Salvar como PDF > Margens: Nenhuma > "Gráficos de plano de fundo".
+
+  BIG IDEA (Duarte): você já vende, mas perde pedido no direct e não controla o negócio;
+  a Rumera abre a sua primeira loja já pronta para vender, medida desde o primeiro visitante, em 7 ou 10 dias.
+
+  STORYBOARD (Reynolds) e SPARKLINE (Duarte):
+  01 [WHAT-IS]        Capa: o Plano da loja de [marca].
+  02 [WHAT-IS]        Quem é a Rumera: loja que já nasce vendendo.
+  03 [WHAT-IS]        Seu negócio hoje: onde vende e o que precisa resolver.
+  04 [WHAT-COULD-BE]  A planta da loja: menu, páginas e 3 escolhas que vendem.
+  05 [WHAT-IS]        Quanto custa manter: custo mensal real.
+  06 [WHAT-IS]        O que separar antes de começar.
+  07 [WHAT-IS]        Como trabalhamos: trilha de 10 dias, 2 reuniões.
+  08 [WHAT-COULD-BE]  Proposta: Planejamento, Loja do Zero, Loja do Zero + Marca.
+  09 [WHAT-COULD-BE]  Valores e garantias.
+  10 [NEW-BLISS]      Próximo passo + contatos (CTA explícito).
+-->
+<style>
+:root{
+  --f:#0E3B2E; --f2:#0A2E24; --g:#8EB648; --gl:#B9DA7E; --gd:#4f7d1c;
+  --c:#F7F6F1; --s:#D9E1CE; --m:#55665C; --ln:#DCE3D3; --w:#fff;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:#2b2f2c;font-family:Inter,system-ui,-apple-system,sans-serif;color:var(--f);-webkit-font-smoothing:antialiased;padding:24px 16px 64px}
+.deck{display:grid;gap:28px;justify-items:center}
+.slide{position:relative;width:min(100%,1600px);aspect-ratio:16/9;overflow:hidden;background:var(--c);container-type:inline-size;border-radius:6px;box-shadow:0 20px 60px -20px rgba(0,0,0,.6)}
+.in{position:absolute;inset:0;padding:5.2cqw 5.6cqw 6.4cqw;display:flex;flex-direction:column}
+.dark{background:radial-gradient(60cqw 40cqw at 85% 10%,rgba(142,182,72,.22),transparent 60%),linear-gradient(180deg,var(--f),var(--f2));color:var(--c)}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;margin:0;letter-spacing:-.035em;text-wrap:balance}
+h1{font-size:6.2cqw;line-height:.95;font-weight:800}
+h2{font-size:3.9cqw;line-height:1;font-weight:800}
+h3{font-size:1.75cqw;line-height:1.15;font-weight:700;letter-spacing:-.02em}
+p{margin:0}
+.k{display:inline-flex;align-items:center;gap:.6cqw;font-size:1.05cqw;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--gd)}
+.k:before{content:"";width:.7cqw;height:.7cqw;border-radius:50%;background:var(--g)}
+.dark .k{color:var(--gl)}
+.lead{font-size:1.6cqw;line-height:1.45;color:var(--m);max-width:62cqw}
+.dark .lead{color:var(--s)}
+.sm{font-size:1.1cqw;line-height:1.45;color:var(--m)}
+.dark .sm{color:rgba(217,225,206,.8)}
+.ft{position:absolute;left:5.6cqw;right:5.6cqw;bottom:2.4cqw;display:flex;align-items:center;justify-content:space-between;font-size:.95cqw;color:var(--m)}
+.dark .ft{color:rgba(217,225,206,.7)}
+.ft img{height:2.2cqw;width:auto}
+.ft b{font-weight:600}
+.head{display:grid;gap:1.2cqw;margin-bottom:3cqw}
+/* campos a preencher */
+.ph{background:rgba(185,218,126,.35);outline:.12cqw dashed var(--gd);outline-offset:.1cqw;border-radius:.3cqw}
+.dark .ph{background:rgba(185,218,126,.18);outline-color:var(--gl)}
+.box{background:var(--w);border:1px solid var(--ln);border-radius:1.6cqw;padding:2cqw}
+.dark .box{background:rgba(255,255,255,.06);border-color:rgba(217,225,206,.18)}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.6cqw}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2.4cqw}
+.tag{display:inline-block;font-size:.9cqw;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:.4cqw 1cqw;border-radius:99px;background:var(--s);color:var(--f)}
+.tag.hi{background:#F3C9BE;color:#7a2a14}.tag.md{background:#F6E3B0;color:#6b4d05}.tag.lo{background:var(--s)}
+.num{font-family:"Inter Tight",sans-serif;font-weight:800;letter-spacing:-.04em}
+.shot{border-radius:1.2cqw;background:repeating-linear-gradient(45deg,#eef1e8,#eef1e8 1cqw,#e5eadc 1cqw,#e5eadc 2cqw);border:1px dashed #b7c4a6;display:grid;place-items:center;color:var(--m);font-size:1.1cqw;font-weight:600;text-align:center;padding:1cqw}
+ul.lst{list-style:none;margin:0;padding:0;display:grid;gap:1cqw}
+ul.lst li{display:grid;grid-template-columns:auto 1fr;gap:1cqw;align-items:start;font-size:1.3cqw;line-height:1.4}
+ul.lst li:before{content:"";width:1.3cqw;height:1.3cqw;margin-top:.25cqw;border-radius:50%;background:var(--g) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' fill='none' stroke='%230E3B2E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/80% no-repeat}
+
+/* 01 capa */
+.cover{background:var(--c)}
+.cover .art{position:absolute;right:-3cqw;top:11.5cqw;width:58cqw;height:auto;pointer-events:none}
+.cover .in{padding-bottom:0}
+.cover .top{display:flex;align-items:center;justify-content:space-between;position:relative;z-index:1}
+.cover .logo{height:3.6cqw;width:auto}
+.cover .code{display:flex;align-items:center;gap:1cqw;font-size:1cqw;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--f)}
+.cover .code>span{border:.12cqw solid var(--f);border-radius:99px;padding:.45cqw 1.1cqw}
+.cover .code>span:last-child{background:var(--f);color:var(--gl)}
+.cover .body{position:relative;z-index:1;margin-top:auto;margin-bottom:auto;display:grid;gap:1.8cqw;max-width:52cqw}
+.cover h1{font-size:6.4cqw;line-height:.94;color:var(--f)}
+.cover h1 em{font-style:normal;color:var(--gd);display:block}
+.cover .lead{font-size:1.55cqw;max-width:44cqw}
+.cover .band{position:absolute;left:0;right:0;bottom:0;height:9.6cqw;background:var(--f);color:var(--c);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:center;gap:2cqw;padding:0 5.6cqw}
+.cover .band div{font-size:1.3cqw;font-weight:600;line-height:1.3;min-width:0;overflow-wrap:anywhere}
+.cover .band b{display:block;font-size:.85cqw;letter-spacing:.1em;text-transform:uppercase;color:var(--gl);margin-bottom:.45cqw;font-weight:700}
+.cover .band .conf{font-size:1cqw;font-weight:500;color:rgba(217,225,206,.75);justify-self:end;text-align:right}
+.cover .in{bottom:9.6cqw}
+
+/* 02 */
+.pill{display:grid;gap:.8cqw}
+.pill .ic{width:3.6cqw;height:3.6cqw;border-radius:1cqw;background:var(--f);color:var(--gl);display:grid;place-items:center;font-family:"Inter Tight";font-weight:800;font-size:1.6cqw}
+.pill p{font-size:1.25cqw;line-height:1.45;color:var(--m)}
+.strip{margin-top:auto;display:flex;flex-wrap:wrap;gap:1cqw}
+.strip span{font-size:1.1cqw;font-weight:600;padding:.7cqw 1.3cqw;border-radius:99px;background:var(--w);border:1px solid var(--ln)}
+
+/* 03 case */
+.kpi .num{font-size:5.4cqw;color:var(--f);line-height:1}
+.kpi p{font-size:1.15cqw;color:var(--m);margin-top:.6cqw}
+
+/* 04 loja */
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1cqw}
+.facts div{background:var(--w);border:1px solid var(--ln);border-radius:1.1cqw;padding:1.1cqw 1.3cqw}
+.facts b{display:block;font-size:.9cqw;letter-spacing:.06em;text-transform:uppercase;color:var(--m);font-weight:600;margin-bottom:.3cqw}
+.facts span{font-size:1.4cqw;font-weight:700}
+.quote{margin-top:1.4cqw;padding:1.4cqw 1.6cqw;border-left:.4cqw solid var(--g);background:rgba(142,182,72,.1);border-radius:0 1.1cqw 1.1cqw 0;font-size:1.25cqw;line-height:1.45}
+.quote b{display:block;font-size:.9cqw;letter-spacing:.06em;text-transform:uppercase;color:var(--gd);margin-bottom:.4cqw}
+
+/* 05 correções */
+.fix{display:flex;flex-direction:column;gap:1cqw}
+.fix .n{font-size:3.4cqw;line-height:1;color:var(--g)}
+.fix dl{margin:0;display:grid;gap:.8cqw}
+.fix dt{font-size:.85cqw;letter-spacing:.06em;text-transform:uppercase;color:var(--m);font-weight:700}
+.fix dd{margin:0;font-size:1.15cqw;line-height:1.4}
+.fix .imp{margin-top:auto;padding-top:1cqw;border-top:1px solid var(--ln);font-size:1.1cqw}
+.fix .imp b{color:var(--gd)}
+
+/* 06 */
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:1.2cqw}
+.ba .shot{aspect-ratio:9/16;max-height:30cqw}
+.ba p{font-size:.95cqw;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:.6cqw}
+table.op{width:100%;border-collapse:collapse;font-size:1.1cqw}
+table.op th{text-align:left;font-size:.85cqw;letter-spacing:.06em;text-transform:uppercase;color:var(--m);padding:0 0 .7cqw;font-weight:700}
+table.op td{padding:.85cqw 0;border-top:1px solid var(--ln);vertical-align:top}
+table.op td:last-child{text-align:right;white-space:nowrap}
+.rec{margin-top:1.4cqw;display:flex;align-items:center;justify-content:space-between;gap:1.4cqw;background:var(--f);color:var(--c);border-radius:1.2cqw;padding:1.3cqw 1.6cqw;font-size:1.2cqw}
+.rec b{color:var(--gl)}
+
+/* 07 trilha */
+.trail{position:relative;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:1cqw;margin-top:auto;margin-bottom:auto}
+.trail:before{content:"";position:absolute;left:0;right:0;top:2.1cqw;height:.3cqw;background:linear-gradient(90deg,var(--s),var(--g))}
+.st{position:relative;display:grid;gap:.6cqw;align-content:start}
+.st .dot{width:4.4cqw;height:4.4cqw;border-radius:50%;background:var(--c);border:.35cqw solid var(--g);display:grid;place-items:center;font-family:"Inter Tight";font-weight:800;font-size:1.05cqw;color:var(--f);z-index:1}
+.st.mt .dot{background:var(--f);color:var(--gl);border-color:var(--f)}
+.st b{font-size:.85cqw;letter-spacing:.06em;text-transform:uppercase;color:var(--gd)}
+.st h3{font-size:1.35cqw}
+.st p{font-size:1.02cqw;line-height:1.4;color:var(--m)}
+.st i{font-style:normal;font-size:.85cqw;font-weight:700;color:var(--f);background:var(--gl);border-radius:99px;padding:.25cqw .8cqw;justify-self:start}
+
+/* 08 pacotes */
+.pk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2cqw}
+.pc{position:relative;background:var(--w);border:1px solid var(--ln);border-radius:1.4cqw;padding:1.6cqw;display:flex;flex-direction:column;gap:.7cqw}
+.pc.hot{background:var(--f);color:var(--c);border-color:var(--f)}
+.pc .d{font-size:.85cqw;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--m)}
+.pc.hot .d{color:var(--gl)}
+.pc h3{font-size:1.45cqw}
+.pc .pr{font-family:"Inter Tight";font-weight:800;font-size:2.6cqw;letter-spacing:-.03em;line-height:1}
+.pc p{font-size:1.02cqw;line-height:1.4;color:var(--m)}
+.pc.hot p{color:var(--s)}
+.pc .badge{position:absolute;top:-1cqw;right:1.2cqw;background:var(--gl);color:var(--f);font-size:.85cqw;font-weight:800;letter-spacing:.04em;text-transform:uppercase;padding:.35cqw .9cqw;border-radius:99px}
+.cond{margin-top:1.6cqw;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2cqw;font-size:1.02cqw;line-height:1.45;color:var(--m)}
+.cond b{display:block;color:var(--f);font-size:.85cqw;letter-spacing:.06em;text-transform:uppercase;margin-bottom:.3cqw}
+
+/* 09 valores */
+.vals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3cqw 2cqw;margin-top:1cqw}
+.val{border-top:.3cqw solid var(--g);padding-top:1.2cqw;display:grid;gap:.6cqw}
+.val h3{color:var(--c);font-size:2cqw}
+.val p{font-size:1.35cqw;line-height:1.45;color:var(--s)}
+
+/* 10 contatos */
+.end .in{justify-content:space-between}
+.end h2{font-size:4.6cqw;max-width:60cqw}
+.end h2 em{font-style:normal;color:var(--g)}
+.cta{display:inline-flex;align-items:center;gap:1cqw;background:var(--g);color:var(--f);font-weight:700;font-size:1.4cqw;padding:1.2cqw 2cqw;border-radius:1.2cqw;justify-self:start}
+.ct{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.4cqw}
+.ct b{display:block;font-size:.9cqw;letter-spacing:.08em;text-transform:uppercase;color:var(--gl);margin-bottom:.4cqw}
+.ct span{font-size:1.35cqw;font-weight:600;color:var(--c)}
+.end .logo{height:3.6cqw;width:auto;align-self:flex-start}
+
+/* impressão / PDF */
+@page{size:1600px 900px;margin:0}
+@media print{
+  body{background:none;padding:0}
+  .deck{display:block}
+  .slide{width:1600px;height:900px;aspect-ratio:auto;border-radius:0;box-shadow:none;page-break-after:always;break-after:page}
+  .ph{background:none;outline:none}
+  .hint{display:none}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+.hint{max-width:1600px;width:100%;color:#cfd8c6;font-size:14px;line-height:1.5;margin:0 auto 4px}
+.hint b{color:#B9DA7E}
+</style>
+</head>
+<body>
+<div class="deck">
+<p class="hint"><b>Modelo do Plano da sua loja + proposta.</b> Troque os trechos destacados em verde (lorem ipsum). Para gerar o PDF: Chrome › Imprimir › Salvar como PDF › Margens: Nenhuma › marque “Gráficos de plano de fundo”. O destaque some no PDF.</p>
+
+<!-- 01 [WHAT-IS] Capa -->
+<section class="slide cover">
+  <img class="art" src="img/estrada.png" alt="">
+  <div class="in">
+    <div class="top">
+      <img class="logo" src="img/logo.png" alt="Rumera">
+      <div class="code"><span>Plano nº <span class="ph">0001</span></span><span>Planejamento + proposta</span></div>
+    </div>
+    <div class="body">
+      <span class="k">Plano da sua loja</span>
+      <h1>A primeira loja da <em><span class="ph">Lorem Ipsum</span>,</em> pronta para vender.</h1>
+      <p class="lead">Como a sua loja vai ser, quanto custa manter e o que separar para abrir em 7 ou 10 dias úteis.</p>
+    </div>
+  </div>
+  <div class="band">
+    <div><b>Preparado para</b><span class="ph">Lorem Ipsum</span></div>
+    <div><b>Marca</b><span class="ph">Lorem Ipsum Store</span></div>
+    <div><b>Data</b><span class="ph">17 de novembro de 2026</span></div>
+    <div class="conf">Documento confidencial,<br>feito só para o seu negócio.</div>
+  </div>
+</section>
+
+<!-- 02 [WHAT-IS] Quem é a Rumera -->
+<section class="slide"><div class="in">
+  <div class="head"><span class="k">Quem é a Rumera</span><h2>Consultoria só para lojas Shopify. A sua loja já nasce com marca, conversão e dados.</h2></div>
+  <div class="grid3">
+    <div class="pill"><div class="ic">01</div><h3>Loja que já nasce vendendo</h3><p>Frete grátis visível, prova social, trocas claras e WhatsApp desde o primeiro dia, no padrão que testamos em lojas reais.</p></div>
+    <div class="pill"><div class="ic">02</div><h3>Marca pronta para aparecer</h3><p>Sua identidade aplicada na loja inteira, ou criada junto com a loja no pacote + Marca.</p></div>
+    <div class="pill"><div class="ic">03</div><h3>Números desde o primeiro visitante</h3><p>Analytics, Clarity e Search Console ligados antes de abrir. No dia 30 você já sabe onde melhorar.</p></div>
+  </div>
+  <div class="strip"><span>Uma pessoa sênior do começo ao lançamento</span><span>Loja no seu nome, não no nosso</span><span>Compra real testada antes de abrir</span><span>Só 2 reuniões</span></div>
+</div><div class="ft"><img src="img/logo.png" alt="Rumera"><span>Plano · <b class="ph">Lorem Ipsum Store</b></span><span>02</span></div></section>
+
+<!-- 03 [WHAT-IS] Seu negócio hoje -->
+<section class="slide"><div class="in">
+  <div class="head"><span class="k">Seu negócio hoje</span><h2>Onde a <span class="ph">Lorem Ipsum Store</span> vende agora e o que a loja precisa resolver.</h2></div>
+  <div class="grid2" style="flex:1;min-height:0;grid-template-columns:1fr 1fr">
+    <div class="facts" style="align-content:start">
+      <div><b>Onde vende hoje</b><span class="ph">Instagram e WhatsApp</span></div>
+      <div><b>Produtos ativos</b><span class="ph">00</span></div>
+      <div><b>Ticket médio</b><span class="ph">R$ 000</span></div>
+      <div><b>Pedidos por mês</b><span class="ph">00</span></div>
+      <div><b>Logo e identidade</b><span class="ph">Tem / ainda não tem</span></div>
+      <div><b>Domínio</b><span class="ph">loremipsum.com.br</span></div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:1.6cqw">
+      <div class="quote"><b>O que você nos contou</b><span class="ph">“Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.”</span></div>
+      <div class="quote"><b>O que a loja precisa resolver primeiro</b><span class="ph">Lorem ipsum dolor sit amet: tirar o pedido do direct e ter pagamento com Pix na hora.</span></div>
+    </div>
+  </div>
+</div><div class="ft"><img src="img/logo.png" alt="Rumera"><span>Plano · <b class="ph">Lorem Ipsum Store</b></span><span>03</span></div></section>
+
+<!-- 04 [WHAT-COULD-BE] A planta da loja -->
+<section class="slide"><div class="in">
+  <div class="head"><span class="k">A planta da loja</span><h2>Como a sua loja vai ser organizada, antes de escrever uma linha de código.</h2></div>
+  <div class="grid3" style="flex:1;min-height:0">
+    <div class="box"><h3>Menu e categorias</h3><ul class="ph" style="margin:0;padding-left:1.2em;line-height:1.7"><li>Lorem</li><li>Ipsum</li><li>Dolor</li><li>Novidades</li></ul></div>
+    <div class="box"><h3>Páginas</h3><ul style="margin:0;padding-left:1.2em;line-height:1.7"><li>Início</li><li>Coleções e produto</li><li>Sobre a marca</li><li>Perguntas frequentes</li><li>Contato e WhatsApp</li><li>Trocas, Privacidade e Termos</li></ul></div>
+    <div class="box"><h3>3 escolhas que ajudam a vender</h3><ul style="margin:0;padding-left:1.2em;line-height:1.7"><li>Frete grátis a partir de <span class="ph">R$ 000</span></li><li>Kit ou combo: <span class="ph">lorem ipsum</span></li><li>Prova social: <span class="ph">avaliações / depoimentos</span></li></ul></div>
+  </div>
+</div><div class="ft"><img src="img/logo.png" alt="Rumera"><span>Plano · <b class="ph">Lorem Ipsum Store</b></span><span>04</span></div></section>
+
+<!-- 05 [WHAT-IS] Custo mensal real -->
+<section class="slide"><div class="in">
+  <div class="head"><span class="k">Quanto custa manter</span><h2>O custo mensal real da loja, sem surpresa depois do lançamento.</h2></div>
+  <div style="flex:1;min-height:0;display:flex;flex-direction:column">
+    <table class="op">
+      <thead><tr><th>Item</th><th>Quem paga</th><th>Valor</th></tr></thead>
+      <tbody>
+        <tr><td>Plano Shopify</td><td>Você, direto à Shopify</td><td class="ph">R$ 000 por mês</td></tr>
+        <tr><td>Taxa do meio de pagamento (Pix e cartão)</td><td>Descontada em cada venda</td><td class="ph">0,0% por venda</td></tr>
+        <tr><td>Domínio</td><td>Você, no seu nome</td><td class="ph">R$ 00 por ano</td></tr>
+        <tr><td>Apps</td><td>Você</td><td class="ph">R$ 0 no lançamento</td></tr>
+        <tr><td>Rumera depois do lançamento</td><td>Opcional</td><td>Conversão Contínua, R$ 1.900 por mês</td></tr>
+      </tbody>
+    </table>
+    <p class="sm" style="margin-top:auto">Valores conferidos em <span class="ph">00/00/2026</span> nos sites de cada fornecedor. Eles podem mudar sem aviso da Rumera.</p>
+  </div>
+</div><div class="ft"><img src="img/logo.png" alt="Rumera"><span>Plano · <b class="ph">Lorem Ipsum Store</b></span><span>05</span></div></section>
+
+<!-- 06 [WHAT-IS] O que separar antes de começar -->
+<section class="slide"><div class="in">
+  <div class="head"><span class="k">Antes de começar</span><h2>O que separar para a trilha começar no dia marcado.</h2><p class="lead" style="font-size:1.35cqw">O prazo conta a partir do dia em que tudo isto estiver completo.</p></div>
+  <div class="grid3" style="flex:1;min-height:0">
+    <div class="pill"><div class="ic">01</div><h3>Para receber</h3><p>CNPJ ou CPF e uma conta para receber pagamentos no nome do negócio.</p></div>
+    <div class="pill"><div class="ic">02</div><h3>Produtos</h3><p>Planilha no modelo da Rumera: nome, preço, variações, peso e medidas para o frete.</p></div>
+    <div class="pill"><div class="ic">03</div><h3>Fotos</h3><p>Pelo menos 1 foto boa de cada produto, de preferência com fundo claro.</p></div>
+    <div class="pill"><div class="ic">04</div><h3>Domínio</h3><p>Registrado no seu nome, ou a sua autorização para a gente registrar.</p></div>
+    <div class="pill"><div class="ic">05</div><h3>Marca</h3><p>Logo, cores e fontes. Se ainda não tem, o pacote + Marca cria junto com a loja.</p></div>
+    <div class="pill"><div class="ic">06</div><h3>Uma pessoa que aprova</h3><p>Alguém que responde em até 1 dia útil para a trilha não parar.</p></div>
+  </div>
+</div><div class="ft"><img src="img/logo.png" alt="Rumera"><span>Plano · <b class="ph">Lorem Ipsum Store</b></span><span>06</span></div></section>
+
+<!-- 07 [WHAT-IS] Trilha -->
+<section class="slide"><div class="in">
+  <div class="head"><span class="k">Como trabalhamos</span><h2>Da planta ao lançamento em 10 dias úteis, com só 2 reuniões.</h2><p class="lead" style="font-size:1.35cqw">A loja fica fechada com senha até a compra real de teste passar. O resto você aprova por mensagem.</p></div>
+  <div class="trail" style="grid-template-columns:repeat(8,minmax(0,1fr))">
+    <div class="st"><div class="dot">Antes</div><b>Preparação</b><h3>Material completo</h3><p>Planilha, fotos e acessos.</p></div>
+    <div class="st"><div class="dot">D1</div><b>Fundação</b><h3>Loja criada</h3><p>Domínio, mercado e e-mail.</p></div>
+    <div class="st mt"><div class="dot">D2–3</div><b>Planejamento</b><h3>Planta aprovada</h3><p>Menu, oferta e páginas.</p><i>Reunião 1</i></div>
+    <div class="st"><div class="dot">D4–5</div><b>Marca</b><h3>Identidade</h3><p>Só no pacote + Marca.</p></div>
+    <div class="st"><div class="dot">D6–7</div><b>Construção</b><h3>Vitrine pronta</h3><p>Produtos cadastrados.</p></div>
+    <div class="st"><div class="dot">D8</div><b>Operação</b><h3>Pronta para vender</h3><p>Pix, frete e medição.</p></div>
+    <div class="st"><div class="dot">D9</div><b>Qualidade</b><h3>Compra real</h3><p>Testada e estornada.</p></div>
+    <div class="st mt"><div class="dot">D10</div><b>Lançamento</b><h3>Loja aberta</h3><p>Treinamento e plano de 30 dias.</p><i>Reunião 2</i></div>
+  </div>
+  <p class="sm">Trilha da Loja do Zero + Marca. Loja do Zero, para quem já tem marca: 7 dias úteis. Planejamento da loja: 3 dias úteis.</p>
+</div><div class="ft"><img src="img/logo.png" alt="Rumera"><span>Plano · <b class="ph">Lorem Ipsum Store</b></span><span>07</span></div></section>
+
+<!-- 08 [WHAT-COULD-BE] Proposta -->
+<section class="slide"><div class="in">
+  <div class="head"><span class="k">Proposta</span><h2>Qual caminho leva a <span class="ph">Lorem Ipsum Store</span> à primeira venda online?</h2></div>
+  <div class="pk" style="grid-template-columns:repeat(3,minmax(0,1fr))">
+    <div class="pc"><span class="d">3 dias úteis</span><h3>Planejamento da loja</h3><div class="pr">R$ 1.900</div><p>Para quem quer a planta antes de decidir. Vira crédito de 100% se fechar a loja em 30 dias.</p></div>
+    <div class="pc"><span class="d">7 dias úteis</span><h3>Loja do Zero</h3><div class="pr">R$ 6.900</div><p>Para quem já tem logo e cores. No fim: loja aberta, com até 20 produtos, Pix, frete e medição.</p></div>
+    <div class="pc hot"><span class="badge ph">Recomendado</span><span class="d">10 dias úteis</span><h3>Loja do Zero + Marca</h3><div class="pr">R$ 9.900</div><p>Para quem ainda não tem marca. No fim: marca e loja nascendo juntas, prontas para vender.</p></div>
+  </div>
+  <div class="cond">
+    <div><b>Pagamento</b>Pix ou cartão pelo site, ou 50% para começar e 50% no lançamento. Nota fiscal em até 5 dias úteis.</div>
+    <div><b>Não inclui</b>Mensalidade da Shopify, apps pagos, fotos de produto, anúncios e produtos acima de 20 (lote de 10 por R$ 400).</div>
+    <div><b>Validade</b>Proposta válida até <span class="ph">00/00/2026</span>. Preços em reais.</div>
+  </div>
+</div><div class="ft"><img src="img/logo.png" alt="Rumera"><span>Plano · <b class="ph">Lorem Ipsum Store</b></span><span>08</span></div></section>
+
+<!-- 09 [WHAT-COULD-BE] Valores e garantias -->
+<section class="slide dark"><div class="in">
+  <div class="head"><span class="k">No que a Rumera acredita</span><h2>Valores que viram regra no projeto.</h2></div>
+  <div class="vals">
+    <div class="val"><h3>Só Shopify, a fundo</h3><p>A sua loja nasce na plataforma que a Rumera conhece de ponta a ponta.</p></div>
+    <div class="val"><h3>A loja é sua</h3><p>Conta, domínio e pagamentos no seu nome. A Rumera entra como colaboradora e sai no fim.</p></div>
+    <div class="val"><h3>Medida desde o dia 1</h3><p>Analytics e Clarity ligados antes de abrir. Você começa com números, não com achismo.</p></div>
+    <div class="val"><h3>Preço e prazo fechados</h3><p>Cada pacote tem preço, prazo e entrega definidos antes de começar.</p></div>
+    <div class="val"><h3>Testada antes de abrir</h3><p>Uma compra real com Pix, do clique ao e-mail de confirmação, e o estorno.</p></div>
+    <div class="val"><h3>Depois do lançamento</h3><p>7 dias de ajustes incluídos e um Raio-X grátis da loja nova no dia 30.</p></div>
+  </div>
+</div><div class="ft"><img src="img/logo-negativo.png" alt="Rumera"><span>Plano · <b class="ph">Lorem Ipsum Store</b></span><span>09</span></div></section>
+
+<!-- 10 [NEW-BLISS] Próximo passo + contatos -->
+<section class="slide dark end"><div class="in">
+  <img class="logo" src="img/logo-negativo.png" alt="Rumera">
+  <div style="display:grid;gap:2cqw">
+    <span class="k">Próximo passo</span>
+    <h2>Rumo à primeira loja da <em><span class="ph">Lorem Ipsum Store</span></em>.</h2>
+    <span class="cta"><span class="ph">Responda este e-mail ou marque 30 minutos para conversar sobre o Plano</span> →</span>
+  </div>
+  <div class="ct">
+    <div><b>E-mail</b><span>contato@rumera.com.br</span></div>
+    <div><b>WhatsApp</b><span>(11) 99535-9553</span></div>
+    <div><b>Site</b><span>rumera.com.br</span></div>
+    <div><b>Empresa</b><span style="font-size:1.05cqw;font-weight:500;color:var(--s)">RW Serviços de Tecnologia e Consultoria Ltda.<br>CNPJ 65.689.054/0001-51 · Jundiaí/SP</span></div>
+  </div>
+</div></section>
+</div>
+</body>
+</html>

@@ -1,0 +1,233 @@
+<style>
+.cz-h{padding-top:calc(var(--rx-hd) + 72px);padding-bottom:clamp(48px,6vw,80px);background:radial-gradient(800px 500px at 80% 10%,rgba(142,182,72,.22),transparent 65%),linear-gradient(180deg,var(--rx-f2),var(--rx-f))}
+.cz-h h1{font-size:clamp(40px,6.2vw,88px);letter-spacing:-.045em;line-height:.95;max-width:1000px}
+.cz-h h1 em{font-style:normal;color:var(--rx-g)}
+.cz-facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;margin-top:48px;border-radius:24px;overflow:hidden;background:var(--rx-lnd);border:1px solid var(--rx-lnd)}
+.cz-facts div{background:rgba(8,42,32,.6);padding:20px 22px}
+.cz-facts small{display:block;font-size:12px;font-weight:700;color:var(--rx-gl);margin-bottom:6px;letter-spacing:.04em;text-transform:uppercase}
+.cz-facts span{font-size:15px;color:var(--rx-w)}
+.cz-shot{margin-top:56px;border-radius:20px;overflow:hidden;background:#fff;box-shadow:0 60px 120px -50px rgba(0,0,0,.8);border:1px solid rgba(255,255,255,.12)}
+.cz-bar{display:flex;align-items:center;gap:7px;padding:12px 16px;background:#EDEBE6}
+.cz-bar i{width:11px;height:11px;border-radius:50%;background:#D5D1C9}
+.cz-bar span{margin-left:12px;flex:1;max-width:340px;height:24px;border-radius:999px;background:#fff;font-size:12px;color:#7a7a7a;display:flex;align-items:center;padding:0 12px}
+.cz-shot img{display:block;width:100%;height:auto}
+.cz-body{display:grid;grid-template-columns:220px minmax(0,1fr);gap:56px;align-items:start}
+.cz-rail{position:sticky;top:110px;display:grid;gap:2px;padding-top:clamp(72px,10vw,128px)}
+.cz-rail a{display:grid;grid-template-columns:14px minmax(0,1fr);gap:12px;align-items:center;padding:9px 0;text-decoration:none;color:var(--rx-m);font-size:14px;font-weight:600;transition:color .2s}
+.cz-rail a i{width:12px;height:12px;border-radius:50%;border:2px solid var(--rx-s);background:var(--rx-w);transition:all .3s}
+.cz-rail a small{display:block;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--rx-gd)}
+.cz-rail a.on{color:var(--rx-f)}
+.cz-rail a.on i{background:var(--rx-g);border-color:var(--rx-g);box-shadow:0 0 0 5px rgba(142,182,72,.2)}
+.cz-ch{padding-block:clamp(72px,10vw,128px);border-bottom:1px solid var(--rx-ln)}
+.cz-ch:last-child{border-bottom:0}
+.cz-day{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;padding:7px 14px 7px 8px;border-radius:999px;background:var(--rx-f);color:var(--rx-w);margin-bottom:22px}
+.cz-day b{background:var(--rx-g);color:var(--rx-f);border-radius:999px;padding:3px 10px;font-size:12px}
+.cz-ch h2{font-size:clamp(34px,4.6vw,60px)}
+.cz-story{font-size:clamp(17px,1.4vw,19px);line-height:1.65;color:var(--rx-m);max-width:680px;margin-top:20px!important}
+.cz-story strong{color:var(--rx-f)}
+.cz-did{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.cz-did span{font-size:13px;font-weight:600;padding:8px 14px;border-radius:999px;background:var(--rx-s2);color:var(--rx-f)}
+.cz-did span:before{content:"✓ ";color:var(--rx-gd);font-weight:800}
+.cz-g2{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:20px;margin-top:40px;align-items:start}
+.cz-g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:40px;align-items:start}
+.cz-fig{margin:0}
+.cz-fig figcaption{margin-top:12px;font-size:14px;line-height:1.5;color:var(--rx-m)}
+.cz-fig figcaption b{color:var(--rx-f)}
+.cz-win{border-radius:16px;overflow:hidden;border:1px solid var(--rx-ln);background:#fff;box-shadow:0 30px 60px -35px rgba(8,42,32,.45)}
+.cz-win .cz-bar{padding:9px 12px;gap:5px}.cz-win .cz-bar i{width:9px;height:9px}
+.cz-win img{display:block;width:100%;height:auto}
+.cz-ph{border-radius:34px;padding:8px;background:var(--rx-f);box-shadow:0 30px 60px -30px rgba(8,42,32,.6)}
+.cz-ph img{display:block;width:100%;height:auto;border-radius:27px}
+.cz-pin{position:relative}
+.cz-pin em{position:absolute;width:30px;height:30px;border-radius:50%;background:#B3261E;color:#fff;font-style:normal;font-weight:800;font-size:14px;display:grid;place-items:center;box-shadow:0 0 0 5px rgba(179,38,30,.25)}
+.cz-iss{display:grid;gap:10px;margin-top:20px}
+.cz-is{display:grid;grid-template-columns:30px minmax(0,1fr);gap:12px;align-items:start;font-size:15px;line-height:1.5;color:var(--rx-m)}
+.cz-is i{width:30px;height:30px;border-radius:50%;background:#B3261E;color:#fff;font-style:normal;font-weight:800;font-size:14px;display:grid;place-items:center}
+.cz-is b{color:var(--rx-f)}
+.cz-sev{display:grid;grid-template-columns:auto minmax(0,1fr);gap:40px;align-items:center;margin-top:40px;padding:32px;border-radius:var(--rx-r);background:#fff;border:1px solid var(--rx-ln)}
+.cz-sev .n{font-family:"Inter Tight",Inter,sans-serif;font-weight:800;font-size:clamp(88px,12vw,160px);line-height:.8;letter-spacing:-.07em}
+.cz-sev .n small{display:block;font-size:14px;letter-spacing:0;font-weight:600;color:var(--rx-m);margin-top:10px}
+.cz-bars{display:grid;gap:10px}
+.cz-br{display:grid;grid-template-columns:110px minmax(0,1fr) 28px;gap:12px;align-items:center;font-size:14px;font-weight:600}
+.cz-br i{display:block;height:12px;border-radius:9px;background:var(--rx-s2);overflow:hidden}
+.cz-br i span{display:block;height:100%;border-radius:9px;width:0;transition:width 1.4s var(--rx-e)}
+.in .cz-br i span{width:var(--w)}
+.cz-br em{font-style:normal;font-family:"Inter Tight",Inter,sans-serif;font-weight:800;font-size:17px;text-align:right}
+.cz-bug{margin-top:48px;border-radius:32px;background:var(--rx-f);color:var(--rx-w);padding:clamp(24px,4vw,48px);display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.35fr);gap:40px;align-items:center}
+.cz-bug h3{font-size:clamp(28px,3.4vw,44px);color:var(--rx-w)}
+.cz-bug p{color:var(--rx-s);margin-top:14px!important;font-size:16px;line-height:1.6}
+.cz-bug .cz-tk{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:12px;align-items:start}
+.cz-bug .cz-win{border-color:transparent}
+.cz-fix{margin-top:18px!important;padding:14px 16px;border-radius:14px;background:var(--rx-g);color:var(--rx-f)!important;font-weight:700}
+.cz-meet{margin-top:40px;display:flex;gap:18px;align-items:center;padding:22px 24px;border-radius:20px;background:var(--rx-s2);border:1px dashed rgba(14,59,46,.3)}
+.cz-meet i{flex:0 0 48px;height:48px;border-radius:14px;background:var(--rx-f);color:var(--rx-g);display:grid;place-items:center;font-style:normal;font-size:20px}
+.cz-meet b{display:block;font-family:"Inter Tight",Inter,sans-serif;font-size:19px;letter-spacing:-.02em}
+.cz-meet span{font-size:15px;color:var(--rx-m)}
+.cz-lg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:40px}
+.cz-lg div{border-radius:var(--rx-r);padding:32px;display:grid;gap:16px;place-items:center;min-height:240px;text-align:center}
+.cz-lg img{max-width:80%;height:auto;max-height:120px;object-fit:contain}
+.cz-lg small{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.cz-lg .o{background:#fff;border:1px solid var(--rx-ln)}.cz-lg .o small{color:#8C1D18}
+.cz-lg .n{background:#DDD3F0}.cz-lg .n small{color:#37263F}
+.cz-pos{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:16px}
+.cz-pos div{padding:22px;border-radius:20px;border:1px solid var(--rx-ln);background:#fff;font-size:15px;line-height:1.5}
+.cz-pos small{display:block;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;margin-bottom:6px}
+.cz-pos .o small{color:#8C1D18}.cz-pos .o span{text-decoration:line-through;color:var(--rx-m)}
+.cz-pos .n small{color:var(--rx-gd)}.cz-pos .n span{font-weight:600}
+.cz-sws{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:16px}
+.cz-sws div{display:grid;gap:6px;font-size:12px;line-height:1.3;color:var(--rx-m)}
+.cz-sws i{display:block;height:72px;border-radius:16px;border:1px solid rgba(55,38,63,.12)}
+.cz-sws b{font-size:13px;color:var(--rx-f)}
+.cz-mood{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:16px;margin-top:16px}
+.cz-mood img{display:block;width:100%;height:100%;object-fit:cover;border-radius:var(--rx-r)}
+.cz-fr{margin-top:40px;display:grid;gap:48px}
+.cz-fr-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 16px;margin-bottom:20px}
+.cz-fr-h b{font-family:"Inter Tight",Inter,sans-serif;font-size:26px;letter-spacing:-.025em}
+.cz-fr-h span{color:var(--rx-m);font-size:15px}
+.cz-fr .cz-g3{margin-top:0}
+.cz-ba{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center;margin-top:16px;padding:clamp(24px,4vw,40px);border-radius:32px;background:var(--rx-s2)}
+.cz-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.cz-tab{font:inherit;font-weight:600;font-size:14px;padding:10px 16px;border-radius:999px;border:1px solid var(--rx-ln);background:#fff;color:var(--rx-f);cursor:pointer;min-height:44px}
+.cz-tab[aria-selected="true"]{background:var(--rx-f);color:var(--rx-w);border-color:var(--rx-f)}
+.cz-cmp{position:relative;width:min(100%,340px);justify-self:center;aspect-ratio:600/1180;border-radius:38px;padding:9px;background:var(--rx-f);box-shadow:0 40px 80px -40px rgba(8,42,32,.75)}
+.cz-cmp .in2{position:relative;width:100%;height:100%;border-radius:30px;overflow:hidden;--p:50%}
+.cz-cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;user-select:none;-webkit-user-drag:none}
+.cz-cmp .af{clip-path:inset(0 0 0 var(--p))}
+.cz-cmp .ln{position:absolute;top:0;bottom:0;left:var(--p);width:3px;margin-left:-1.5px;background:var(--rx-g);pointer-events:none}
+.cz-cmp .kn{position:absolute;top:50%;left:var(--p);width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;background:var(--rx-g);color:var(--rx-f);display:grid;place-items:center;font-weight:800;pointer-events:none;box-shadow:0 10px 30px -8px rgba(0,0,0,.5)}
+.cz-cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.cz-cmp input:focus-visible ~ .kn{outline:3px solid var(--rx-w);outline-offset:3px}
+.cz-cmp .lb{position:absolute;top:16px;font-size:12px;font-weight:800;padding:5px 9px;border-radius:999px;pointer-events:none;z-index:2}
+.cz-cmp .lb.l{left:16px;background:rgba(14,59,46,.85);color:var(--rx-w)}.cz-cmp .lb.r{right:16px;background:var(--rx-g);color:var(--rx-f)}
+.cz-chk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:40px}
+.cz-chk div{padding:22px;border-radius:20px;background:#fff;border:1px solid var(--rx-ln)}
+.cz-chk b{display:block;font-family:"Inter Tight",Inter,sans-serif;font-weight:800;font-size:40px;letter-spacing:-.04em;line-height:1;color:var(--rx-gd)}
+.cz-chk span{display:block;margin-top:8px;font-size:14px;color:var(--rx-m);line-height:1.45}
+.cz-hy{margin-top:40px;border-radius:var(--rx-r);border:1px solid var(--rx-ln);background:#fff;overflow:hidden}
+.cz-hy-sc{overflow-x:auto}
+.cz-hy table{width:100%;min-width:720px;border-collapse:collapse;font-size:15px}
+.cz-hy th,.cz-hy td{padding:16px 18px;text-align:left;border-bottom:1px solid var(--rx-ln);vertical-align:top}
+.cz-hy thead th{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--rx-m);background:var(--rx-w)}
+.cz-hy tbody th{font-family:"Inter Tight",Inter,sans-serif;font-size:16px;color:var(--rx-f)}
+.cz-hy .ice{font-family:"Inter Tight",Inter,sans-serif;font-weight:800;font-size:19px;color:var(--rx-gd)}
+.cz-hy tr:last-child th,.cz-hy tr:last-child td{border-bottom:0}
+.cz-no{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:24px}
+.cz-no div{padding:20px 22px;border-radius:20px;background:#fff;border:1px solid var(--rx-ln);font-size:15px;color:var(--rx-m);line-height:1.5}
+.cz-no b{display:block;color:var(--rx-f);margin-bottom:4px}
+.cz-no b:before{content:"✕  ";color:#B3261E}
+.cz-next{margin-top:8px;border-radius:32px;padding:clamp(28px,5vw,56px);background:var(--rx-f);color:var(--rx-w);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:center}
+.cz-next h2{color:var(--rx-w)}
+.cz-next p{color:var(--rx-s);margin-top:14px!important;font-size:17px;line-height:1.6}
+.cz-next ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.cz-next li{padding:16px 18px;border-radius:16px;background:rgba(255,255,255,.06);border:1px solid var(--rx-lnd);display:flex;justify-content:space-between;gap:12px;font-size:15px}
+.cz-next li b{color:var(--rx-gl);white-space:nowrap}
+.cz-end{text-align:center;padding-block:clamp(72px,10vw,120px);background:var(--rx-s2)}
+.cz-end h2{font-size:clamp(36px,5.6vw,72px)}
+.cz-end .rx-lead{margin-inline:auto!important}
+.cz-end .acts{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:32px}
+@media(max-width:1000px){.cz-body{grid-template-columns:minmax(0,1fr)}.cz-rail{display:none}.cz-chk{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:800px){.cz-facts{grid-template-columns:repeat(2,minmax(0,1fr))}.cz-g2,.cz-bug,.cz-bug .cz-tk,.cz-lg,.cz-pos,.cz-mood,.cz-ba,.cz-next,.cz-no{grid-template-columns:minmax(0,1fr)}.cz-g3{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin-inline:calc(-1 * max(20px,env(safe-area-inset-left)));padding:0 max(20px,env(safe-area-inset-left)) 10px}.cz-g3 > *{flex:0 0 70%;scroll-snap-align:center}.cz-sev{grid-template-columns:minmax(0,1fr);padding:24px}.cz-sws{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+{%- unless request.locale.iso_code == 'en' -%}
+<div class="rx rx-page">
+<section class="cz-h rx-dark"><div class="rx-w"><div data-rx><span class="rx-k">Case Rumera · Pacote Completo</span><h1>Nuvi Beauty: <em>10 dias</em> para uma loja pronta para vender.</h1><p class="rx-lead">A Nuvi chegou com uma loja Shopify bonita, fotos boas e um preço único: tudo a R$ 30. Faltava a loja dizer por que comprar ali. Esta é a história dos 10 dias de trabalho, do primeiro print à entrega.</p></div>
+<div class="cz-facts" data-rx><div><small>Cliente</small><span>Nuvi Beauty, maquiagem com curadoria</span></div><div><small>Plataforma</small><span>Shopify, foco no celular</span></div><div><small>Pacote</small><span>Completo: Marca + Conversão</span></div><div><small>Prazo</small><span>10 dias úteis, 2 reuniões</span></div></div>
+<div class="cz-shot" data-rx><div class="cz-bar"><i></i><i></i><i></i><span>Nuvi Beauty</span></div><img src="{{ 'nv-depois-hero-desk.jpg' | file_url }}&width=800" srcset="{{ 'nv-depois-hero-desk.jpg' | file_url }}&width=480 480w, {{ 'nv-depois-hero-desk.jpg' | file_url }}&width=800 800w, {{ 'nv-depois-hero-desk.jpg' | file_url }}&width=1200 1200w" sizes="(max-width: 900px) 92vw, 1100px" fetchpriority="high" alt="Página inicial nova da Nuvi Beauty no computador, com a frase achou, amou e tudo por R$ 30 cada" width="1440" height="480"></div>
+</div></section>
+
+<div class="rx-w cz-body">
+<nav class="cz-rail" aria-label="Capítulos do case">
+<a href="#prep"><i></i><span><small>Antes</small>Preparação</span></a>
+<a href="#d1"><i></i><span><small>Dia 1</small>Medição</span></a>
+<a href="#d2"><i></i><span><small>Dias 2 e 3</small>Diagnóstico</span></a>
+<a href="#d4"><i></i><span><small>Dias 4 e 5</small>Marca</span></a>
+<a href="#d6"><i></i><span><small>Dias 6 a 8</small>Loja que vende</span></a>
+<a href="#d9"><i></i><span><small>Dia 9</small>Publicação</span></a>
+<a href="#d10"><i></i><span><small>Dia 10</small>Entrega</span></a>
+<a href="#d30"><i></i><span><small>30 dias</small>Próximo capítulo</span></a>
+</nav>
+<div>
+
+<section class="cz-ch" id="prep"><div data-rx><span class="cz-day"><b>Antes</b>Preparação</span><h2>O ponto de partida.</h2>
+<p class="cz-story">Antes do primeiro dia, a Nuvi preencheu o briefing e liberou os acessos. A Rumera fez a primeira leitura da loja: <strong>bonita, mas confusa</strong>. Três ofertas giravam num letreiro de 12 px, a promessa era "maquiagem estética coreana" e o logo arco-íris disputava atenção com os produtos.</p>
+<div class="cz-did"><span>Briefing</span><span>Acessos ao Shopify</span><span>Primeira leitura da loja</span><span>Números de partida</span></div></div>
+<div class="cz-g2" data-rx>
+<figure class="cz-fig"><div class="cz-win"><div class="cz-bar"><i></i><i></i><i></i></div><img src="{{ 'nv-antes-home-desk.jpg' | file_url }}&width=800" srcset="{{ 'nv-antes-home-desk.jpg' | file_url }}&width=480 480w, {{ 'nv-antes-home-desk.jpg' | file_url }}&width=800 800w, {{ 'nv-antes-home-desk.jpg' | file_url }}&width=1200 1200w" sizes="(max-width: 900px) 92vw, 1100px" alt="Página inicial antiga da Nuvi no computador" loading="lazy" width="1400" height="690"></div><figcaption><b>Antes, no computador.</b> Banner bonito, mas sem dizer o que é a loja nem quanto custa.</figcaption></figure>
+<figure class="cz-fig"><div class="cz-ph"><img src="{{ 'case-antes-home.jpg' | file_url }}&width=800" srcset="{{ 'case-antes-home.jpg' | file_url }}&width=480 480w, {{ 'case-antes-home.jpg' | file_url }}&width=800 800w, {{ 'case-antes-home.jpg' | file_url }}&width=1200 1200w" sizes="(max-width: 900px) 92vw, 1100px" alt="Página inicial antiga da Nuvi no celular" loading="lazy" width="600" height="1180"></div><figcaption><b>Antes, no celular.</b> Onde está a maioria das visitas.</figcaption></figure>
+</div></section>
+
+<section class="cz-ch" id="d1"><div data-rx><span class="cz-day"><b>Dia 1</b>Início e medição</span><h2>Primeiro medir. Depois mexer.</h2>
+<p class="cz-story">Nada foi alterado na loja no ar. A Rumera fez uma <strong>cópia do tema</strong>, registrou o antes de cada tela e conferiu se os dados estavam chegando. Sem isso, nenhuma melhoria poderia ser provada depois.</p>
+<div class="cz-did"><span>Cópia do tema</span><span>Prints do antes</span><span>Analytics conferido</span><span>Clarity instalado</span><span>Search Console</span></div></div>
+<div class="cz-chk" data-rx><div><b>1</b><span>cópia do tema para trabalhar sem parar a loja</span></div><div><b>2</b><span>larguras de celular testadas em cada tela: 360 e 390 px</span></div><div><b>23</b><span>fotos de produto sem descrição para o Google e leitores de tela</span></div><div><b>3</b><span>ferramentas de dados conferidas: Analytics, Clarity e Search Console</span></div></div></section>
+
+<section class="cz-ch" id="d2"><div data-rx><span class="cz-day"><b>Dias 2 e 3</b>Diagnóstico</span><h2>18 pontos travavam a venda.</h2>
+<p class="cz-story">A loja foi analisada página por página, com três olhares: o de quem compra pela primeira vez, o de quem já é cliente e o de acessibilidade. Cada ponto ganhou uma nota de gravidade.</p></div>
+<div class="cz-sev" data-rx><div class="n">18<small>pontos encontrados</small></div><div class="cz-bars"><div class="cz-br"><span>Catastrófico</span><i><span style="--w:11%;background:#B3261E"></span></i><em>1</em></div><div class="cz-br"><span>Grave</span><i><span style="--w:56%;background:#E07A5F"></span></i><em>5</em></div><div class="cz-br"><span>Menor</span><i><span style="--w:100%;background:var(--rx-g)"></span></i><em>9</em></div><div class="cz-br"><span>Cosmético</span><i><span style="--w:33%;background:var(--rx-s)"></span></i><em>3</em></div></div></div>
+<div class="cz-g2" data-rx>
+<figure class="cz-fig"><div class="cz-win cz-pin"><div class="cz-bar"><i></i><i></i><i></i></div><img src="{{ 'nv-antes-sacola-desk.jpg' | file_url }}&width=800" srcset="{{ 'nv-antes-sacola-desk.jpg' | file_url }}&width=480 480w, {{ 'nv-antes-sacola-desk.jpg' | file_url }}&width=800 800w, {{ 'nv-antes-sacola-desk.jpg' | file_url }}&width=1200 1200w" sizes="(max-width: 900px) 92vw, 1100px" alt="Sacola lateral antiga com o botão do WhatsApp em cima do botão de finalizar" loading="lazy" width="1400" height="690"><em style="right:3%;bottom:6%">1</em></div><figcaption><b>Sacola lateral.</b> O botão do WhatsApp ficava em cima do botão de finalizar a compra.</figcaption></figure>
+<figure class="cz-fig"><div class="cz-ph cz-pin"><img src="{{ 'nv-antes-pdp.jpg' | file_url }}&width=800" srcset="{{ 'nv-antes-pdp.jpg' | file_url }}&width=480 480w, {{ 'nv-antes-pdp.jpg' | file_url }}&width=800 800w, {{ 'nv-antes-pdp.jpg' | file_url }}&width=1200 1200w" sizes="(max-width: 900px) 92vw, 1100px" alt="Página de produto antiga com barra fixa só com ícone" loading="lazy" width="600" height="1180"><em style="right:8%;bottom:6%">2</em></div><figcaption><b>Produto.</b> A barra fixa de compra mostrava só um ícone, sem texto.</figcaption></figure>
+</div>
+<div class="cz-g3" data-rx>
+<figure class="cz-fig"><div class="cz-ph cz-pin"><img src="{{ 'case-antes-sacola.jpg' | file_url }}&width=800" srcset="{{ 'case-antes-sacola.jpg' | file_url }}&width=480 480w, {{ 'case-antes-sacola.jpg' | file_url }}&width=800 800w, {{ 'case-antes-sacola.jpg' | file_url }}&width=1200 1200w" sizes="(max-width: 900px) 92vw, 1100px" alt="Sacola antiga sem barra de frete grátis" loading="lazy" width="600" height="1180"><em style="left:8%;top:40%">3</em></div><figcaption><b>Sacola.</b> Nenhuma pista de quanto faltava para o frete grátis ou para o kit.</figcaption></figure>
+<figure class="cz-fig"><div class="cz-ph cz-pin"><img src="{{ 'case-antes-faq.jpg' | file_url }}&width=800" srcset="{{ 'case-antes-faq.jpg' | file_url }}&width=480 480w, {{ 'case-antes-faq.jpg' | file_url }}&width=800 800w, {{ 'case-antes-faq.jpg' | file_url }}&width=1200 1200w" sizes="(max-width: 900px) 92vw, 1100px" alt="Perguntas frequentes antigas com o WhatsApp cobrindo o texto" loading="lazy" width="600" height="1180"><em style="right:8%;top:62%">4</em></div><figcaption><b>Dúvidas.</b> O WhatsApp cobria as respostas.</figcaption></figure>
+<figure class="cz-fig"><div class="cz-ph cz-pin"><img src="{{ 'nv-antes-categorias.jpg' | file_url }}&width=800" srcset="{{ 'nv-antes-categorias.jpg' | file_url }}&width=480 480w, {{ 'nv-antes-categorias.jpg' | file_url }}&width=800 800w, {{ 'nv-antes-categorias.jpg' | file_url }}&width=1200 1200w" sizes="(max-width: 900px) 92vw, 1100px" alt="Categorias antigas no celular" loading="lazy" width="600" height="1180"><em style="left:8%;top:20%">5</em></div><figcaption><b>Categorias.</b> Só imagem e um rótulo pequeno para escolher.</figcaption></figure>
+</div>
+<div class="cz-bug" data-rx><div><span class="rx-k">O achado que mudou o projeto</span><h3>O banner prometia frete grátis. O checkout cobrava R$ 10.</h3><p>Na compra de teste, 3 itens de R$ 30 com o cupom de 10% da primeira compra deram R$ 81. A regra do Shopify só dava frete grátis a partir de R$ 90. Quem confiou no banner pagava R$ 10 de frete no último passo.</p><p class="cz-fix">Correção: a regra ficou, a promessa mudou para "frete grátis a partir de R$ 90", em todas as páginas.</p></div>
+<div class="cz-tk"><figure class="cz-fig"><div class="cz-win"><img src="{{ 'nv-teste-sacola.jpg' | file_url }}&width=800" srcset="{{ 'nv-teste-sacola.jpg' | file_url }}&width=480 480w, {{ 'nv-teste-sacola.jpg' | file_url }}&width=800 800w, {{ 'nv-teste-sacola.jpg' | file_url }}&width=1200 1200w" sizes="(max-width: 900px) 92vw, 1100px" alt="Sacola da compra de teste com 3 itens e cupom, total de R$ 81" loading="lazy" width="1200" height="689"></div></figure><figure class="cz-fig"><div class="cz-win"><img src="{{ 'nv-teste-checkout.jpg' | file_url }}&width=800" srcset="{{ 'nv-teste-checkout.jpg' | file_url }}&width=480 480w, {{ 'nv-teste-checkout.jpg' | file_url }}&width=800 800w, {{ 'nv-teste-checkout.jpg' | file_url }}&width=1200 1200w" sizes="(max-width: 900px) 92vw, 1100px" alt="Checkout da compra de teste cobrando R$ 10 de frete" loading="lazy" width="443" height="548"></div></figure></div></div>
+<div class="cz-meet" data-rx><i>◷</i><div><b>Reunião 1 · Plano aprovado</b><span>A Nuvi recebeu os 18 pontos em ordem de impacto e aprovou a direção da marca.</span></div></div>
+</section>
+
+<section class="cz-ch" id="d4"><div data-rx><span class="cz-day"><b>Dias 4 e 5</b>Marca com cara nova</span><h2>De estilo emprestado a um ponto de vista próprio.</h2>
+<p class="cz-story">A Nuvi não precisava parecer coreana. Precisava ser <strong>o lugar de achar o próximo favorito</strong>, por um preço só. A marca nova foi aprovada por mensagem e aplicada no tema.</p></div>
+<div class="cz-lg" data-rx><div class="o"><small>Antes</small><img src="{{ 'nv-logo-antes.png' | file_url }}&width=800" srcset="{{ 'nv-logo-antes.png' | file_url }}&width=480 480w, {{ 'nv-logo-antes.png' | file_url }}&width=800 800w, {{ 'nv-logo-antes.png' | file_url }}&width=1200 1200w" sizes="(max-width: 900px) 92vw, 1100px" alt="Logo antigo da Nuvi, em letras de arco-íris" loading="lazy" width="831" height="400"></div><div class="n"><small>Depois</small><img src="{{ 'nv-logo-depois.png' | file_url }}&width=800" srcset="{{ 'nv-logo-depois.png' | file_url }}&width=480 480w, {{ 'nv-logo-depois.png' | file_url }}&width=800 800w, {{ 'nv-logo-depois.png' | file_url }}&width=1200 1200w" sizes="(max-width: 900px) 92vw, 1100px" alt="Logo novo da Nuvi, com símbolo e letras em lilás claro" loading="lazy" width="900" height="294"></div></div>
+<div class="cz-pos" data-rx><div class="o"><small>Antes</small><span>"Maquiagem estética coreana", "mimos" como nome de produto e preço com o tamanho do texto.</span></div><div class="n"><small>Depois</small><span>Achados com curadoria, nacionais e importados, a R$ 30 cada. O preço é sempre o número mais forte da tela.</span></div></div>
+<div class="cz-sws" data-rx><div><i style="background:#37263F"></i><b>Blackberry</b>Texto e ação</div><div><i style="background:#DDD3F0"></i><b>Lavanda</b>Confiança</div><div><i style="background:#F0EEBA"></i><b>Citron</b>Preço e destaque</div><div><i style="background:#F1CDC2"></i><b>Pêssego</b>Calor e presente</div><div><i style="background:#FAF7F2"></i><b>Chalk</b>Fundo</div></div>
+<div class="cz-mood" data-rx><img src="{{ 'nv-marca-flatlay.jpg' | file_url }}&width=800" srcset="{{ 'nv-marca-flatlay.jpg' | file_url }}&width=480 480w, {{ 'nv-marca-flatlay.jpg' | file_url }}&width=800 800w, {{ 'nv-marca-flatlay.jpg' | file_url }}&width=1200 1200w" sizes="(max-width: 900px) 92vw, 1100px" alt="Produtos da Nuvi com a identidade nova" loading="lazy" width="1400" height="933"><img src="{{ 'nv-marca-editorial.jpg' | file_url }}&width=800" srcset="{{ 'nv-marca-editorial.jpg' | file_url }}&width=480 480w, {{ 'nv-marca-editorial.jpg' | file_url }}&width=800 800w, {{ 'nv-marca-editorial.jpg' | file_url }}&width=1200 1200w" sizes="(max-width: 900px) 92vw, 1100px" alt="Peça editorial da Nuvi com a frase achou, amou" loading="lazy" width="720" height="955"></div>
+</section>
+
+<section class="cz-ch" id="d6"><div data-rx><span class="cz-day"><b>Dias 6 a 8</b>Loja que vende</span><h2>Cada tela responde uma dúvida de quem compra.</h2>
+<p class="cz-story">Com a marca aplicada, a loja foi refeita em três frentes: a <strong>vitrine</strong>, que faz a cliente parar; a <strong>decisão</strong>, que tira a dúvida; e o <strong>fechamento</strong>, que leva o pedido até o fim.</p></div>
+<div class="cz-fr">
+<div data-rx><div class="cz-fr-h"><b>Vitrine</b><span>O que é, quanto custa e por que confiar.</span></div><div class="cz-g3">
+<figure class="cz-fig"><div class="cz-ph"><img src="{{ 'nv-depois-home.jpg' | file_url }}&width=800" srcset="{{ 'nv-depois-home.jpg' | file_url }}&width=480 480w, {{ 'nv-depois-home.jpg' | file_url }}&width=800 800w, {{ 'nv-depois-home.jpg' | file_url }}&width=1200 1200w" sizes="(max-width: 900px) 92vw, 1100px" alt="Página inicial nova da Nuvi no celular" loading="lazy" width="520" height="1082"></div><figcaption><b>Página inicial.</b> Preço único no topo e o kit explicado.</figcaption></figure>
+<figure class="cz-fig"><div class="cz-ph"><img src="{{ 'nv-depois-porque.jpg' | file_url }}&width=800" srcset="{{ 'nv-depois-porque.jpg' | file_url }}&width=480 480w, {{ 'nv-depois-porque.jpg' | file_url }}&width=800 800w, {{ 'nv-depois-porque.jpg' | file_url }}&width=1200 1200w" sizes="(max-width: 900px) 92vw, 1100px" alt="Bloco Por que a Nuvi com números" loading="lazy" width="520" height="1082"></div><figcaption><b>Por que a Nuvi.</b> Os motivos viram números: R$ 30, R$ 100, 7 dias, R$ 90.</figcaption></figure>
+<figure class="cz-fig"><div class="cz-ph"><img src="{{ 'nv-depois-achado.jpg' | file_url }}&width=800" srcset="{{ 'nv-depois-achado.jpg' | file_url }}&width=480 480w, {{ 'nv-depois-achado.jpg' | file_url }}&width=800 800w, {{ 'nv-depois-achado.jpg' | file_url }}&width=1200 1200w" sizes="(max-width: 900px) 92vw, 1100px" alt="Carrossel Achado do dia" loading="lazy" width="520" height="1082"></div><figcaption><b>Achado do dia.</b> Arrasta para o lado e compra com um toque.</figcaption></figure>
+</div></div>
+<div data-rx><div class="cz-fr-h"><b>Decisão e fechamento</b><span>Menos dúvida, mais pedido.</span></div><div class="cz-g3">
+<figure class="cz-fig"><div class="cz-ph"><img src="{{ 'nv-depois-pdp.jpg' | file_url }}&width=800" srcset="{{ 'nv-depois-pdp.jpg' | file_url }}&width=480 480w, {{ 'nv-depois-pdp.jpg' | file_url }}&width=800 800w, {{ 'nv-depois-pdp.jpg' | file_url }}&width=1200 1200w" sizes="(max-width: 900px) 92vw, 1100px" alt="Página de produto nova" loading="lazy" width="520" height="1082"></div><figcaption><b>Produto.</b> Um botão claro e informação sem enrolação.</figcaption></figure>
+<figure class="cz-fig"><div class="cz-ph"><img src="{{ 'nv-depois-sacola.jpg' | file_url }}&width=800" srcset="{{ 'nv-depois-sacola.jpg' | file_url }}&width=480 480w, {{ 'nv-depois-sacola.jpg' | file_url }}&width=800 800w, {{ 'nv-depois-sacola.jpg' | file_url }}&width=1200 1200w" sizes="(max-width: 900px) 92vw, 1100px" alt="Sacola nova com barra de frete grátis" loading="lazy" width="520" height="1082"></div><figcaption><b>Sacola.</b> Barra de frete grátis, kit calculado e sugestões.</figcaption></figure>
+<figure class="cz-fig"><div class="cz-ph"><img src="{{ 'nv-depois-faq.jpg' | file_url }}&width=800" srcset="{{ 'nv-depois-faq.jpg' | file_url }}&width=480 480w, {{ 'nv-depois-faq.jpg' | file_url }}&width=800 800w, {{ 'nv-depois-faq.jpg' | file_url }}&width=1200 1200w" sizes="(max-width: 900px) 92vw, 1100px" alt="Assistente de dúvidas da Nuvi" loading="lazy" width="520" height="1082"></div><figcaption><b>Dúvidas.</b> Assistente com os textos da loja e saída para o WhatsApp.</figcaption></figure>
+</div></div>
+</div>
+<div class="cz-ba" data-rx><div><span class="rx-k">Antes e depois</span><h3 style="font-size:clamp(28px,3vw,40px)">Arraste para comparar.</h3><div class="cz-tabs" role="tablist" aria-label="Telas"><button class="cz-tab" role="tab" aria-selected="true" data-t="home">Página inicial</button><button class="cz-tab" role="tab" aria-selected="false" data-t="sacola">Sacola</button><button class="cz-tab" role="tab" aria-selected="false" data-t="faq">Dúvidas</button></div><p class="cz-story" style="margin-top:0!important" id="cz-ba-t">O preço e a oferta subiram para o topo, e a faixa de benefícios entrou logo abaixo.</p></div>
+<div class="cz-cmp"><div class="in2" id="cz-cmp"><img class="bf" src="{{ 'case-antes-home.jpg' | file_url }}" alt="Antes: página inicial" width="600" height="1180"><img class="af" src="{{ 'case-depois-home.jpg' | file_url }}" alt="Depois: página inicial" width="600" height="1180"><span class="lb l">Antes</span><span class="lb r">Depois</span><span class="ln"></span><input type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois"><span class="kn" aria-hidden="true">⇆</span></div></div></div>
+</section>
+
+<section class="cz-ch" id="d9"><div data-rx><span class="cz-day"><b>Dia 9</b>Qualidade e publicação</span><h2>Testado antes de ir ao ar.</h2>
+<p class="cz-story">Antes de publicar, a loja passou por uma compra completa de ponta a ponta, testes em celulares pequenos e uma revisão de SEO. Só então o tema novo foi publicado, com o ok da Nuvi.</p>
+<div class="cz-did"><span>Compra completa de teste</span><span>Telas de 360 e 390 px</span><span>Botões com 44 px</span><span>Fotos com descrição</span><span>Títulos e descrições para o Google</span><span>Tema publicado</span></div></div></section>
+
+<section class="cz-ch" id="d10"><div data-rx><span class="cz-day"><b>Dia 10</b>Entrega</span><h2>Pronta para abrir é pronta para medir.</h2>
+<p class="cz-story">Na entrega, a Nuvi recebeu o antes e depois, o relatório e o plano dos próximos 30 dias. Cada mudança saiu com a métrica que deve subir e o limite que não pode cair.</p></div>
+<div class="cz-hy" data-rx><div class="cz-hy-sc"><table><thead><tr><th scope="col">Mudança</th><th scope="col">O que deve subir</th><th scope="col">O que não pode cair</th><th scope="col">Prioridade</th></tr></thead><tbody>
+<tr><th scope="row">Benefícios e kit na página inicial</th><td>Itens por pedido</td><td>Conversão da página inicial</td><td class="ice">7,7</td></tr>
+<tr><th scope="row">Barra de frete grátis na sacola</th><td>Pedidos com 3 itens ou mais</td><td>Conversão da visita</td><td class="ice">7,0</td></tr>
+<tr><th scope="row">Aviso "cupom e kit não somam"</th><td>Sacola para checkout com 4 itens ou mais</td><td>Dúvidas de cupom no WhatsApp</td><td class="ice">7,0</td></tr>
+<tr><th scope="row">Avaliações embaixo do preço</th><td>Adição à sacola no produto</td><td>Taxa de devolução</td><td class="ice">6,7</td></tr>
+</tbody></table></div></div>
+<div data-rx><p class="cz-story" style="margin-top:40px!important"><strong>O que decidimos não fazer, e por quê:</strong></p><div class="cz-no"><div><b>Teste A/B antes de abrir</b>Sem visitas não há resultado confiável. As mudanças ficaram datadas para comparar.</div><div><b>Robô de IA no atendimento</b>Respostas com regras reais não inventam política de troca.</div><div><b>Selo de "mais vendido"</b>Só quando houver venda de verdade. Avaliação nunca é paga.</div><div><b>Mexer no checkout</b>O plano da loja não permite, então a oferta foi para a sacola.</div></div></div>
+<div class="cz-meet" data-rx><i>◷</i><div><b>Reunião 2 · Entrega e treinamento</b><span>Antes e depois, relatório e treinamento: como ler o Analytics e o Clarity e o que testar primeiro.</span></div></div>
+</section>
+
+<section class="cz-ch" id="d30"><div class="cz-next" data-rx><div><span class="rx-k">30 dias depois</span><h2 class="rx-h2" style="font-size:clamp(32px,4vw,52px)">O próximo capítulo.</h2><p>A loja abre em dezembro. Com os dados ligados desde o primeiro pedido, a leitura dos 30 primeiros dias entra aqui, com o antes e depois em números.</p></div>
+<ul><li><span>Itens por pedido</span><b>em medição</b></li><li><span>Pedidos com 3 itens ou mais</span><b>em medição</b></li><li><span>Conversão da visita</span><b>em medição</b></li></ul></div></section>
+
+</div></div>
+<section class="cz-end"><div class="rx-w" data-rx><span class="rx-k">Sua vez</span><h2>Quer esse caminho na sua loja?</h2><p class="rx-lead">São os mesmos 10 dias, com as mesmas 2 reuniões. Comece pelo Diagnóstico ou já vá de Pacote Completo.</p><div class="acts"><a class="rx-btn rx-btn-dark" href="/products/pacote-completo-marca-conversao">Ver o Pacote Completo <span class="rx-ar">→</span></a><a class="rx-btn rx-btn-ghost" href="/pages/contato#agenda">Marcar uma conversa</a></div></div></section>
+</div>
+{%- endunless -%}
+<script>(function(){var c=document.getElementById('cz-cmp');if(c){var r=c.querySelector('input'),bf=c.querySelector('.bf'),af=c.querySelector('.af'),tx=document.getElementById('cz-ba-t');var S={home:["{{ 'case-antes-home.jpg' | file_url }}","{{ 'case-depois-home.jpg' | file_url }}","página inicial","O preço e a oferta subiram para o topo, e a faixa de benefícios entrou logo abaixo."],sacola:["{{ 'case-antes-sacola.jpg' | file_url }}","{{ 'case-depois-sacola.jpg' | file_url }}","sacola","A sacola passou a mostrar quanto falta para o frete grátis e para o kit."],faq:["{{ 'case-antes-faq.jpg' | file_url }}","{{ 'case-depois-faq.jpg' | file_url }}","dúvidas","A lista longa virou um assistente com busca e saída para o WhatsApp."]};
+function set(v){c.style.setProperty('--p',v+'%')}r.addEventListener('input',function(){set(r.value)});
+document.querySelectorAll('.cz-tab').forEach(function(t){t.addEventListener('click',function(){var k=t.dataset.t;document.querySelectorAll('.cz-tab').forEach(function(x){x.setAttribute('aria-selected',x===t?'true':'false')});bf.src=S[k][0];af.src=S[k][1];bf.alt=t.dataset.ab||('Antes: '+S[k][2]);af.alt=t.dataset.aa||('Depois: '+S[k][2]);tx.textContent=t.dataset.txt||S[k][3];r.value=50;set(50)})})}
+var ls=document.querySelectorAll('.cz-rail a');if(ls.length&&'IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){ls.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-45% 0px -50% 0px'});document.querySelectorAll('.cz-ch').forEach(function(s){io.observe(s)})}})();</script>

@@ -1,0 +1,323 @@
+<style>
+.rx-hero{position:relative;overflow:hidden;background:radial-gradient(900px 520px at 78% 18%,rgba(142,182,72,.22),transparent 60%),radial-gradient(700px 500px at 0% 100%,rgba(185,218,126,.10),transparent 60%),linear-gradient(180deg,var(--rx-f2),var(--rx-f));color:var(--rx-w);padding-top:calc(var(--rx-hd) + 64px);padding-bottom:clamp(56px,7vw,96px)}
+.rx-hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(217,225,206,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(217,225,206,.06) 1px,transparent 1px);background-size:64px 64px;-webkit-mask-image:radial-gradient(ellipse at 60% 30%,#000 10%,transparent 70%);mask-image:radial-gradient(ellipse at 60% 30%,#000 10%,transparent 70%);pointer-events:none}
+.rx-hero-g{position:relative;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:32px;align-items:center}
+.rx-pill{display:inline-flex;align-items:center;gap:10px;padding:8px 14px 8px 10px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid var(--rx-lnd);font-size:13px;font-weight:600;color:var(--rx-s)}
+.rx-pill i{width:8px;height:8px;border-radius:50%;background:var(--rx-g);box-shadow:0 0 0 0 rgba(142,182,72,.6);animation:rxPulse 2.2s infinite}
+@keyframes rxPulse{0%{box-shadow:0 0 0 0 rgba(142,182,72,.55)}80%,100%{box-shadow:0 0 0 10px rgba(142,182,72,0)}}
+.rx-hero h1{font-size:clamp(44px,6.2vw,88px);line-height:.95;margin:26px 0 0!important;letter-spacing:-.045em}
+.rx-hero h1 em{font-style:normal;color:var(--rx-g);position:relative;white-space:nowrap}
+.rx-hero h1 em svg{position:absolute;left:0;right:0;bottom:-.12em;width:100%;height:.28em;overflow:visible}
+.rx-hero h1 em path{stroke-dasharray:420;stroke-dashoffset:420;animation:rxDraw 1.4s .6s var(--rx-e) forwards}
+@keyframes rxDraw{to{stroke-dashoffset:0}}
+.rx-hero .rx-lead{color:var(--rx-s);max-width:540px}
+.rx-rx{margin-top:32px;max-width:580px;padding:8px;border-radius:24px;background:rgba(255,255,255,.07);border:1px solid var(--rx-lnd);backdrop-filter:blur(10px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;gap:8px}
+.rx-rx input{min-width:0;height:52px;border-radius:16px;border:1px solid transparent;background:rgba(247,246,241,.96);padding:0 16px;font:inherit;font-size:16px;color:var(--rx-f)}
+.rx-rx input:focus{outline:2px solid var(--rx-g);outline-offset:0}
+.rx-rx .rx-btn{height:52px;border-radius:16px}
+.rx-rx-n{margin-top:12px;font-size:13px;color:rgba(217,225,206,.8);display:flex;flex-wrap:wrap;gap:6px 16px}
+.rx-rx-n b{color:var(--rx-gl);font-weight:600}
+.rx-ok{margin-top:24px;max-width:580px;padding:16px 18px;border-radius:18px;background:rgba(142,182,72,.16);border:1px solid rgba(142,182,72,.45);color:var(--rx-w);font-weight:600}
+.rx-hero-alt{margin-top:22px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}
+.rx-hero-alt a.rx-lk{color:var(--rx-w);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(247,246,241,.35);padding-bottom:2px}
+.rx-hero-alt a.rx-lk:hover{border-color:var(--rx-g)}
+.rx-art{position:relative;aspect-ratio:1/0.92;max-width:620px;justify-self:end;width:100%}
+.rx-art svg.rx-scene{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.rx-pl1{transform-origin:30% 80%;animation:rxRise 1.2s .1s var(--rx-e) both}
+.rx-pl2{transform-origin:60% 80%;animation:rxRise 1.2s .25s var(--rx-e) both}
+@keyframes rxRise{from{opacity:0;transform:translateY(40px) skewY(4deg)}to{opacity:1;transform:none}}
+.rx-road{animation:rxFade 1.2s .45s var(--rx-e) both}
+@keyframes rxFade{from{opacity:0}to{opacity:1}}
+.rx-dash{stroke-dasharray:10 16;animation:rxRun 2.4s linear infinite}
+@keyframes rxRun{to{stroke-dashoffset:-104}}
+.rx-door{animation:rxGlow 3.5s ease-in-out infinite}
+@keyframes rxGlow{50%{opacity:.75}}
+.rx-fc{position:absolute;background:rgba(247,246,241,.94);color:var(--rx-f);border-radius:20px;padding:14px 16px;box-shadow:0 24px 50px -20px rgba(0,0,0,.55);font-size:13px;animation:rxFloat 6s ease-in-out infinite,rxFade 1s .9s both}
+.rx-fc b{display:block;font-size:14px;margin-bottom:6px;font-family:"Inter Tight",Inter,sans-serif}
+.rx-fc ul{list-style:none;margin:0;padding:0;display:grid;gap:5px}
+.rx-fc li{display:flex;gap:8px;align-items:center}
+.rx-fc li:before{content:"";width:16px;height:16px;border-radius:50%;flex:0 0 16px;background:var(--rx-g) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 8.5l2.2 2.2 4.8-5.2' fill='none' stroke='%230E3B2E' stroke-width='1.8'/%3E%3C/svg%3E")}
+.rx-fc1{left:-4%;top:6%}
+.rx-fc2{right:0;bottom:4%;width:200px;animation-delay:-3s,1.1s}
+.rx-fc2 svg{display:block;width:100%;height:56px;margin-top:4px}
+.rx-fc3{left:10%;bottom:12%;padding:10px 14px;border-radius:999px;font-weight:700;display:flex;gap:8px;align-items:center;animation-delay:-1.5s,1.3s}
+@keyframes rxFloat{50%{transform:translateY(-10px)}}
+.rx-tk{background:var(--rx-g);color:var(--rx-f);overflow:hidden;padding-block:18px;border-block:1px solid rgba(14,59,46,.15)}
+.rx-tk-t{display:flex;width:max-content;animation:rxTk 38s linear infinite}
+.rx-tk-t span{display:flex;align-items:center;gap:28px;padding-right:28px;font-family:"Inter Tight",Inter,sans-serif;font-weight:700;font-size:clamp(18px,2vw,24px);letter-spacing:-.02em;white-space:nowrap}
+.rx-tk-t span:after{content:"";width:10px;height:10px;border-radius:3px;background:var(--rx-f);transform:rotate(45deg)}
+@keyframes rxTk{to{transform:translateX(-50%)}}
+.rx-tk:hover .rx-tk-t{animation-play-state:paused}
+.rx-pb-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:56px}
+.rx-pb{padding:30px;border-radius:var(--rx-r);background:#fff;border:1px solid var(--rx-ln);display:flex;flex-direction:column;gap:14px;min-height:240px}
+.rx-pb .rx-n{font-family:"Inter Tight",Inter,sans-serif;font-weight:800;font-size:15px;color:var(--rx-gd)}
+.rx-pb h3{font-size:clamp(22px,2.2vw,28px);line-height:1.08}
+.rx-pb p{color:var(--rx-m)}
+.rx-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:24px}
+.rx-bt{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;margin-top:56px}
+.rx-b{position:relative;overflow:hidden;border-radius:var(--rx-r);padding:28px;background:#fff;border:1px solid var(--rx-ln);display:flex;flex-direction:column;gap:10px;min-height:300px;transition:transform .4s var(--rx-e),box-shadow .4s}
+.rx-b:hover{transform:translateY(-4px);box-shadow:0 30px 60px -30px rgba(8,42,32,.35)}
+.rx-b h3{font-size:clamp(22px,2.2vw,30px);line-height:1.05}
+.rx-b p{color:var(--rx-m);max-width:420px}
+.rx-b-4{grid-column:span 4}.rx-b-2{grid-column:span 2}
+.rx-b.rx-dk{background:var(--rx-f);color:var(--rx-w);border-color:transparent}
+.rx-b.rx-dk p{color:var(--rx-s)}
+.rx-b.rx-lm{background:var(--rx-s2)}
+.rx-vis{margin-top:auto;padding-top:18px}
+.rx-mk{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;align-items:center;background:rgba(247,246,241,.06);border:1px solid var(--rx-lnd);border-radius:18px;padding:14px;max-width:460px}
+.rx-mk-img{aspect-ratio:1;border-radius:12px;background:linear-gradient(135deg,var(--rx-gl),var(--rx-g))}
+.rx-mk small{display:block;font-size:12px;color:var(--rx-s)}
+.rx-mk strong{display:block;font-family:"Inter Tight",Inter,sans-serif;font-size:24px;letter-spacing:-.02em}
+.rx-mk .rx-bar2{height:8px;border-radius:9px;background:rgba(247,246,241,.14);margin:10px 0 6px;overflow:hidden}
+.rx-mk .rx-bar2 i{display:block;height:100%;width:0;background:var(--rx-g);border-radius:9px;transition:width 1.6s .3s var(--rx-e)}
+.rx-b.in .rx-bar2 i,.rx-b .rx-bar2 i.go{width:72%}
+.rx-mk .rx-buy{margin-top:10px;display:inline-flex;height:38px;align-items:center;padding:0 16px;border-radius:999px;background:var(--rx-g);color:var(--rx-f);font-weight:700;font-size:13px}
+.rx-sw{display:flex;gap:8px}
+.rx-sw i{flex:1;height:64px;border-radius:14px;transition:flex .5s var(--rx-e)}
+.rx-b:hover .rx-sw i:first-child{flex:2}
+.rx-aa{font-family:"Inter Tight",Inter,sans-serif;font-weight:800;font-size:64px;letter-spacing:-.05em;line-height:1;margin-bottom:12px;color:var(--rx-f)}
+.rx-spark{width:100%;height:90px;display:block}
+.rx-spark path.l{stroke-dasharray:400;stroke-dashoffset:400;transition:stroke-dashoffset 1.8s .2s var(--rx-e)}
+.rx-b.in .rx-spark path.l{stroke-dashoffset:0}
+.rx-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.rx-rc{font-size:13px;border-radius:14px;background:var(--rx-w);border:1px dashed rgba(14,59,46,.25);padding:12px 14px;display:grid;gap:6px}
+.rx-rc div{display:flex;justify-content:space-between;gap:10px}
+.rx-rc .tt{border-top:1px dashed rgba(14,59,46,.25);padding-top:6px;font-weight:700}
+.rx-rc .ok{color:var(--rx-gd);font-weight:700}
+.rx-gs{font-size:13px;border-radius:14px;background:var(--rx-w);border:1px solid var(--rx-ln);padding:14px}
+.rx-gs u{text-decoration:none;color:#1a0dab;font-size:16px;display:block;margin:2px 0}
+.rx-gs small{color:var(--rx-gd)}
+.rx-tr{background:var(--rx-f)}
+.rx-tr-top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:end}
+.rx-big{font-family:"Inter Tight",Inter,sans-serif;font-weight:800;font-size:clamp(96px,16vw,220px);line-height:.8;letter-spacing:-.06em;color:var(--rx-g)}
+.rx-big small{display:block;font-size:.16em;letter-spacing:-.01em;color:var(--rx-s);font-weight:600;margin-top:12px;text-align:right}
+.rx-steps{position:relative;margin-top:64px;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:12px}
+.rx-steps:before{content:"";position:absolute;left:0;right:0;top:15px;height:2px;background:var(--rx-lnd)}
+.rx-steps:after{content:"";position:absolute;left:0;top:15px;height:2px;width:0;background:var(--rx-g);transition:width 2.4s .2s var(--rx-e)}
+.rx-steps.in:after{width:100%}
+.rx-st{position:relative;padding-top:48px}
+.rx-st:before{content:"";position:absolute;left:0;top:6px;width:20px;height:20px;border-radius:50%;background:var(--rx-f);border:2px solid var(--rx-g)}
+.rx-st.rx-meet:before{background:var(--rx-g);box-shadow:0 0 0 6px rgba(142,182,72,.22)}
+.rx-st small{display:inline-block;font-size:12px;font-weight:700;color:var(--rx-gl);letter-spacing:.04em;text-transform:uppercase}
+.rx-st h3{font-size:20px;margin:8px 0 6px!important;line-height:1.1;color:var(--rx-w)}
+.rx-st p{font-size:14px;color:var(--rx-s);line-height:1.5}
+.rx-st .rx-mt{display:inline-flex;margin-top:10px;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;background:var(--rx-g);color:var(--rx-f)}
+.rx-pk{background:var(--rx-s2)}
+.rx-pk-g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:56px;align-items:stretch}
+.rx-p{position:relative;display:flex;flex-direction:column;gap:14px;padding:26px;border-radius:var(--rx-r);background:#fff;border:1px solid var(--rx-ln);transition:transform .4s var(--rx-e),box-shadow .4s}
+.rx-p:hover{transform:translateY(-6px);box-shadow:0 30px 60px -30px rgba(8,42,32,.4)}
+.rx-p h3{font-size:24px;line-height:1.05}
+.rx-p .rx-chip,.rx-cont .rx-chip{align-self:flex-start}
+.rx-p .rx-pr{font-family:"Inter Tight",Inter,sans-serif;font-weight:800;font-size:40px;letter-spacing:-.04em;line-height:1}
+.rx-p .rx-pr small{font-size:14px;font-weight:600;letter-spacing:0;color:var(--rx-m)}
+.rx-p > p{color:var(--rx-m);font-size:15px}
+.rx-p ul{list-style:none;margin:0;padding:14px 0 0;border-top:1px solid var(--rx-ln);display:grid;gap:8px;font-size:14px}
+.rx-p li{display:flex;gap:8px}
+.rx-p li:before{content:"✓";color:var(--rx-gd);font-weight:800}
+.rx-p .rx-act{margin-top:auto;display:grid;gap:8px;padding-top:8px}
+.rx-p .rx-act a.rx-dt{font-size:14px;font-weight:600;text-align:center;color:var(--rx-f);text-decoration:none;padding:6px}
+.rx-p .rx-act a.rx-dt:hover{text-decoration:underline}
+.rx-p.rx-hot{background:var(--rx-f);color:var(--rx-w);border-color:transparent;box-shadow:0 0 0 2px var(--rx-g),0 40px 80px -40px rgba(8,42,32,.7)}
+.rx-p.rx-hot > p,.rx-p.rx-hot .rx-pr small{color:var(--rx-s)}
+.rx-p.rx-hot ul{border-color:var(--rx-lnd)}
+.rx-p.rx-hot li:before{color:var(--rx-g)}
+.rx-p.rx-hot .rx-act a.rx-dt{color:var(--rx-w)}
+.rx-badge{position:absolute;top:-13px;left:26px;background:var(--rx-g);color:var(--rx-f);font-size:12px;font-weight:800;padding:6px 12px;border-radius:999px}
+.rx-cont{margin-top:14px;display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:24px;align-items:center;padding:24px 28px;border-radius:var(--rx-r);background:#fff;border:1px solid var(--rx-ln)}
+.rx-cont h3{font-size:22px}
+.rx-cont p{color:var(--rx-m);font-size:15px;margin-top:4px!important}
+.rx-cont .rx-pr{font-family:"Inter Tight",Inter,sans-serif;font-weight:800;font-size:32px;letter-spacing:-.03em;white-space:nowrap}
+.rx-cont .rx-pr small{font-size:14px;font-weight:600;color:var(--rx-m);letter-spacing:0}
+.rx-swipe{display:none;justify-content:center;font-size:13px;font-weight:600;color:var(--rx-gd);margin:0}
+.rx-note{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px 20px;font-size:14px;color:var(--rx-m)}
+.rx-note a{font-weight:600}
+.rx-cmp{margin-top:48px;border-radius:var(--rx-r);border:1px solid var(--rx-ln);overflow:hidden;background:#fff}
+.rx-cmp-sc{overflow-x:auto}
+.rx-cmp table{width:100%;border-collapse:collapse;min-width:720px;font-size:15px}
+.rx-cmp th,.rx-cmp td{padding:18px 22px;text-align:left;border-bottom:1px solid var(--rx-ln);vertical-align:top}
+.rx-cmp thead th{font-family:"Inter Tight",Inter,sans-serif;font-size:18px;letter-spacing:-.01em;background:var(--rx-w)}
+.rx-cmp tbody th{font-weight:600;color:var(--rx-m);width:20%}
+.rx-cmp td.rx-us,.rx-cmp th.rx-us{width:30%}
+.rx-cmp .rx-us{background:rgba(142,182,72,.12);font-weight:600}
+.rx-cmp thead .rx-us{background:var(--rx-f);color:var(--rx-w)}
+.rx-cmp tr:last-child th,.rx-cmp tr:last-child td{border-bottom:0}
+.rx-cs{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:0;border-radius:32px;overflow:hidden;background:var(--rx-f);color:var(--rx-w)}
+.rx-cs-t{padding:clamp(32px,5vw,64px);display:flex;flex-direction:column;gap:18px}
+.rx-cs-t h2{font-size:clamp(32px,4vw,52px)}
+.rx-cs-t p{color:var(--rx-s);font-size:17px;max-width:480px}
+.rx-cs-v{position:relative;background:radial-gradient(500px 300px at 70% 30%,rgba(142,182,72,.35),transparent 70%),var(--rx-f2);display:grid;place-items:center;padding:40px}
+.rx-rcpt{width:min(320px,100%);background:var(--rx-w);color:var(--rx-f);border-radius:20px;padding:22px;font-size:14px;display:grid;gap:10px;box-shadow:0 40px 80px -30px rgba(0,0,0,.6);transform:rotate(-3deg)}
+.rx-rcpt b{font-family:"Inter Tight",Inter,sans-serif;font-size:16px}
+.rx-rcpt div{display:flex;justify-content:space-between;gap:10px}
+.rx-rcpt .rx-bad{color:#B3261E;font-weight:700}
+.rx-rcpt .rx-strk{text-decoration:line-through;color:var(--rx-m)}
+.rx-rcpt .rx-fix{margin-top:6px;padding:10px 12px;border-radius:12px;background:var(--rx-s2);font-weight:600}
+.rx-fq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px;align-items:start}
+.rx-fq-l{position:sticky;top:120px}
+.rx-fq details{border-bottom:1px solid var(--rx-ln)}
+.rx-fq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;align-items:center;padding:24px 0;font-family:"Inter Tight",Inter,sans-serif;font-weight:600;font-size:clamp(18px,1.8vw,22px);letter-spacing:-.015em}
+.rx-fq summary::-webkit-details-marker{display:none}
+.rx-fq summary i{flex:0 0 36px;height:36px;border-radius:50%;border:1px solid var(--rx-ln);display:grid;place-items:center;font-style:normal;font-size:20px;transition:transform .3s var(--rx-e),background .3s}
+.rx-fq details[open] summary i{transform:rotate(45deg);background:var(--rx-g);border-color:var(--rx-g)}
+.rx-fq details p{padding:0 56px 24px 0;color:var(--rx-m);font-size:16px}
+.rx-end{position:relative;overflow:hidden;background:radial-gradient(800px 400px at 50% 0%,rgba(142,182,72,.25),transparent 70%),var(--rx-f);color:var(--rx-w);text-align:center}
+.rx-end h2{font-size:clamp(40px,7vw,96px);max-width:900px;margin:0 auto!important}
+.rx-end .rx-lead{margin-left:auto!important;margin-right:auto!important}
+.rx-paths{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:48px;text-align:left}
+.rx-path{display:flex;flex-direction:column;gap:10px;padding:26px;border-radius:var(--rx-r);background:rgba(255,255,255,.05);border:1px solid var(--rx-lnd);text-decoration:none;color:var(--rx-w)!important;transition:background .3s,transform .4s var(--rx-e)}
+.rx-path:hover{background:rgba(142,182,72,.14);transform:translateY(-4px)}
+.rx-path b{font-family:"Inter Tight",Inter,sans-serif;font-size:22px;letter-spacing:-.02em}
+.rx-path span{color:var(--rx-s);font-size:15px}
+.rx-path em{margin-top:auto;padding-top:10px;font-style:normal;font-weight:700;color:var(--rx-g)}
+@media(max-width:1080px){.rx-pk-g{grid-template-columns:repeat(2,minmax(0,1fr))}.rx-steps{grid-template-columns:repeat(4,minmax(0,1fr));row-gap:32px}.rx-steps:before,.rx-steps:after{display:none}}
+@media(max-width:900px){.rx-hero-g,.rx-cs,.rx-fq{grid-template-columns:minmax(0,1fr)}.rx-art{justify-self:center;max-width:520px}.rx-pb-g,.rx-paths{grid-template-columns:minmax(0,1fr)}.rx-bt{grid-template-columns:minmax(0,1fr)}.rx-b-4,.rx-b-2{grid-column:auto}.rx-b{min-height:0}.rx-fq-l{position:static}.rx-tr-top{grid-template-columns:minmax(0,1fr)}.rx-big small{text-align:left}.rx-cont{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.rx-rx{grid-template-columns:minmax(0,1fr)}.rx-pk-g{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:calc(-1 * max(20px,env(safe-area-inset-left)));padding:16px max(20px,env(safe-area-inset-left)) 12px;scrollbar-width:none}.rx-pk-g::-webkit-scrollbar{display:none}.rx-p{flex:0 0 84%;scroll-snap-align:center}.rx-pk-g .rx-p:hover{transform:none}.rx-pb{min-height:0;padding:24px}.rx-mk{grid-template-columns:72px minmax(0,1fr)}.rx-mk .rx-buy{white-space:nowrap}.rx-swipe{display:flex!important}.rx-steps{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:calc(-1 * max(20px,env(safe-area-inset-left)));padding-inline:max(20px,env(safe-area-inset-left));padding-bottom:8px}.rx-st{flex:0 0 72%;scroll-snap-align:start;background:rgba(255,255,255,.05);border:1px solid var(--rx-lnd);border-radius:20px;padding:56px 18px 20px}.rx-st:before{left:18px;top:18px}.rx-fc1{left:0;top:0}.rx-fc2{width:170px}.rx-fq details p{padding-right:0}}
+
+.rx-rxc{margin-top:28px;max-width:600px;padding:22px;border-radius:24px;background:#F7F6F1;color:#0E3B2E;box-shadow:0 24px 60px -24px rgba(0,0,0,.55),0 0 0 1px rgba(142,182,72,.55)}
+.rx-rxc-h{display:grid;gap:6px;margin-bottom:16px}
+.rx-rxc-tag{justify-self:start;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#0E3B2E;background:#B9DA7E;border-radius:999px;padding:5px 12px}
+.rx-rxc-h b{font-size:clamp(20px,2.2vw,24px);line-height:1.15;letter-spacing:-.02em;text-wrap:balance}
+.rx-rxc-h small{font-size:15px;line-height:1.45;color:rgba(14,59,46,.75)}
+.rx-rxc-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.rx-rxc-g .rx-full{grid-column:1/-1}
+.rx-rxc-g label{display:grid;gap:6px;font-size:13px;font-weight:600;color:#0E3B2E;min-width:0}
+.rx-rxc-g input,.rx-rxc-g textarea{width:100%;min-width:0;box-sizing:border-box;border-radius:14px;border:1px solid rgba(14,59,46,.22);background:#fff;padding:0 14px;font:inherit;font-size:16px;font-weight:400;color:#0E3B2E}
+.rx-rxc-g input{height:50px}
+.rx-rxc-g textarea{padding:12px 14px;min-height:96px;resize:vertical;line-height:1.45}
+.rx-rxc-g input:focus,.rx-rxc-g textarea:focus{outline:2px solid #4f7d1c;outline-offset:0;border-color:transparent}
+.rx-rxc-g .rx-btn{height:54px;border-radius:16px;justify-content:center;width:100%;font-size:16px}
+.rx-rxc-n{margin-top:12px;font-size:13px;color:rgba(14,59,46,.7);display:flex;flex-wrap:wrap;gap:4px 14px}
+.rx-rxc .rx-ok{margin-top:0;background:rgba(142,182,72,.18);color:#0E3B2E}
+@media (max-width:640px){.rx-rxc{padding:18px;margin-top:24px}.rx-rxc-g{grid-template-columns:minmax(0,1fr)}}
+.rx-hero .rx-art{display:none}.rx-hero-g{align-items:center}@media (min-width:901px){.rx-hero .rx-rxc{margin-top:0;justify-self:end;width:100%}}
+@media (max-width:900px){.rx-hero .rx-hero-alt{display:none}.rx-hero .rx-rxc{margin-top:8px}}
+.rx-btn.rx-btn-pp{background:#FFC439;color:#111;border:0}.rx-btn.rx-btn-pp:hover{background:#f2b52a;color:#111}
+</style>
+{%- assign rt = routes.root_url -%}{%- if rt == '/' -%}{%- assign rt = '' -%}{%- endif -%}
+{%- unless request.locale.iso_code == 'en' -%}
+<div class="rx rx-page">
+<section class="rx-hero rx-dark" id="raiox"><div class="rx-w rx-hero-g">
+<div>
+<span class="rx-pill"><i></i>Exclusivo para lojas Shopify</span>
+<h1>Sua loja Shopify recebe visita, mas <em>vende pouco?<svg viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M2 14 C 60 4, 140 4, 298 12" fill="none" stroke="#8EB648" stroke-width="5" stroke-linecap="round"/></svg></em></h1>
+<p class="rx-lead">A Rumera descobre o que trava suas vendas e conserta: loja pronta para vender, marca com cara nova e números para decidir. Tudo em 10 dias úteis.</p>
+
+<div class="rx-hero-alt"><a class="rx-btn rx-btn-ghost" href="#pacotes">Ver pacotes e preços <span class="rx-ar">→</span></a><a class="rx-lk" href="/pages/contato#agenda">ou marque uma conversa</a></div>
+</div>
+<div class="rx-rxc" id="raiox-form"><div class="rx-rxc-h"><span class="rx-rxc-tag">Raio-X grátis</span><b>Descubra o que trava a venda da sua loja</b><small>Você recebe um documento em PDF com 3 correções para a página que mais vende.</small></div>
+{%- form 'contact', id: 'rx-raiox-form' -%}
+{%- if form.posted_successfully? -%}<p class="rx-ok" role="status">Pedido recebido. A Rumera responde em até 1 dia útil.</p>{%- else -%}
+<input type="hidden" name="contact[Origem]" value="Raio-X grátis (home)">
+<div class="rx-rxc-g"><label for="rx-nome">Seu nome<input id="rx-nome" type="text" name="contact[name]" autocomplete="name" required></label><label for="rx-mail">Seu e-mail<input id="rx-mail" type="email" name="contact[email]" autocomplete="email" required></label><label class="rx-full" for="rx-loja">Link da sua loja<input id="rx-loja" type="text" inputmode="url" autocapitalize="off" autocorrect="off" spellcheck="false" name="contact[Loja]" placeholder="minhaloja.com.br" required></label><label class="rx-full" for="rx-desc">Conte sobre a sua loja<textarea id="rx-desc" name="contact[body]" rows="3" placeholder="O que você vende, há quanto tempo e o que mais te incomoda hoje nas vendas." required></textarea></label><button class="rx-btn rx-btn-lime rx-full" type="submit">Pedir meu Raio-X grátis <span class="rx-ar">→</span></button></div>
+{%- if form.errors -%}<p class="rx-ok" role="alert">Confira os campos e tente de novo.</p>{%- endif -%}
+{%- endif -%}
+{%- endform -%}
+<div class="rx-rxc-n"><span>Sem custo e sem compromisso</span><span>4 vagas por semana</span></div></div>
+<div class="rx-art" aria-hidden="true">
+<svg class="rx-scene" viewBox="0 0 600 560">
+<defs><linearGradient id="rxL" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C6E58C"/><stop offset="1" stop-color="#8EB648"/></linearGradient><linearGradient id="rxS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EAF1DF"/><stop offset="1" stop-color="#C9D8B8"/></linearGradient><linearGradient id="rxR" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#F7F6F1"/><stop offset="1" stop-color="#F7F6F1" stop-opacity=".7"/></linearGradient><radialGradient id="rxD" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#F7F6F1"/><stop offset="1" stop-color="#F7F6F1" stop-opacity="0"/></radialGradient></defs>
+<g class="rx-pl2"><path d="M300 70 L470 150 L470 372 L300 352 Z" fill="url(#rxS)"/></g>
+<g class="rx-pl1"><path d="M96 150 L320 236 L320 420 L96 486 Z" fill="url(#rxL)"/></g>
+<g class="rx-door"><circle cx="520" cy="300" r="70" fill="url(#rxD)" opacity=".35"/><path d="M500 252 h44 v74 h-44 z" fill="#0A2E24" stroke="#D9E1CE" stroke-width="4"/><path d="M544 252 l22 -8 v90 l-22 -8 z" fill="#D9E1CE"/></g>
+<g class="rx-road"><path d="M-10 560 C 120 520, 250 488, 330 420 C 390 368, 420 336, 500 326 L 544 324 C 470 336, 452 360, 404 410 C 330 488, 230 540, 160 580 Z" fill="url(#rxR)"/>
+<path class="rx-dash" d="M90 560 C 200 520, 300 470, 360 412 C 410 364, 440 340, 520 326" fill="none" stroke="#8EB648" stroke-width="4" stroke-linecap="round"/></g>
+</svg>
+<div class="rx-fc rx-fc1"><b>Raio-X da loja</b><ul><li>Frete e cupom conferidos</li><li>Analytics e Clarity ligados</li><li>SEO revisado</li></ul></div>
+<div class="rx-fc rx-fc2"><b>Vendas com as mesmas visitas</b><svg viewBox="0 0 200 56"><path d="M0 46 C 30 44, 50 40, 70 38 S 110 30, 130 22 S 170 10, 200 6" fill="none" stroke="#8EB648" stroke-width="3"/><path d="M0 46 C 30 44, 50 40, 70 38 S 110 30, 130 22 S 170 10, 200 6 L200 56 L0 56Z" fill="#8EB648" opacity=".15"/></svg></div>
+<div class="rx-fc rx-fc3"><span class="rx-chip" style="background:#0E3B2E;color:#F7F6F1">10 dias</span> Loja nova no ar</div>
+</div>
+</div></section>
+<div class="rx-tk" aria-label="Diferenciais"><div class="rx-tk-t"><span>Só lojas Shopify</span><span>10 dias úteis</span><span>Preço na mesa</span><span>Só 2 reuniões</span><span>Analytics, Clarity e SEO</span><span>Sem fidelidade</span><span>Marca e conversão juntas</span><span aria-hidden="true">Só lojas Shopify</span><span aria-hidden="true">10 dias úteis</span><span aria-hidden="true">Preço na mesa</span><span aria-hidden="true">Só 2 reuniões</span><span aria-hidden="true">Analytics, Clarity e SEO</span><span aria-hidden="true">Sem fidelidade</span><span aria-hidden="true">Marca e conversão juntas</span></div></div>
+<section class="rx-sec"><div class="rx-w">
+<div data-rx><span class="rx-k">O problema</span><h2 class="rx-h2">Anúncio traz gente.<br>A loja deixa ir embora.</h2></div>
+<div class="rx-pb-g">
+<div class="rx-pb" data-rx><span class="rx-n">01</span><h3>Muita visita, pouco pedido</h3><p>A pessoa entra, olha e sai. Você paga o clique e não sabe onde ela desistiu.</p></div>
+<div class="rx-pb" data-rx><span class="rx-n">02</span><h3>A loja parece amadora</h3><p>Perto da concorrência, sua marca não passa a confiança que o seu produto merece.</p></div>
+<div class="rx-pb" data-rx><span class="rx-n">03</span><h3>Decisão no achismo</h3><p>Sem números ligados, cada mudança é um chute. E chute custa caro.</p></div>
+</div></div></section>
+<section class="rx-sec" style="padding-top:0"><div class="rx-w">
+<div class="rx-head" data-rx><div><span class="rx-k">O que a Rumera faz</span><h2 class="rx-h2">Mais vendas com<br>as mesmas visitas.</h2></div><p class="rx-lead" style="max-width:420px">Marca, loja e dados resolvidos no mesmo passe, por uma pessoa sênior, numa trilha com começo, meio e entrega.</p></div>
+<div class="rx-bt">
+<article class="rx-b rx-b-4 rx-dk" data-rx><h3>Loja que vende</h3><p>Página inicial, produto, sacola e finalização da compra arrumadas para a cliente achar, entender e comprar. Tudo testado no celular.</p>
+<div class="rx-vis"><div class="rx-mk"><div class="rx-mk-img"></div><div><small>Produto em destaque</small><strong>R$ 89,90</strong><div class="rx-bar2"><i></i></div><small>Faltam R$ 30 para o frete grátis</small><span class="rx-buy">Comprar agora</span></div></div></div></article>
+<article class="rx-b rx-b-2 rx-lm" data-rx><div class="rx-aa">Aa</div><h3>Marca com cara nova</h3><p>Posicionamento, cores, letras e textos que passam confiança.</p><div class="rx-vis rx-sw"><i style="background:#0E3B2E"></i><i style="background:#8EB648"></i><i style="background:#D9E1CE"></i><i style="background:#F7F6F1;border:1px solid rgba(14,59,46,.15)"></i></div></article>
+<article class="rx-b rx-b-2" data-rx><h3>Decisão com dados</h3><p>Analytics, Clarity e Search Console configurados e conferidos.</p><div class="rx-vis"><svg class="rx-spark" viewBox="0 0 300 90" preserveAspectRatio="none"><path d="M0 80 C 40 78, 70 70, 100 64 S 160 50, 190 36 S 250 14, 300 8 L300 90 L0 90Z" fill="#8EB648" opacity=".14"/><path class="l" d="M0 80 C 40 78, 70 70, 100 64 S 160 50, 190 36 S 250 14, 300 8" fill="none" stroke="#4E7322" stroke-width="3"/></svg><div class="rx-tags"><span class="rx-chip">Analytics</span><span class="rx-chip">Clarity</span><span class="rx-chip">Search Console</span></div></div></article>
+<article class="rx-b rx-b-2" data-rx><h3>Oferta sem pegadinha</h3><p>Compra de teste para conferir frete, cupom e kit antes da cliente.</p><div class="rx-vis rx-rc"><div><span>Subtotal</span><span>R$ 90,00</span></div><div><span>Cupom</span><span>− R$ 9,00</span></div><div><span>Frete</span><span class="ok">Grátis ✓</span></div><div class="tt"><span>Total</span><span>R$ 81,00</span></div></div></article>
+<article class="rx-b rx-b-2" data-rx><h3>Achada no Google</h3><p>SEO de títulos, descrições e fotos para aparecer melhor na busca.</p><div class="rx-vis rx-gs"><small>sualoja.com.br › produto</small><u>Seu produto | Sua Loja</u><span style="color:#55665C">Descrição clara, com o que a cliente procura…</span></div></article>
+</div></div></section>
+<section class="rx-sec rx-tr rx-dark" id="como"><div class="rx-w">
+<div class="rx-tr-top" data-rx><div><span class="rx-k">Como funciona</span><h2 class="rx-h2">Uma trilha com começo,<br>meio e entrega.</h2><p class="rx-lead">Só duas reuniões. O resto você aprova por mensagem e vídeo curto, sem parar a loja: tudo é feito numa cópia e só vai ao ar com o seu ok.</p></div><div class="rx-big">10<small>dias úteis</small></div></div>
+<div class="rx-steps" data-rx>
+<div class="rx-st"><small>Antes</small><h3>Preparação</h3><p>Primeira leitura da loja, números de partida, briefing e acessos.</p></div>
+<div class="rx-st"><small>Dia 1</small><h3>Medição</h3><p>Analytics, Clarity e Search Console conferidos.</p></div>
+<div class="rx-st rx-meet"><small>Dias 2 e 3</small><h3>Diagnóstico</h3><p>Página por página e compra de teste.</p><span class="rx-mt">Reunião 1</span></div>
+<div class="rx-st"><small>Dias 4 e 5</small><h3>Marca</h3><p>Cara nova aprovada e aplicada na loja.</p></div>
+<div class="rx-st"><small>Dias 6 a 8</small><h3>Loja que vende</h3><p>Vitrine, decisão e fechamento.</p></div>
+<div class="rx-st"><small>Dia 9</small><h3>Publicação</h3><p>SEO, testes no celular e loja no ar.</p></div>
+<div class="rx-st rx-meet"><small>Dia 10</small><h3>Entrega</h3><p>Antes e depois e o plano dos 30 dias seguintes.</p><span class="rx-mt">Reunião 2</span></div>
+</div></div></section>
+<style>
+.rx-p-for{font-size:15px;line-height:1.45;margin:10px 0 2px;color:inherit}.rx-p-for span,.rx-p-end span,.rx-p-lbl{display:block;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;opacity:.7;margin-bottom:4px}
+.rx-p-lbl{margin:14px 0 6px}.rx-p-end{font-size:15px;line-height:1.45;margin:14px 0 0;padding-top:14px;border-top:1px solid rgba(14,59,46,.12)}.rx-hot .rx-p-end{border-color:rgba(247,246,241,.2)}
+.rx-cmp{margin-top:40px;background:#fff;border-radius:24px;padding:8px 0;overflow-x:auto;-webkit-overflow-scrolling:touch}.rx-cmp h3{font-size:18px;margin:16px 20px 8px}
+.rx-cmp table{width:100%;min-width:560px;border-collapse:collapse;font-size:14px}.rx-cmp th,.rx-cmp td{padding:12px 14px;border-top:1px solid rgba(14,59,46,.08);text-align:center}.rx-cmp th[scope=row]{text-align:left;font-weight:500;position:sticky;left:0;background:#fff;min-width:170px}
+.rx-cmp thead th{font-size:13px;font-weight:700;border-top:0;vertical-align:bottom}.rx-cmp thead th.hot{color:#5f8a22}.rx-cmp .y{color:#4f7d1c;font-weight:700;font-size:16px}.rx-cmp .n{color:rgba(14,59,46,.3)}.rx-cmp-p td{font-weight:600}
+@media(max-width:700px){.rx-cmp th[scope=row]{min-width:150px;font-size:13px}}
+</style>
+<section class="rx-sec rx-pk" id="pacotes"><div class="rx-w">
+<div class="rx-head" data-rx><div><span class="rx-k">Pacotes e preços</span><h2 class="rx-h2">Qual pacote resolve<br>o problema da sua loja?</h2></div><p class="rx-lead" style="max-width:420px">Comece pelo problema que você sente hoje. Cada pacote tem preço, prazo e entrega fechados. Pix ou cartão parcelado. Na dúvida, <a href="/pages/contato#agenda">marque 30 minutos</a>.</p></div>
+<div class="rx-pk-g" id="rx-pk-g">
+{%- assign p = all_products['diagnostico-da-loja'] -%}
+<article class="rx-p" data-rx><span class="rx-chip">3 dias úteis</span><h3>Diagnóstico da loja</h3><p class="rx-p-for"><span>Para quando</span>você não sabe por que a loja vende pouco.</p><div class="rx-pr">{{ p.price | money_without_trailing_zeros }}</div><p class="rx-p-lbl">O que a Rumera faz</p><ul><li>Analisa marca e loja, página por página</li><li>Faz uma compra de teste (frete, cupom, kit)</li><li>Confere Analytics, Clarity e SEO</li></ul><p class="rx-p-end"><span>No fim, você tem</span>a lista do que consertar, na ordem certa, explicada em 1 reunião.</p><div class="rx-act"><a class="rx-btn rx-btn-dark" href="/cart/add?id={{ p.selected_or_first_available_variant.id }}&quantity=1">Contratar</a><a class="rx-dt" href="{{ p.url }}">Ver detalhes</a></div></article>{%- assign p = all_products['pacote-conversao'] -%}
+<article class="rx-p" data-rx><span class="rx-chip">6 dias úteis</span><h3>Pacote Conversão</h3><p class="rx-p-for"><span>Para quando</span>a marca está boa, mas a visita não vira pedido.</p><div class="rx-pr">{{ p.price | money_without_trailing_zeros }}</div><p class="rx-p-lbl">O que a Rumera faz</p><ul><li>Tudo do Diagnóstico</li><li>Conserta produto, sacola e checkout no seu tema</li><li>Testa no celular e liga Analytics e Clarity</li></ul><p class="rx-p-end"><span>No fim, você tem</span>a loja consertada onde mais trava a venda, com antes e depois medido.</p><div class="rx-act"><a class="rx-btn rx-btn-dark" href="/cart/add?id={{ p.selected_or_first_available_variant.id }}&quantity=1">Contratar</a><a class="rx-dt" href="{{ p.url }}">Ver detalhes</a></div></article>{%- assign p = all_products['pacote-revitalizacao'] -%}
+<article class="rx-p" data-rx><span class="rx-chip">6 dias úteis</span><h3>Pacote Revitalização</h3><p class="rx-p-for"><span>Para quando</span>a loja parece amadora ou igual a todas.</p><div class="rx-pr">{{ p.price | money_without_trailing_zeros }}</div><p class="rx-p-lbl">O que a Rumera faz</p><ul><li>Tudo do Diagnóstico</li><li>Define o que a sua marca promete</li><li>Cria cores, letras e textos novos e aplica na loja</li></ul><p class="rx-p-end"><span>No fim, você tem</span>marca nova na loja inteira e um guia simples para manter o padrão.</p><div class="rx-act"><a class="rx-btn rx-btn-dark" href="/cart/add?id={{ p.selected_or_first_available_variant.id }}&quantity=1">Contratar</a><a class="rx-dt" href="{{ p.url }}">Ver detalhes</a></div></article>{%- assign p = all_products['pacote-completo-marca-conversao'] -%}
+<article class="rx-p rx-hot" data-rx><span class="rx-badge">Mais completo</span><span class="rx-chip" style="background:rgba(142,182,72,.2);color:#F7F6F1">10 dias úteis</span><h3>Pacote Completo</h3><p class="rx-p-for"><span>Para quando</span>você quer arrumar marca e vendas de uma vez.</p><div class="rx-pr">{{ p.price | money_without_trailing_zeros }}</div><p class="rx-p-lbl">O que a Rumera faz</p><ul><li>Tudo dos pacotes Conversão e Revitalização</li><li>Configura Analytics, Clarity e SEO</li><li>Só 2 reuniões: diagnóstico e entrega</li></ul><p class="rx-p-end"><span>No fim, você tem</span>a loja com marca nova e consertada, o Analytics e o Clarity mostrando onde as pessoas desistem e um plano do que fazer nos 30 dias seguintes.</p><div class="rx-act"><a class="rx-btn rx-btn-lime" href="/cart/add?id={{ p.selected_or_first_available_variant.id }}&quantity=1">Contratar</a><a class="rx-dt" href="{{ p.url }}">Ver detalhes</a></div></article>
+</div>
+<p class="rx-swipe" aria-hidden="true">Arraste para ver os 4 pacotes →</p>
+<div class="rx-cmp" data-rx><h3>Compare o que entra em cada pacote</h3><table><thead><tr><th scope="col"><span class="visually-hidden">Item</span></th><th scope="col">Diagnóstico</th><th scope="col">Conversão</th><th scope="col">Revitalização</th><th scope="col" class="hot">Completo</th></tr></thead><tbody><tr><th scope="row">Lista de melhorias por gravidade</th><td><span class="y" aria-label="incluso">✓</span></td><td><span class="y" aria-label="incluso">✓</span></td><td><span class="y" aria-label="incluso">✓</span></td><td><span class="y" aria-label="incluso">✓</span></td></tr><tr><th scope="row">Compra de teste</th><td><span class="y" aria-label="incluso">✓</span></td><td><span class="y" aria-label="incluso">✓</span></td><td><span class="y" aria-label="incluso">✓</span></td><td><span class="y" aria-label="incluso">✓</span></td></tr><tr><th scope="row">Consertos em produto, sacola e checkout</th><td><span class="n" aria-label="não incluso">–</span></td><td><span class="y" aria-label="incluso">✓</span></td><td><span class="n" aria-label="não incluso">–</span></td><td><span class="y" aria-label="incluso">✓</span></td></tr><tr><th scope="row">Marca nova (promessa, cores, textos)</th><td><span class="n" aria-label="não incluso">–</span></td><td><span class="n" aria-label="não incluso">–</span></td><td><span class="y" aria-label="incluso">✓</span></td><td><span class="y" aria-label="incluso">✓</span></td></tr><tr><th scope="row">Analytics e Clarity medindo as mudanças</th><td><span class="n" aria-label="não incluso">–</span></td><td><span class="y" aria-label="incluso">✓</span></td><td><span class="n" aria-label="não incluso">–</span></td><td><span class="y" aria-label="incluso">✓</span></td></tr><tr><th scope="row">SEO configurado</th><td><span class="n" aria-label="não incluso">–</span></td><td><span class="n" aria-label="não incluso">–</span></td><td><span class="n" aria-label="não incluso">–</span></td><td><span class="y" aria-label="incluso">✓</span></td></tr><tr><th scope="row">Antes e depois de cada tela</th><td><span class="n" aria-label="não incluso">–</span></td><td><span class="y" aria-label="incluso">✓</span></td><td><span class="y" aria-label="incluso">✓</span></td><td><span class="y" aria-label="incluso">✓</span></td></tr><tr><th scope="row">Plano dos 30 dias seguintes (próximas melhorias e números a acompanhar)</th><td><span class="n" aria-label="não incluso">–</span></td><td><span class="n" aria-label="não incluso">–</span></td><td><span class="n" aria-label="não incluso">–</span></td><td><span class="y" aria-label="incluso">✓</span></td></tr><tr class="rx-cmp-p"><th scope="row">Prazo</th><td>3 dias</td><td>6 dias</td><td>6 dias</td><td>10 dias</td></tr></tbody></table></div>
+{%- assign p = all_products['conversao-continua-mensal'] -%}
+<div class="rx-cont" data-rx><div><span class="rx-chip">Depois do pacote</span><h3 style="margin-top:10px">Conversão Contínua</h3><p>Para quem já arrumou a loja e quer seguir melhorando todo mês: leitura dos números, o próximo conserto feito e medido e um relatório simples. Pausa quando quiser.</p></div><div class="rx-pr">{{ p.price | money_without_trailing_zeros }} <small>por mês</small></div><a class="rx-btn rx-btn-ghost" href="{{ p.url }}">Saber mais <span class="rx-ar">→</span></a></div>
+<div class="rx-note"><span>✓ Sem fidelidade</span><span>✓ O Diagnóstico vira crédito de 100% em 30 dias</span><span>✓ Pelo menos 15 melhorias ou o Diagnóstico volta</span></div>
+</div></section>
+<section class="rx-sec"><div class="rx-w">
+<div data-rx><span class="rx-k">Por que a Rumera</span><h2 class="rx-h2">Nem freela solto,<br>nem agência cara.</h2></div>
+<div class="rx-cmp" data-rx><div class="rx-cmp-sc"><table><thead><tr><th scope="col"><span class="visually-hidden">Critério</span></th><th scope="col" class="rx-us">Rumera</th><th scope="col">Freelancer</th><th scope="col">Agência</th></tr></thead><tbody>
+<tr><th scope="row">Preço</th><td class="rx-us">R$ 1.900 a R$ 9.900, publicado no site</td><td>R$ 100 a R$ 750 por tarefa</td><td>A partir de US$ 5 mil</td></tr>
+<tr><th scope="row">Prazo</th><td class="rx-us">3 a 10 dias úteis</td><td>Depende da agenda</td><td>Costuma levar semanas</td></tr>
+<tr><th scope="row">Marca e conversão</th><td class="rx-us">No mesmo passe, pela mesma pessoa</td><td>Um ou outro</td><td>Times separados</td></tr>
+<tr><th scope="row">Dados configurados</th><td class="rx-us">Sempre: Analytics, Clarity e SEO</td><td>Raramente</td><td>Às vezes</td></tr>
+<tr><th scope="row">Reuniões</th><td class="rx-us">Só 2</td><td>Várias</td><td>Muitas</td></tr>
+</tbody></table></div></div>
+</div></section>
+<section class="rx-sec" style="padding-top:0"><div class="rx-w"><div class="rx-cs rx-dark" data-rx>
+<div class="rx-cs-t"><span class="rx-k">Veja um case da Rumera</span><h2>O banner prometia frete grátis. O checkout cobrava R$ 10.</h2><p>Numa loja de beleza com tudo a R$ 30, uma compra de teste achou a conta que ninguém tinha feito. Veja o que mais mudou.</p><div><a class="rx-btn rx-btn-lime" href="/pages/case">Ver o case completo <span class="rx-ar">→</span></a></div></div>
+<div class="rx-cs-v" aria-hidden="true"><div class="rx-rcpt"><b>Compra de teste</b><div><span>3 itens × R$ 30</span><span>R$ 90,00</span></div><div><span>Cupom 10%</span><span>− R$ 9,00</span></div><div><span>Frete</span><span class="rx-bad">R$ 10,00</span></div><div><span class="rx-strk">"Frete grátis com 3 itens"</span></div><div class="rx-fix">Corrigido: frete grátis a partir de R$ 90</div></div></div>
+</div></div></section>
+<section class="rx-sec" id="duvidas" style="padding-top:0"><div class="rx-w rx-fq">
+<div class="rx-fq-l" data-rx><span class="rx-k">Dúvidas rápidas</span><h2 class="rx-h2">Antes de<br>contratar.</h2><p class="rx-lead">Pergunte ao assistente ou veja todas as perguntas. Não achou? <a href="{{ rt }}/pages/contato">Fale com a gente</a>.</p></div>
+<div data-rx><div class="rx-bot-mount" data-lang="pt" data-contact="{{ rt }}/pages/contato" data-call="{{ rt }}/pages/contato#agenda"></div><details class="rx-allq"><summary>Ver todas as perguntas (14)<i>+</i></summary><div class="rx-allq-in">
+<details data-chip="Shopify"><summary>Minha loja precisa estar na Shopify?<i>+</i></summary><p>Sim. A Rumera trabalha só com lojas Shopify. Se a sua está em outra plataforma, a gente começa depois da mudança.</p></details>
+<details data-chip="Prazo"><summary>Quanto tempo leva?<i>+</i></summary><p>O Pacote Completo leva 10 dias úteis. O Diagnóstico leva 3 dias úteis, e os pacotes Conversão e Revitalização, 6 dias úteis.</p></details>
+<details data-chip="Reuniões"><summary>Quantas reuniões são?<i>+</i></summary><p>Só duas: uma no diagnóstico e outra na entrega. O resto você aprova por mensagem e vídeo curto.</p></details>
+<details data-chip="Loja no ar"><summary>Preciso parar de vender durante o trabalho?<i>+</i></summary><p>Não. Tudo é feito numa cópia da loja, que só vai para o ar no fim, com a sua aprovação.</p></details>
+<details data-chip="Pagamento"><summary>Como eu pago?<i>+</i></summary><p>Pix ou cartão, com parcelamento, direto aqui no site. Se preferir, marque uma conversa antes de contratar.</p></details>
+<details data-chip="Qual pacote"><summary>Qual pacote eu escolho?<i>+</i></summary><p>Se você quer entender o que trava as vendas, comece pelo <a href="/products/diagnostico-da-loja">Diagnóstico</a>. Se já sabe que precisa de marca e loja novas, o <a href="/products/pacote-completo-marca-conversao">Pacote Completo</a> faz tudo em 10 dias. Na dúvida, <a href="/pages/contato#agenda">marque 30 minutos</a>.</p></details>
+<details data-chip="Garantia"><summary>E se o diagnóstico não ajudar?<i>+</i></summary><p>Você recebe pelo menos 15 melhorias priorizadas, ou o valor do Diagnóstico volta. E se fechar outro pacote em 30 dias, o Diagnóstico vira crédito de 100%.</p></details>
+<details data-chip="Raio-X"><summary>O que é o Raio-X grátis?<i>+</i></summary><p>Um documento em PDF sobre a página que mais vende da sua loja, com 3 correções priorizadas. São 4 vagas por semana. <a href="/#raiox">Peça o seu</a>.</p></details>
+<details data-chip="Senha"><summary>Preciso passar a senha da loja?<i>+</i></summary><p>Não. Você libera um acesso de colaborador pelo próprio Shopify, sem compartilhar senha, e pode tirar quando quiser.</p></details>
+<details data-chip="Nicho"><summary>Vocês atendem o meu nicho?<i>+</i></summary><p>A Rumera atende pequenos negócios de qualquer nicho de varejo: moda, beleza, casa, alimentos, bem-estar, acessórios, pet. O que importa é a loja ser Shopify.</p></details>
+<details data-chip="Anúncios"><summary>Vocês cuidam de anúncios e redes sociais?<i>+</i></summary><p>Não. A Rumera cuida da loja virtual: marca, conversão e dados. Anúncios, redes sociais e marketplace ficam de fora.</p></details>
+<details data-chip="Depois"><summary>O que acontece depois da entrega?<i>+</i></summary><p>Você recebe o antes e depois, um relatório e o plano dos 30 dias seguintes: as próximas melhorias, em ordem, e os números para acompanhar a cada semana. Se quiser seguir melhorando todo mês, existe a <a href="/products/conversao-continua-mensal">Conversão Contínua</a>, sem fidelidade.</p></details>
+<details data-chip="Fidelidade"><summary>Tem fidelidade ou contrato longo?<i>+</i></summary><p>Não. Os pacotes têm começo, meio e fim. A Conversão Contínua pode ser pausada quando você quiser.</p></details>
+<details data-chip="Resultado"><summary>Vocês garantem um número de vendas?<i>+</i></summary><p>A gente não promete número mágico. Entrega o trabalho combinado, mede o antes e depois e mostra nos números o que mudou.</p></details>
+</div></details></div></div></section>
+<section class="rx-sec rx-end rx-dark"><div class="rx-w">
+<div data-rx><span class="rx-k">Próximo passo</span><h2>Rumo a uma nova era para a sua loja Shopify.</h2><p class="rx-lead">Escolha o caminho mais confortável para você.</p></div>
+<div class="rx-paths">
+<a class="rx-path" href="#pacotes" data-rx><b>Contratar agora</b><span>Escolha o pacote e pague com Pix ou cartão. O trabalho começa com a confirmação.</span><em>Ver pacotes →</em></a>
+<a class="rx-path" href="/pages/contato#agenda" data-rx><b>Marcar uma conversa</b><span>30 minutos, sem custo, para entender a sua loja.</span><em>Escolher horário →</em></a>
+<a class="rx-path" href="/pages/contato" data-rx><b>Quero que me liguem</b><span>Deixe seu contato e a Rumera responde em até 1 dia útil.</span><em>Deixar contato →</em></a>
+</div></div></section>
+</div>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Minha loja precisa estar na Shopify?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. A Rumera trabalha só com lojas Shopify. Se a sua está em outra plataforma, a gente começa depois da mudança."}}, {"@type": "Question", "name": "Quanto tempo leva?", "acceptedAnswer": {"@type": "Answer", "text": "O Pacote Completo leva 10 dias úteis. O Diagnóstico leva 3 dias úteis, e os pacotes Conversão e Revitalização, 6 dias úteis."}}, {"@type": "Question", "name": "Quantas reuniões são?", "acceptedAnswer": {"@type": "Answer", "text": "Só duas: uma no diagnóstico e outra na entrega. O resto você aprova por mensagem e vídeo curto."}}, {"@type": "Question", "name": "Preciso parar de vender durante o trabalho?", "acceptedAnswer": {"@type": "Answer", "text": "Não. Tudo é feito numa cópia da loja, que só vai para o ar no fim, com a sua aprovação."}}, {"@type": "Question", "name": "Como eu pago?", "acceptedAnswer": {"@type": "Answer", "text": "Pix ou cartão, com parcelamento, direto aqui no site. Se preferir, marque uma conversa antes de contratar."}}, {"@type": "Question", "name": "Qual pacote eu escolho?", "acceptedAnswer": {"@type": "Answer", "text": "Se você quer entender o que trava as vendas, comece pelo Diagnóstico. Se já sabe que precisa de marca e loja novas, o Pacote Completo faz tudo em 10 dias. Na dúvida, marque 30 minutos."}}, {"@type": "Question", "name": "E se o diagnóstico não ajudar?", "acceptedAnswer": {"@type": "Answer", "text": "Você recebe pelo menos 15 melhorias priorizadas, ou o valor do Diagnóstico volta. E se fechar outro pacote em 30 dias, o Diagnóstico vira crédito de 100%."}}, {"@type": "Question", "name": "O que é o Raio-X grátis?", "acceptedAnswer": {"@type": "Answer", "text": "Um documento em PDF sobre a página que mais vende da sua loja, com 3 correções priorizadas. São 4 vagas por semana. Peça o seu."}}, {"@type": "Question", "name": "Preciso passar a senha da loja?", "acceptedAnswer": {"@type": "Answer", "text": "Não. Você libera um acesso de colaborador pelo próprio Shopify, sem compartilhar senha, e pode tirar quando quiser."}}, {"@type": "Question", "name": "Vocês atendem o meu nicho?", "acceptedAnswer": {"@type": "Answer", "text": "A Rumera atende pequenos negócios de qualquer nicho de varejo: moda, beleza, casa, alimentos, bem-estar, acessórios, pet. O que importa é a loja ser Shopify."}}, {"@type": "Question", "name": "Vocês cuidam de anúncios e redes sociais?", "acceptedAnswer": {"@type": "Answer", "text": "Não. A Rumera cuida da loja virtual: marca, conversão e dados. Anúncios, redes sociais e marketplace ficam de fora."}}, {"@type": "Question", "name": "O que acontece depois da entrega?", "acceptedAnswer": {"@type": "Answer", "text": "Você recebe o antes e depois, um relatório e o plano dos 30 dias seguintes: as próximas melhorias, em ordem, e os números para acompanhar a cada semana. Se quiser seguir melhorando todo mês, existe a Conversão Contínua, sem fidelidade."}}, {"@type": "Question", "name": "Tem fidelidade ou contrato longo?", "acceptedAnswer": {"@type": "Answer", "text": "Não. Os pacotes têm começo, meio e fim. A Conversão Contínua pode ser pausada quando você quiser."}}, {"@type": "Question", "name": "Vocês garantem um número de vendas?", "acceptedAnswer": {"@type": "Answer", "text": "A gente não promete número mágico. Entrega o trabalho combinado, mede o antes e depois e mostra nos números o que mudou."}}]}</script>
+{%- endunless -%}

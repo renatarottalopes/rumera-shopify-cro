@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rumera - Revitalização da loja Shopify</title>
+<link rel="stylesheet" href="deck.css">
+</head>
+<body>
+<div class="barra">
+  <span>Preencha os campos <b>tracejados</b> (clique e digite). Depois:</span>
+  <button id="btn-pdf" type="button">Salvar em PDF</button>
+  <button id="btn-limpar" class="sec" type="button">Limpar campos</button>
+</div>
+
+<main class="deck">
+
+<!-- 1 · capa -->
+<section class="slide escuro">
+  <img class="logo-topo" src="img/rumera-logo-branco.png" alt="Rumera">
+  <span class="etiqueta">Para <span data-campo="nome" data-dica="nome da loja"></span></span>
+  <h1 style="max-width:1000px;margin-top:40px">3 pontos que estão<br>custando venda na <span class="destaque" data-campo="nome" data-dica="nome da loja"></span>.</h1>
+  <p class="lead">Encontrados numa compra de teste pelo celular, no dia <span data-campo="data" data-dica="dd/mm"></span>. Sem acesso à loja, só olhando como a sua cliente olha.</p>
+  <div class="contato">
+    <div><b>Feito por</b>Renata Lopes, Rumera</div>
+    <div><b>Consultoria</b>Só lojas Shopify</div>
+  </div>
+  <span class="num">1/7</span>
+</section>
+
+<!-- 2 · o que vi -->
+<section class="slide">
+  <img class="marca" src="img/rumera-logo.png" alt="Rumera">
+  <span class="etiqueta">O que vi na sua loja</span>
+  <h2>Onde a cliente pode desistir hoje.</h2>
+  <div class="grade" style="grid-template-columns:1fr;gap:16px;margin-top:34px">
+    <div class="achado"><div class="bola">1</div><div><h3 data-campo="a1t" data-dica="título do achado 1 (ex.: frete aparece só no último passo)"></h3><p data-campo="a1d" data-dica="o que acontece e por que pesa na venda"></p></div><span class="grav" data-campo="a1g" data-dica="Grave"></span></div>
+    <div class="achado"><div class="bola">2</div><div><h3 data-campo="a2t" data-dica="título do achado 2"></h3><p data-campo="a2d" data-dica="o que acontece e por que pesa na venda"></p></div><span class="grav" data-campo="a2g" data-dica="Grave"></span></div>
+    <div class="achado"><div class="bola">3</div><div><h3 data-campo="a3t" data-dica="título do achado 3"></h3><p data-campo="a3d" data-dica="o que acontece e por que pesa na venda"></p></div><span class="grav menor" data-campo="a3g" data-dica="Menor"></span></div>
+  </div>
+  <span class="num">2/7</span>
+</section>
+
+<!-- 3 · achado nuvi -->
+<section class="slide escuro" style="flex-direction:row;gap:56px;align-items:center">
+  <div style="flex:1">
+    <span class="etiqueta">Case Nuvi Beauty</span>
+    <h2>O banner prometia frete grátis. O checkout cobrava R$ 10.</h2>
+    <p class="lead">Na compra de teste, 3 itens de R$ 30 com o cupom de primeira compra deram R$ 81. O frete grátis só valia a partir de R$ 90. Quem confiou no banner descobria o frete no último passo.</p>
+    <p class="lead" style="color:#fff"><b>A correção:</b> a promessa passou a dizer "frete grátis a partir de R$ 90" em todas as páginas.</p>
+  </div>
+  <div class="tela" style="width:330px;height:410px"><img src="img/nv-teste-checkout.jpg" alt="Checkout da Nuvi na compra de teste"></div>
+  <span class="num">3/7</span>
+</section>
+
+<!-- 4 · antes e depois -->
+<section class="slide" style="flex-direction:row;gap:48px">
+  <img class="marca" src="img/rumera-logo.png" alt="Rumera">
+  <div style="flex:1;display:flex;flex-direction:column">
+    <span class="etiqueta">10 dias de trabalho</span>
+    <h2 style="font-size:46px">18 pontos travavam a venda. Todos com nota de gravidade.</h2>
+    <ul class="lista">
+      <li>O botão do WhatsApp ficava em cima do botão de finalizar a compra.</li>
+      <li>A sacola não dizia quanto faltava para o frete grátis.</li>
+      <li>A barra de compra mostrava só um ícone, sem texto.</li>
+    </ul>
+    <p class="nota">Nuvi Beauty · Pacote Completo (marca + conversão) · 10 dias úteis, 2 reuniões. Case completo em rumera.com.br/pages/case</p>
+  </div>
+  <div style="display:flex;gap:18px">
+    <div><p class="rotulo">Antes</p><div class="tela" style="width:230px;height:470px"><img src="img/case-antes-sacola.jpg" alt="Sacola da Nuvi antes"></div></div>
+    <div><p class="rotulo">Depois</p><div class="tela" style="width:230px;height:470px"><img src="img/case-depois-sacola.jpg" alt="Sacola da Nuvi depois"></div></div>
+  </div>
+  <span class="num">4/7</span>
+</section>
+
+<!-- 5 · segurança -->
+<section class="slide">
+  <img class="marca" src="img/rumera-logo.png" alt="Rumera">
+  <span class="etiqueta">Medo de mexer na loja?</span>
+  <h2>A loja continua vendendo enquanto a gente trabalha.</h2>
+  <div class="grade g3">
+    <div class="cartao"><span class="n">01</span><h3 style="margin-top:10px">Cópia do tema</h3><p>Todas as mudanças são feitas numa cópia. Nada é alterado direto na loja no ar.</p></div>
+    <div class="cartao"><span class="n">02</span><h3 style="margin-top:10px">Só 2 reuniões</h3><p>Uma no diagnóstico e outra na entrega. O resto você aprova por mensagem e vídeo curto.</p></div>
+    <div class="cartao"><span class="n">03</span><h3 style="margin-top:10px">Você aprova antes</h3><p>Nada vai para o ar sem o seu ok. Antes e depois medidos no Analytics e no Clarity.</p></div>
+  </div>
+  <p class="nota">Acesso de colaborador só ao que o trabalho precisa. Financeiro, pagamentos e dados das suas clientes ficam de fora, e no fim você remove o acesso.</p>
+  <span class="num">5/7</span>
+</section>
+
+<!-- 6 · preços -->
+<section class="slide">
+  <img class="marca" src="img/rumera-logo.png" alt="Rumera">
+  <span class="etiqueta">Pacotes · preço, prazo e entrega fechados</span>
+  <h2 style="font-size:44px">Comece pelo diagnóstico. Siga só se fizer sentido.</h2>
+  <div class="grade g4" style="margin-top:34px;gap:16px">
+    <div class="cartao"><span class="prazo">3 dias úteis</span><h3 style="margin-top:8px">Diagnóstico</h3><div class="preco">R$ 1.900</div><p>Lista do que consertar, na ordem certa. Pelo menos 15 melhorias ou o valor volta.</p></div>
+    <div class="cartao"><span class="prazo">6 dias úteis</span><h3 style="margin-top:8px">Conversão</h3><div class="preco">R$ 5.900</div><p>Produto, sacola e checkout consertados no seu tema, com antes e depois medido.</p></div>
+    <div class="cartao"><span class="prazo">6 dias úteis</span><h3 style="margin-top:8px">Revitalização</h3><div class="preco">R$ 5.900</div><p>Promessa, cores, letras e textos novos aplicados na loja inteira.</p></div>
+    <div class="cartao recomendado"><span class="prazo">10 dias úteis</span><h3 style="margin-top:8px">Completo</h3><div class="preco">R$ 9.900</div><p>Marca e conversão juntas, SEO e um plano para os 30 dias seguintes.</p></div>
+  </div>
+  <p class="nota">O valor do Diagnóstico vira crédito integral em qualquer pacote fechado em até 30 dias. 7 dias para desistir. Pix ou cartão parcelado, por link de pagamento.</p>
+  <span class="num">6/7</span>
+</section>
+
+<!-- 7 · cta -->
+<section class="slide escuro">
+  <img class="logo-topo" src="img/rumera-logo-branco.png" alt="Rumera">
+  <span class="etiqueta">Próximo passo</span>
+  <h1 style="max-width:1050px">Quer os pontos da <span class="destaque" data-campo="nome" data-dica="nome da loja"></span> explicados em 30 minutos?</h1>
+  <p class="lead">Ou peça o Raio-X grátis: um PDF com 3 correções para a página que mais vende na sua loja. Sem custo e sem compromisso.</p>
+  <div class="cta">
+    <a href="https://wa.me/5511995359553?text=Ol%C3%A1%21%20Recebi%20a%20apresenta%C3%A7%C3%A3o%20da%20Rumera%20e%20quero%20conversar.">Falar no WhatsApp</a>
+    <a class="sec" href="https://rumera.com.br/#raiox">Pedir o Raio-X grátis</a>
+  </div>
+  <div class="contato" style="margin-top:auto">
+    <div><b>WhatsApp</b>(11) 99535-9553</div>
+    <div><b>E-mail</b>contato@rumera.com.br</div>
+    <div><b>Site</b>rumera.com.br</div>
+  </div>
+  <span class="num">7/7</span>
+</section>
+
+</main>
+<script src="deck.js"></script>
+</body>
+</html>

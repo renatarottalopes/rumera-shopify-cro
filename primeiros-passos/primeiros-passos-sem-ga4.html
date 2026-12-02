@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Primeiros passos (sem GA4) · Rumera</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<!--
+  PRIMEIROS PASSOS · LOJA SEM GOOGLE ANALYTICS E CLARITY · Rumera
+  A Rumera cria GA4 e Clarity com contato@rumera.com.br e dá Administrador ao e-mail da loja (a chave fica com a loja).
+  BIG IDEA (Duarte): Sua loja ainda não mede nada; em 10 minutos você libera a entrada e a Rumera monta o placar e a câmera da loja,
+  que passam a ser seus. (Tensão: sem medir, ninguém sabe onde a venda escapa.)
+  STORYBOARD: 01 capa · 02 o que vamos montar (placar + câmera; a chave é sua) · 03 como funciona (você 3 passos, nós, você 2 passos)
+  04-06 passos 1-3 (Shopify código, aceitar, e-mail da loja) · 07 bastidores (6 etapas da Rumera) · 08-09 passos 4-5 (abrir GA4 e Clarity)
+  10 promessas · 11 fim com checklist e mensagem pronta.
+-->
+<style>
+:root{
+  --f:#0E3B2E; --f2:#0A2E24; --g:#8EB648; --gl:#B9DA7E; --gd:#4f7d1c;
+  --c:#F7F6F1; --s:#D9E1CE; --m:#55665C; --ln:#DCE3D3; --w:#fff; --hl:#FF7A45;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:#2b2f2c;font-family:Inter,system-ui,-apple-system,sans-serif;color:var(--f);-webkit-font-smoothing:antialiased;padding:24px 16px 64px}
+.deck{display:grid;gap:28px;justify-items:center}
+.slide{position:relative;width:min(100%,1600px);aspect-ratio:16/9;overflow:hidden;background:var(--c);container-type:inline-size;border-radius:6px;box-shadow:0 20px 60px -20px rgba(0,0,0,.6)}
+.in{position:absolute;inset:0;padding:4.6cqw 5.6cqw 4.6cqw;display:flex;flex-direction:column}
+.dark{background:radial-gradient(60cqw 40cqw at 85% 10%,rgba(142,182,72,.22),transparent 60%),linear-gradient(180deg,var(--f),var(--f2));color:var(--c)}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;margin:0;letter-spacing:-.03em;text-wrap:balance}
+h1{font-size:6.2cqw;line-height:.95;font-weight:800}
+h2{font-size:3.6cqw;line-height:1.04;font-weight:800}
+h3{font-size:1.75cqw;line-height:1.15;font-weight:700;letter-spacing:-.02em}
+p{margin:0}
+.nw{white-space:nowrap}
+.k{display:inline-flex;align-items:center;gap:.6cqw;font-size:1.05cqw;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--gd)}
+.k:before{content:"";width:.7cqw;height:.7cqw;border-radius:50%;background:var(--g)}
+.dark .k{color:var(--gl)}
+.lead{font-size:1.6cqw;line-height:1.45;color:var(--m)}
+.dark .lead{color:var(--s)}
+.head{display:grid;gap:1.1cqw;margin-bottom:2.6cqw}
+.ph{background:rgba(185,218,126,.35);outline:.12cqw dashed var(--gd);outline-offset:.1cqw;border-radius:.3cqw}
+.center{justify-content:center}
+
+/* 01 capa */
+.cover .art{position:absolute;right:-3cqw;top:11.5cqw;width:58cqw;height:auto;pointer-events:none}
+.cover .in{padding:5.2cqw 5.6cqw 0;bottom:9.6cqw}
+.cover .top{display:flex;align-items:center;justify-content:space-between;position:relative;z-index:1}
+.cover .logo{height:3.6cqw;width:auto}
+.cover .code{display:flex;gap:1cqw;font-size:1cqw;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.cover .code>span{border:.12cqw solid var(--f);border-radius:99px;padding:.45cqw 1.1cqw}
+.cover .code>span:last-child{background:var(--f);color:var(--gl)}
+.cover .body{position:relative;z-index:1;margin-top:auto;margin-bottom:auto;display:grid;gap:1.8cqw;max-width:48cqw}
+.cover h1 em{font-style:normal;color:var(--gd)}
+.cover .lead{font-size:1.55cqw;max-width:42cqw}
+.cover .band{position:absolute;left:0;right:0;bottom:0;height:9.6cqw;background:var(--f);color:var(--c);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:center;gap:2cqw;padding:0 5.6cqw}
+.cover .band div{font-size:1.3cqw;font-weight:600;line-height:1.3;min-width:0}
+.cover .band b{display:block;font-size:.85cqw;letter-spacing:.1em;text-transform:uppercase;color:var(--gl);margin-bottom:.45cqw;font-weight:700}
+.cover .band .conf{font-size:1cqw;font-weight:500;color:rgba(217,225,206,.75);justify-self:end;text-align:right}
+
+/* 02 trilha */
+.trail{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2.2cqw}
+.st{position:relative;display:grid;grid-template-rows:auto auto auto 1fr auto;gap:.9cqw;background:var(--w);border:1px solid var(--ln);border-radius:1.4cqw;padding:0 1.6cqw 1.6cqw;margin-top:2.5cqw}
+.st .dot{width:5cqw;height:5cqw;margin-top:-2.5cqw;border-radius:50%;background:var(--c);border:.35cqw solid var(--g);display:grid;place-items:center;font-family:"Inter Tight";font-weight:800;font-size:1.8cqw;color:var(--f);z-index:1}
+.st.now .dot{background:var(--f);color:var(--gl);border-color:var(--f)}
+.st b{font-size:.95cqw;letter-spacing:.08em;text-transform:uppercase;color:var(--gd)}
+.st h3{font-size:1.8cqw}
+.st p{font-size:1.25cqw;line-height:1.45;color:var(--m)}
+.st i{font-style:normal;font-size:1cqw;font-weight:700;color:var(--f);background:var(--gl);border-radius:99px;padding:.35cqw 1cqw;justify-self:start}
+.note{margin-top:auto;display:flex;gap:1.4cqw;align-items:center;background:var(--f);color:var(--c);border-radius:1.2cqw;padding:1.4cqw 1.8cqw;font-size:1.4cqw;line-height:1.4}
+.note b{color:var(--gl)}
+.note .ic{flex:none;width:3.2cqw;height:3.2cqw;border-radius:50%;background:var(--gl);color:var(--f);display:grid;place-items:center;font-family:"Inter Tight";font-weight:800;font-size:1.6cqw}
+
+/* 03 acessos */
+.acc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.6cqw}
+.ac{background:var(--w);border:1px solid var(--ln);border-radius:1.6cqw;padding:2cqw;display:flex;flex-direction:column;gap:1cqw}
+.ac .tm{align-self:flex-start;font-size:.95cqw;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--s);border-radius:99px;padding:.35cqw .9cqw}
+.ac h3{font-size:2.2cqw}
+.ac .what{font-size:1.3cqw;line-height:1.4;color:var(--f);font-weight:600}
+.ac p{font-size:1.2cqw;line-height:1.45;color:var(--m)}
+.ac .nv{margin-top:auto;font-size:1.1cqw;color:var(--gd);font-weight:700;border-top:1px solid var(--ln);padding-top:1cqw}
+.never{margin-top:1.6cqw;display:grid;grid-template-columns:auto 1fr;gap:1.4cqw;align-items:center;padding:1.3cqw 1.8cqw;border-radius:1.2cqw;background:#fbeee9;border:1px solid #f1c7b8;font-size:1.3cqw;line-height:1.45}
+.never b{font-family:"Inter Tight";font-size:1.45cqw;color:#a43d1a}
+
+/* passos */
+.prog{display:flex;align-items:center;gap:1.6cqw;margin-bottom:2cqw}
+.prog .grp{display:flex;align-items:center;gap:.6cqw;font-size:.95cqw;font-weight:700;color:var(--m);text-transform:uppercase;letter-spacing:.06em}
+.prog .grp i{width:1.6cqw;height:1.6cqw;border-radius:50%;border:.2cqw solid var(--s);background:var(--w);display:inline-grid;place-items:center;font-style:normal;font-size:.8cqw;color:var(--m)}
+.prog .grp i.ok{background:var(--g);border-color:var(--g);color:var(--w)}
+.prog .grp i.cur{background:var(--hl);border-color:var(--hl);color:#fff;width:2.1cqw;height:2.1cqw;font-size:1cqw}
+.prog .grp.on{color:var(--f)}
+.prog .sep{flex:none;width:2cqw;height:.2cqw;background:var(--s)}
+.prog .pn{margin-left:auto;font-size:1.05cqw;font-weight:700;color:var(--f);background:var(--w);border:1px solid var(--ln);border-radius:99px;padding:.4cqw 1.1cqw}
+.step{flex:1;display:grid;grid-template-columns:33cqw minmax(0,1fr);gap:5.5cqw;min-height:0;align-items:center}
+.step .txt{display:flex;flex-direction:column;gap:1.4cqw;min-width:0;align-self:center}
+.step h2{font-size:2.9cqw}
+.path{align-self:flex-start;font-size:1.1cqw;font-weight:600;color:var(--f);background:var(--w);border:1px solid var(--ln);border-radius:.7cqw;padding:.55cqw 1cqw;line-height:1.5}
+.path em{font-style:normal;color:var(--g);font-weight:800;padding:0 .2cqw}
+ol.do{list-style:none;margin:0;padding:0;display:grid;gap:1cqw;counter-reset:d}
+ol.do li{display:grid;grid-template-columns:2.5cqw 1fr;gap:1cqw;align-items:start;font-size:1.32cqw;line-height:1.42;counter-increment:d}
+ol.do li:before{content:counter(d);width:2.5cqw;height:2.5cqw;border-radius:50%;background:var(--hl);color:#fff;display:grid;place-items:center;font-family:"Inter Tight";font-weight:800;font-size:1.2cqw}
+p.ok{margin-top:.2cqw;display:grid;grid-template-columns:2.4cqw 1fr;gap:1cqw;align-items:center;background:rgba(142,182,72,.14);border:1px solid rgba(142,182,72,.55);border-radius:1cqw;padding:1cqw 1.2cqw;font-size:1.15cqw;line-height:1.45}
+p.ok:before{content:"✓";width:2.4cqw;height:2.4cqw;border-radius:50%;background:var(--g);color:#fff;display:grid;place-items:center;font-weight:800;font-size:1.2cqw}
+p.ok b{color:var(--gd)}
+.frame{justify-self:end;width:100%;max-width:49cqw;display:flex;flex-direction:column;border-radius:1.2cqw;overflow:hidden;box-shadow:0 1.6cqw 3.2cqw -1.4cqw rgba(14,59,46,.45),0 0 0 1px var(--ln);background:#fff;min-height:0}
+.frame .bar{flex:none;height:2.3cqw;background:#e9ece6;display:flex;align-items:center;gap:.5cqw;padding:0 1cqw}
+.frame .bar i{width:.8cqw;height:.8cqw;border-radius:50%;background:#c9cfc4}
+.frame .bar span{margin-left:1cqw;font-size:.9cqw;color:var(--m);background:#fff;border-radius:99px;padding:.2cqw 1cqw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.frame .pic{background:#fff}
+.frame .pic img{display:block;width:100%;height:auto;max-height:31cqw;object-fit:contain;object-position:top;background:#fff}
+.why{font-size:1.1cqw;line-height:1.45;color:var(--m);border-left:.35cqw solid var(--g);padding-left:1cqw}
+.why b{color:var(--f)}
+.perm{display:grid;grid-template-columns:1fr 1fr;gap:.8cqw}
+.perm div{border-radius:1cqw;padding:.9cqw 1.1cqw;font-size:1.05cqw;line-height:1.45}
+.perm .yes{background:rgba(142,182,72,.14);border:1px solid rgba(142,182,72,.5)}
+.perm .no{background:#fbeee9;border:1px solid #f1c7b8}
+.perm b{display:block;font-size:.85cqw;letter-spacing:.08em;text-transform:uppercase;margin-bottom:.3cqw}
+.perm .yes b{color:var(--gd)}.perm .no b{color:#a43d1a}
+
+/* 11 não tem */
+.setup{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.6cqw}
+.sp{background:var(--w);border:1px solid var(--ln);border-radius:1.6cqw;padding:1.8cqw;display:flex;flex-direction:column;gap:.9cqw}
+.sp .n{width:3cqw;height:3cqw;border-radius:50%;background:var(--f);color:var(--gl);display:grid;place-items:center;font-family:"Inter Tight";font-weight:800;font-size:1.4cqw}
+.sp h3{font-size:1.7cqw}
+.sp p{font-size:1.15cqw;line-height:1.45;color:var(--m)}
+.sp p b{color:var(--f)}
+.sp .y{margin-top:auto;font-size:1.05cqw;color:var(--gd);font-weight:700;border-top:1px solid var(--ln);padding-top:.8cqw}
+
+/* 12 segurança */
+.vals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.4cqw}
+.val{background:rgba(255,255,255,.06);border:1px solid rgba(217,225,206,.18);border-radius:1.4cqw;padding:2cqw;display:grid;grid-template-columns:4cqw 1fr;gap:1.4cqw;align-items:start}
+.val .ic{width:4cqw;height:4cqw;border-radius:1cqw;background:var(--g);color:var(--f);display:grid;place-items:center;font-family:"Inter Tight";font-weight:800;font-size:1.8cqw}
+.val h3{color:var(--c);font-size:2cqw;margin-bottom:.6cqw}
+.val p{font-size:1.35cqw;line-height:1.45;color:var(--s)}
+
+/* 13 fim */
+.end .logo{height:3.4cqw;width:auto;align-self:flex-start}
+.endg{flex:1;display:grid;grid-template-columns:1.1fr .9fr;gap:4cqw;align-items:center}
+.end h2{font-size:4.4cqw}
+.end h2 em{font-style:normal;color:var(--g)}
+.msg{display:grid;gap:.6cqw;background:var(--w);color:var(--f);border-radius:1.6cqw 1.6cqw 1.6cqw .3cqw;padding:1.4cqw 1.8cqw;font-size:1.6cqw;font-weight:600;justify-self:start}
+.msg small{font-size:.9cqw;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gd)}
+.chk{background:rgba(255,255,255,.06);border:1px solid rgba(217,225,206,.18);border-radius:1.6cqw;padding:2cqw;display:grid;gap:1.1cqw}
+.chk b{font-size:1cqw;letter-spacing:.08em;text-transform:uppercase;color:var(--gl)}
+.chk div{display:grid;grid-template-columns:2.2cqw 1fr;gap:1cqw;align-items:center;font-size:1.4cqw;color:var(--c)}
+.chk div:before{content:"";width:2.2cqw;height:2.2cqw;border-radius:.5cqw;border:.2cqw solid var(--gl)}
+.ct{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.4cqw}
+.ct b{display:block;font-size:.9cqw;letter-spacing:.08em;text-transform:uppercase;color:var(--gl);margin-bottom:.4cqw}
+.ct span{font-size:1.35cqw;font-weight:600;color:var(--c)}
+
+@page{size:1600px 900px;margin:0}
+@media print{
+  body{background:none;padding:0}
+  .deck{display:block}
+  .slide{width:1600px;height:900px;aspect-ratio:auto;border-radius:0;box-shadow:none;page-break-after:always;break-after:page}
+  .ph{background:none;outline:none}
+  .hint{display:none}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+.hint{max-width:1600px;width:100%;color:#cfd8c6;font-size:14px;line-height:1.5;margin:0 auto 4px}
+.hint b{color:#B9DA7E}
+/* deck 2: sem GA4/Clarity */
+.tools{display:grid;grid-template-columns:1fr 1fr;gap:2cqw}
+.tool{background:var(--w);border:1px solid var(--ln);border-radius:1.6cqw;padding:2.2cqw;display:flex;flex-direction:column;gap:1cqw}
+.tool .tm{align-self:flex-start;font-size:.95cqw;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--s);border-radius:99px;padding:.35cqw .9cqw}
+.tool h3{font-size:2.4cqw}
+.tool .what{font-size:1.45cqw;line-height:1.4;font-weight:600;color:var(--f)}
+.tool p{font-size:1.3cqw;line-height:1.45;color:var(--m)}
+.own{margin-top:2cqw;display:grid;grid-template-columns:4cqw 1fr;gap:1.6cqw;align-items:center;background:var(--f);color:var(--c);border-radius:1.4cqw;padding:1.6cqw 2cqw}
+.own .ic{width:4cqw;height:4cqw;border-radius:50%;background:var(--gl);display:grid;place-items:center;font-size:1.9cqw}
+.own b{font-family:"Inter Tight";font-size:1.7cqw;color:var(--gl);display:block;margin-bottom:.4cqw}
+.own p{font-size:1.3cqw;line-height:1.45;color:var(--s)}
+.own p b{display:inline;font-family:Inter;font-size:inherit;color:var(--c)}
+.lanes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.6cqw}
+.lane{border-radius:1.6cqw;padding:1.8cqw;display:flex;flex-direction:column;gap:1cqw}
+.lane>b{font-size:1cqw;letter-spacing:.08em;text-transform:uppercase;margin-bottom:.4cqw}
+.lane.you{background:var(--w);border:1px solid var(--ln)}
+.lane.you>b{color:var(--hl)}
+.lane.us{background:var(--f);color:var(--c)}
+.lane.us>b{color:var(--gl)}
+.chip{display:grid;grid-template-columns:auto 1fr;gap:1cqw;align-items:center;font-size:1.3cqw;line-height:1.35;font-weight:600;padding:1cqw 1.1cqw;border-radius:1cqw;background:var(--c)}
+.lane.us .chip{background:rgba(255,255,255,.08);grid-template-columns:1fr;font-weight:500}
+.chip i{font-style:normal;width:2.3cqw;height:2.3cqw;border-radius:50%;background:var(--hl);color:#fff;display:grid;place-items:center;font-family:"Inter Tight";font-weight:800;font-size:1.1cqw}
+.mails{align-self:center;background:var(--w);border:1px solid var(--ln);border-radius:1.6cqw;padding:2.2cqw;display:grid;gap:1.1cqw;max-width:46cqw;justify-self:end;width:100%;box-shadow:0 1.6cqw 3.2cqw -1.6cqw rgba(14,59,46,.35)}
+.mails .lbl{font-size:1cqw;letter-spacing:.08em;text-transform:uppercase;color:var(--gd)}
+.m{display:grid;grid-template-columns:3cqw 1fr;gap:1.2cqw;align-items:center;border-radius:1.1cqw;padding:1.1cqw 1.3cqw}
+.m span{width:3cqw;height:3cqw;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:800;font-size:1.4cqw}
+.m code{display:block;font-family:ui-monospace,Menlo,monospace;font-size:1.35cqw;font-weight:600;color:var(--f)}
+.m small{display:block;font-size:1.05cqw;color:var(--m);margin-top:.2cqw}
+.m.good{background:rgba(142,182,72,.12);border:1px solid rgba(142,182,72,.45)}.m.good span{background:var(--g)}
+.m.bad{background:#fbeee9;border:1px solid #f1c7b8}.m.bad span{background:#d0603a}.m.bad code{text-decoration:line-through;text-decoration-color:#d0603a}
+.tipm{font-size:1.1cqw;color:var(--m);text-align:center;margin-top:.4cqw}
+.bk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.6cqw}
+.bk>div{background:rgba(255,255,255,.06);border:1px solid rgba(217,225,206,.18);border-radius:1.4cqw;padding:1.8cqw;display:grid;gap:.7cqw;align-content:start}
+.bk span{width:3cqw;height:3cqw;border-radius:.8cqw;background:var(--g);color:var(--f);display:grid;place-items:center;font-family:"Inter Tight";font-weight:800;font-size:1.4cqw}
+.bk h3{color:var(--c);font-size:1.75cqw}
+.bk p{font-size:1.25cqw;line-height:1.45;color:var(--s)}
+.chk div.later{color:var(--s);opacity:.75;font-style:italic}
+.chk div.later:before{border-style:dashed}
+
+</style>
+</head>
+<body>
+<div class="deck">
+
+<p class="hint"><b>Primeiros passos · loja SEM Google Analytics e Clarity.</b> Troque os trechos destacados em verde. A Rumera cria as duas ferramentas e passa a chave (Administrador) para o e-mail da loja.</p>
+
+<!-- 01 Capa -->
+<section class="slide cover">
+  <img class="art" src="img/estrada.png" alt="">
+  <div class="in">
+    <div class="top">
+      <img class="logo" src="img/logo.png" alt="Rumera">
+      <div class="code"><span>Primeiros passos</span><span>10 minutos</span></div>
+    </div>
+    <div class="body">
+      <span class="k">Boas-vindas à Rumera</span>
+      <h1>Sua loja começa a mudar <em>hoje.</em></h1>
+      <p class="lead">Sua loja ainda não mede as visitas? Tudo bem: a gente monta tudo. Você só precisa fazer 5 passos simples.</p>
+    </div>
+  </div>
+  <div class="band">
+    <div><b>Loja</b><span class="ph">Lorem Ipsum</span></div>
+    <div><b>Pacote</b><span class="ph">Diagnóstico da loja</span></div>
+    <div><b>Sua consultora</b><span class="ph">Renata Rotta Lopes</span></div>
+    <div class="conf">Guia feito só<br>para a sua loja.</div>
+  </div>
+</section>
+
+<!-- 02 O que vamos montar -->
+<section class="slide"><div class="in center">
+  <div class="head"><span class="k">O que vamos montar para você</span><h2>Duas ferramentas grátis que vão contar a história da sua loja.</h2></div>
+  <div class="tools">
+    <div class="tool"><span class="tm">Grátis · do Google</span><h3>Google Analytics</h3><p class="what">Conta quantas pessoas entram, de onde vêm e quantas compram.</p><p>É como o placar do jogo: sem ele, a gente não sabe se a loja está ganhando ou perdendo.</p></div>
+    <div class="tool"><span class="tm">Grátis · da Microsoft</span><h3>Microsoft Clarity</h3><p class="what">Mostra onde as pessoas clicam, até onde rolam a página e onde desistem.</p><p>É como assistir à gravação do jogo: dá para ver exatamente onde a jogada deu errado.</p></div>
+  </div>
+  <div class="own"><span class="ic">🔑</span><div><b>As duas vão ser suas, não nossas.</b><p>A gente cria, configura e testa. Depois entrega a chave para você, como <b>Administrador</b>. Se um dia você trocar de consultoria, seus números continuam com você.</p></div></div>
+</div></div></section>
+
+<!-- 03 Como funciona -->
+<section class="slide"><div class="in">
+  <div class="head"><span class="k">Como funciona</span><h2>Você faz 5 passos. A gente faz o resto.</h2></div>
+  <div class="lanes">
+    <div class="lane you"><b>Hoje · você · 10 minutos</b>
+      <div class="chip"><i>1</i>Mandar o código da Shopify</div>
+      <div class="chip"><i>2</i>Aceitar o pedido (quando chegar o e-mail)</div>
+      <div class="chip"><i>3</i>Mandar o e-mail da loja</div>
+    </div>
+    <div class="lane us"><b>Em até 1 dia útil · a Rumera</b>
+      <div class="chip">Cria o Google Analytics com o nome da loja</div>
+      <div class="chip">Cria o Clarity e liga os dois na loja</div>
+      <div class="chip">Conta vendas e contatos e testa tudo</div>
+    </div>
+    <div class="lane you"><b>Quando a gente avisar · você · 5 minutos</b>
+      <div class="chip"><i>4</i>Abrir o Google Analytics</div>
+      <div class="chip"><i>5</i>Aceitar o convite do Clarity</div>
+    </div>
+  </div>
+  <div class="note"><span class="ic">!</span><p>O relógio do projeto começa <b>quando os passos 1 a 3 chegam</b>. Os passos 4 e 5 você faz com calma, depois.</p></div>
+</div></section>
+
+<!-- 04 Passo 1 -->
+<section class="slide"><div class="in">
+  <div class="prog"><div class="grp on">Shopify <i class="cur">1</i><i>2</i></div><span class="sep"></span><div class="grp">E-mail <i>3</i></div><span class="sep"></span><div class="grp">Convites <i>4</i><i>5</i></div><span class="pn">Passo 1 de 5</span></div>
+  <div class="step">
+    <div class="txt">
+      <span class="k">Shopify</span>
+      <h2>Copie o seu código de 4 números.</h2>
+      <p class="path">⚙ Configurações <em>›</em> Usuários <em>›</em> Segurança</p>
+      <ol class="do">
+        <li><span>No painel da Shopify, clique na <b>engrenagem ⚙ Configurações</b>, lá embaixo à esquerda.</span></li>
+        <li><span>Clique em <b>Usuários</b> e depois em <b>Segurança</b>.</span></li>
+        <li><span>Desça até <b>Colaboradores</b>. Copie os 4 números e <b>mande agora</b> pra gente no WhatsApp.</span></li>
+      </ol>
+      <p class="why"><b>Pra que serve?</b> O código é como a senha do portão: só quem tem ele consegue pedir para entrar.</p>
+      <p class="ok"><span><b>Deu certo se</b> você mandou os 4 números. Com eles, a gente envia o pedido do passo 2.</span></p>
+    </div>
+    <div class="frame"><div class="bar"><i></i><i></i><i></i><span>Shopify › Configurações › Usuários › Segurança</span></div>
+      <div class="pic"><img src="img/anot-shopify-codigo.jpg" alt="Tela Segurança da Shopify, com o código de colaborador"></div></div>
+  </div>
+</div></section>
+
+<!-- 05 Passo 2 -->
+<section class="slide"><div class="in">
+  <div class="prog"><div class="grp on">Shopify <i class="ok">✓</i><i class="cur">2</i></div><span class="sep"></span><div class="grp">E-mail <i>3</i></div><span class="sep"></span><div class="grp">Convites <i>4</i><i>5</i></div><span class="pn">Passo 2 de 5</span></div>
+  <div class="step">
+    <div class="txt">
+      <span class="k">Shopify · quando chegar o e-mail</span>
+      <h2>Aceite o pedido da Rumera.</h2>
+      <p class="path">⚙ Configurações <em>›</em> Usuários</p>
+      <ol class="do">
+        <li><span>Depois que a gente recebe o código, chega um <b>e-mail da Shopify</b>: “Solicitação de acesso à loja de Rumera”.</span></li>
+        <li><span>Clique em <b>Ver solicitação</b>. (Ou abra <b>Configurações › Usuários</b> e clique no pedido.)</span></li>
+        <li><span>Confira se as permissões batem com a lista verde e clique em <b>Aceitar</b>.</span></li>
+      </ol>
+      <div class="perm">
+        <div class="yes"><b>Pode liberar</b>Loja virtual, Produtos, Arquivos, Descontos, Relatórios, Apps, Checkout e <u>Eventos do cliente</u></div>
+        <div class="no"><b>Deixe de fora</b>Financeiro, Pagamentos e dados dos seus clientes</div>
+      </div>
+      <p class="ok"><span><b>Deu certo se</b> aparece “Rumera Collaborator” na lista de usuários.</span></p>
+    </div>
+    <div class="frame"><div class="bar"><i></i><i></i><i></i><span>Shopify › Configurações › Usuários</span></div>
+      <div class="pic"><img src="img/anot-shopify-usuarios.jpg" alt="Tela Usuários da Shopify, onde o pedido aparece"></div></div>
+  </div>
+</div></section>
+
+<!-- 06 Passo 3 -->
+<section class="slide"><div class="in">
+  <div class="prog"><div class="grp">Shopify <i class="ok">✓</i><i class="ok">✓</i></div><span class="sep"></span><div class="grp on">E-mail <i class="cur">3</i></div><span class="sep"></span><div class="grp">Convites <i>4</i><i>5</i></div><span class="pn">Passo 3 de 5</span></div>
+  <div class="step">
+    <div class="txt">
+      <span class="k">E-mail da loja</span>
+      <h2>Mande pra gente o <span class="nw">e-mail</span> que vai ser o “dono”.</h2>
+      <ol class="do">
+        <li><span>Escolha um <b>e-mail da loja</b>, não o seu pessoal. Veja os exemplos ao lado.</span></li>
+        <li><span>Ele precisa entrar no Google. Se for Gmail, já entra.</span></li>
+        <li><span>Não é Gmail? Entre em <b>accounts.google.com</b>, clique em <b>Criar conta</b> e escolha <b>“Usar meu endereço de e-mail atual”</b>.</span></li>
+      </ol>
+      <p class="why"><b>Por que da loja?</b> Se alguém sair da sua equipe, os números não vão embora junto.</p>
+      <p class="ok"><span><b>Deu certo se</b> você mandou o e-mail pra gente no WhatsApp.</span></p>
+    </div>
+    <div class="mails">
+      <b class="lbl">Qual e-mail usar?</b>
+      <div class="m good"><span>✓</span><div><code>marketing@sualoja.com.br</code><small>E-mail geral da loja. O melhor!</small></div></div>
+      <div class="m good"><span>✓</span><div><code>sualoja.contato@gmail.com</code><small>Gmail criado só para a loja. Também serve.</small></div></div>
+      <div class="m bad"><span>✕</span><div><code>maria.silva@gmail.com</code><small>E-mail pessoal de alguém da equipe. Evite.</small></div></div>
+      <p class="tipm">Você não precisa mandar <b>senha</b> nenhuma. Só o endereço.</p>
+    </div>
+  </div>
+</div></section>
+
+<!-- 07 Bastidores -->
+<section class="slide dark"><div class="in center">
+  <div class="head"><span class="k">Enquanto isso, nos bastidores</span><h2>O que a Rumera faz em até 1 dia útil.</h2></div>
+  <div class="bk">
+    <div><span>1</span><h3>Cria o Google Analytics</h3><p>Com o nome da sua loja, em reais e no horário de Brasília.</p></div>
+    <div><span>2</span><h3>Liga na sua loja</h3><p>Pelo próprio sistema da Shopify. Não deixa a loja mais lenta.</p></div>
+    <div><span>3</span><h3>Ensina o que contar</h3><p>Visitas, produtos vistos, sacola, compras e pedidos de contato.</p></div>
+    <div><span>4</span><h3>Cria o Clarity</h3><p>E liga os dois juntos, para ver números e comportamento lado a lado.</p></div>
+    <div><span>5</span><h3>Testa tudo</h3><p>Fazemos uma visita de teste e conferimos se cada clique foi contado.</p></div>
+    <div><span>6</span><h3>Passa a chave</h3><p>Colocamos o e-mail da sua loja como Administrador e avisamos você.</p></div>
+  </div>
+</div></section>
+
+<!-- 08 Passo 4 -->
+<section class="slide"><div class="in">
+  <div class="prog"><div class="grp">Shopify <i class="ok">✓</i><i class="ok">✓</i></div><span class="sep"></span><div class="grp">E-mail <i class="ok">✓</i></div><span class="sep"></span><div class="grp on">Convites <i class="cur">4</i><i>5</i></div><span class="pn">Passo 4 de 5</span></div>
+  <div class="step">
+    <div class="txt">
+      <span class="k">Google Analytics · quando a gente avisar</span>
+      <h2>Abra o seu Google Analytics.</h2>
+      <p class="path">E-mail do Google <em>›</em> analytics.google.com</p>
+      <ol class="do">
+        <li><span>Chega um <b>e-mail do Google</b>: “Você recebeu acesso a uma propriedade…”.</span></li>
+        <li><span>Entre em <b>analytics.google.com</b> com o <b>e-mail da loja</b> (o do passo 3).</span></li>
+        <li><span>Confira se o <b>nome da sua loja</b> aparece no topo da tela.</span></li>
+      </ol>
+      <p class="why"><b>Não precisa mexer em nada.</b> É só para você ter certeza de que a chave está com você.</p>
+      <p class="ok"><span><b>Deu certo se</b> o nome da sua loja aparece no topo, como no exemplo.</span></p>
+    </div>
+    <div class="frame"><div class="bar"><i></i><i></i><i></i><span>analytics.google.com</span></div>
+      <div class="pic"><img src="img/anot-ga4-nome.jpg" alt="Google Analytics com o nome da loja no topo"></div></div>
+  </div>
+</div></section>
+
+<!-- 09 Passo 5 -->
+<section class="slide"><div class="in">
+  <div class="prog"><div class="grp">Shopify <i class="ok">✓</i><i class="ok">✓</i></div><span class="sep"></span><div class="grp">E-mail <i class="ok">✓</i></div><span class="sep"></span><div class="grp on">Convites <i class="ok">✓</i><i class="cur">5</i></div><span class="pn">Passo 5 de 5</span></div>
+  <div class="step">
+    <div class="txt">
+      <span class="k">Clarity · quando a gente avisar</span>
+      <h2>Aceite o convite do Clarity.</h2>
+      <p class="path">E-mail da Microsoft <em>›</em> Join <em>›</em> Entrar com Google</p>
+      <ol class="do">
+        <li><span>Abra o e-mail da Microsoft <b>“Invitation … to join Clarity project”</b> (vem em inglês).</span></li>
+        <li><span>Clique em <b>Join</b> e entre com o botão <b>Google</b>, usando o <b>e-mail da loja</b>.</span></li>
+        <li><span>Veja o quadrinho com o <b>nome e o endereço da sua loja</b>. Pronto, acabou!</span></li>
+      </ol>
+      <p class="why"><b>Dica:</b> as gravações começam a aparecer algumas horas depois que a gente liga o Clarity.</p>
+      <p class="ok"><span><b>Deu certo se</b> o quadrinho da sua loja aparece, como no exemplo.</span></p>
+    </div>
+    <div class="frame"><div class="bar"><i></i><i></i><i></i><span>clarity.microsoft.com › Meus projetos</span></div>
+      <div class="pic"><img src="img/anot-clarity-projeto.jpg" alt="Clarity com o projeto da loja"></div></div>
+  </div>
+</div></section>
+
+<!-- 10 Segurança -->
+<section class="slide dark"><div class="in center">
+  <div class="head"><span class="k">Seus acessos estão seguros</span><h2>Nossas 4 promessas para a sua loja.</h2></div>
+  <div class="vals">
+    <div class="val"><span class="ic">1</span><div><h3>A chave é sua</h3><p>O Google Analytics e o Clarity ficam no e-mail da sua loja, como Administrador.</p></div></div>
+    <div class="val"><span class="ic">2</span><div><h3>Nada vai ao ar sem o seu ok</h3><p>Mexemos numa cópia da sua loja. Você vê como ficou por um link e só publica se gostar.</p></div></div>
+    <div class="val"><span class="ic">3</span><div><h3>Só o que precisamos</h3><p>Nada de senha, dinheiro, pagamentos ou dados dos seus clientes.</p></div></div>
+    <div class="val"><span class="ic">4</span><div><h3>A gente sai no final</h3><p>Quando o projeto acaba, diminuímos ou removemos nosso acesso e avisamos por escrito.</p></div></div>
+  </div>
+</div></section>
+
+<!-- 11 Fim -->
+<section class="slide dark end"><div class="in">
+  <img class="logo" src="img/logo-negativo.png" alt="Rumera">
+  <div class="endg">
+    <div style="display:grid;gap:2cqw">
+      <span class="k">Último passo de hoje</span>
+      <h2>Fez os passos 1 a 3? <em>Manda um oi pra gente.</em></h2>
+      <div class="msg"><small>Copie e mande no WhatsApp</small>“Pronto! Aceitei o pedido. E-mail da loja: ____”</div>
+      <p class="lead">Em até 1 dia útil a gente monta tudo, avisa você para os passos 4 e 5 e marca a primeira conversa.</p>
+    </div>
+    <div class="chk"><b>Antes de mandar, confira</b>
+      <div>Mandei o código da Shopify na hora (passo 1)</div>
+      <div>Aceitei o pedido quando o e-mail chegou (passo 2)</div>
+      <div>Escolhi o e-mail da loja (passo 3)</div>
+      <div class="later">Depois: abrir o Google Analytics e aceitar o Clarity (passos 4 e 5)</div>
+    </div>
+  </div>
+  <div class="ct">
+    <div><b>WhatsApp</b><span>(11) 99535-9553</span></div>
+    <div><b>E-mail</b><span>contato@rumera.com.br</span></div>
+    <div><b>Site</b><span>rumera.com.br</span></div>
+    <div><b>Empresa</b><span>RW Serviços · Jundiaí/SP</span></div>
+  </div>
+</div></section>
+
+</div>
+</body>
+</html>

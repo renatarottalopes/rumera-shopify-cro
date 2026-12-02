@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>We got your free X-ray request</title>
+</head>
+<body style="margin:0;padding:0;background:#F7F6F1;">
+{{ open_tracking_block }}
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#F7F6F1;">
+<tr><td align="center" style="padding:24px 12px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:560px;background:#ffffff;border-radius:12px;font-family:Arial,Helvetica,sans-serif;color:#0E3B2E;">
+  <tr><td style="padding:28px 28px 0;">
+    <a href="https://rumera.com.br/en" style="text-decoration:none;"><img src="https://cdn.shopify.com/s/files/1/0800/5281/3929/files/rumera-logo.png" alt="Rumera" width="140" style="display:block;width:140px;height:auto;border:0;"></a>
+  </td></tr>
+  <tr><td style="padding:20px 28px 0;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="background:#0E3B2E;border-radius:10px;padding:26px 24px;">
+      <p style="margin:0 0 8px;font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#B9DA7E;">Free X-ray</p>
+      <p style="margin:0;font-size:24px;line-height:1.25;font-weight:700;color:#F7F6F1;">We got your request. Rumera takes it from here.</p>
+    </td></tr></table>
+  </td></tr>
+  <tr><td style="padding:24px 28px 0;font-size:16px;line-height:1.55;">
+    <p style="margin:0 0 12px;">Hi{% if customer.first_name != blank %} {{ customer.first_name }}{% endif %}!</p>
+    <p style="margin:0;color:#3d5148;">Thanks for telling us about your store. The X-ray is a <b style="color:#0E3B2E;">PDF document with 3 fixes</b> for your best-selling page, ranked by impact.</p>
+  </td></tr>
+  <tr><td style="padding:20px 28px 0;">
+    <p style="margin:0 0 12px;font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#4f7d1c;">What happens next</p>
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+      <tr>
+        <td width="38" valign="top" style="padding:0 10px 14px 0;"><div style="width:28px;height:28px;line-height:28px;border-radius:14px;background:#8EB648;color:#0E3B2E;text-align:center;font-weight:700;font-size:14px;">1</div></td>
+        <td valign="top" style="padding:0 0 14px;font-size:15px;line-height:1.5;"><b>Rumera replies within 1 business day</b><br><span style="color:#55665C;">to confirm your spot and tell you when the PDF arrives. There are 4 spots per week.</span></td>
+      </tr>
+      <tr>
+        <td width="38" valign="top" style="padding:0 10px 14px 0;"><div style="width:28px;height:28px;line-height:28px;border-radius:14px;background:#8EB648;color:#0E3B2E;text-align:center;font-weight:700;font-size:14px;">2</div></td>
+        <td valign="top" style="padding:0 0 14px;font-size:15px;line-height:1.5;"><b>We review your store from the outside</b><br><span style="color:#55665C;">the way a shopper sees it. No password or access needed for the X-ray.</span></td>
+      </tr>
+      <tr>
+        <td width="38" valign="top" style="padding:0 10px 4px 0;"><div style="width:28px;height:28px;line-height:28px;border-radius:14px;background:#8EB648;color:#0E3B2E;text-align:center;font-weight:700;font-size:14px;">3</div></td>
+        <td valign="top" style="padding:0 0 4px;font-size:15px;line-height:1.5;"><b>You get the PDF at this email</b><br><span style="color:#55665C;">and decide in your own time. Free, no commitment.</span></td>
+      </tr>
+    </table>
+  </td></tr>
+  <tr><td style="padding:20px 28px 0;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="background:#F7F6F1;border:1px solid #DCE3D3;border-radius:10px;padding:18px 20px;">
+      <p style="margin:0 0 6px;font-size:15px;font-weight:700;">Want to get a head start?</p>
+      <p style="margin:0 0 14px;font-size:14px;line-height:1.5;color:#55665C;">Reply to this email and tell us which page you think holds back sales the most. Or message us on WhatsApp.</p>
+      <a href="https://wa.me/5511995359553?text=Hi%2C%20I%20requested%20the%20free%20X-ray%20from%20Rumera" style="display:inline-block;background:#0E3B2E;color:#ffffff;font-weight:700;font-size:14px;text-decoration:none;padding:11px 18px;border-radius:8px;">Message us on WhatsApp</a>
+    </td></tr></table>
+  </td></tr>
+  <tr><td style="padding:24px 28px 0;font-size:14px;line-height:1.5;color:#55665C;">
+    <p style="margin:0;">Meanwhile, see <a href="https://rumera.com.br/en#pacotes" style="color:#0E3B2E;font-weight:700;">Rumera's packages and pricing</a>.</p>
+    <p style="margin:14px 0 0;">Renata, Rumera</p>
+  </td></tr>
+  <tr><td style="padding:24px 28px 28px;">
+    <p style="margin:0;padding-top:16px;border-top:1px solid #DCE3D3;font-size:12px;line-height:1.5;color:#7a8a80;">You received this email because you requested a free X-ray at rumera.com.br. Don't want emails from Rumera anymore? <a href="{{ unsubscribe_link }}" style="color:#7a8a80;">Unsubscribe</a>.</p>
+  </td></tr>
+</table>
+</td></tr>
+</table>
+</body>
+</html>

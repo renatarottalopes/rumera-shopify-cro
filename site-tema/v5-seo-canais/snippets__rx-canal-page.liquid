@@ -1,0 +1,228 @@
+{%- comment -%} Rumera Canais · landing "Site para canal do YouTube" (PT/EN, rodapé próprio). Criado 18/11/2026. Linha da Rumera fora do Shopify. Form de contato (e-mail para a loja) com tag site-canal para o pixel GA4 separar o lead. {%- endcomment -%}
+{%- assign rt = routes.root_url -%}{%- if rt == '/' -%}{%- assign rt = '' -%}{%- endif -%}
+{%- assign wa = 'https://wa.me/5511995359553?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Rumera%20e%20quero%20um%20site%20para%20o%20meu%20canal%20do%20YouTube.' -%}
+{%- assign wa_en = 'https://wa.me/5511995359553?text=Hi%21%20I%20found%20Rumera%20and%20I%20want%20a%20website%20for%20my%20YouTube%20channel.' -%}
+{% render 'rx-home-css' %}
+<style>
+.rx-cn-brand{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--rx-gl)}
+.rx-cn-brand b{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:8px;background:#FF3D3D;color:#fff;font-size:12px}
+.rx-cn-brand small{font-weight:600;letter-spacing:.02em;text-transform:none;color:rgba(217,225,206,.75)}
+.rx-cn-hero h1{font-size:clamp(38px,4.6vw,64px);margin-top:18px}
+.rx-cn-ck{display:flex;flex-wrap:wrap;gap:8px 18px;margin:22px 0 0;padding:0;list-style:none;font-size:14px;color:var(--rx-s)}
+.rx-cn-ck li:before{content:"✓ ";color:var(--rx-g);font-weight:700}
+.rx-cn-mcta{display:none}
+.rx-cn-not{margin-top:18px;font-size:13px;line-height:1.5;color:rgba(217,225,206,.7);max-width:520px}
+.rx-cn-chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px;padding:0;list-style:none}
+.rx-cn-chips li{padding:10px 16px;border-radius:999px;background:#fff;border:1px solid var(--rx-ln);font-weight:600;font-size:15px}
+.rx-ig{list-style:none;margin:44px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.rx-ig-t{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-areas:"i b" "l l" "s s";align-items:center;column-gap:12px;row-gap:4px;padding:22px 22px 20px;border-radius:var(--rx-r);background:#fff;border:1px solid var(--rx-ln)}
+.rx-ig-t svg{grid-area:i;width:40px;height:40px;padding:9px;border-radius:12px;background:rgba(142,182,72,.16);fill:none;stroke:#4f7d1c;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.rx-ig-t span{grid-area:l;margin-top:14px;font-weight:700;font-size:17px;line-height:1.25;color:#0E3B2E}
+.rx-ig-t small{grid-area:s;font-size:14px;line-height:1.4;color:rgba(14,59,46,.66)}
+.rx-ig-t.hot{background:#0E3B2E;border-color:#0E3B2E}
+.rx-ig-t.hot span{color:#F7F6F1}
+.rx-ig-t.hot small{color:rgba(217,225,206,.75)}
+.rx-ig-t.hot svg{background:rgba(142,182,72,.22);stroke:#C6E58C}
+.rx-cn-case{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:40px;align-items:center;margin-top:40px}
+.rx-cn-shots{position:relative;padding:0 6% 48px 0}
+.rx-cn-shots .d{display:block;width:100%;border-radius:18px;border:1px solid rgba(217,225,206,.18);box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.rx-cn-shots .m{position:absolute;right:0;bottom:0;width:27%;height:auto;filter:drop-shadow(0 18px 30px rgba(0,0,0,.45))}
+.rx-cn-case ul{margin:18px 0 0;padding:0;list-style:none;display:grid;gap:10px}
+.rx-cn-case li{padding-left:26px;position:relative;line-height:1.45;color:var(--rx-s)}
+.rx-cn-case li:before{content:"✓";position:absolute;left:0;color:var(--rx-g);font-weight:700}
+.rx-cn-case .rx-btn{margin-top:26px}
+.rx-cn-price{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:40px;max-width:860px}
+.rx-cn-price .rx-p{display:flex;flex-direction:column}
+.rx-cn-price .rx-p ul{flex:1}
+.rx-cn-q{max-width:820px;margin:40px auto 0;display:grid;gap:10px}
+.rx-cn-q details{background:#fff;border:1px solid var(--rx-ln);border-radius:16px;padding:16px 20px}
+.rx-cn-q summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.rx-cn-q summary::-webkit-details-marker{display:none}
+.rx-cn-q details[open] summary i{transform:rotate(45deg)}
+.rx-cn-q summary i{font-style:normal;transition:transform .2s}
+.rx-cn-q p{margin:10px 0 0;line-height:1.55}
+@media(max-width:900px){.rx-ig{grid-template-columns:repeat(2,minmax(0,1fr))}.rx-cn-case{grid-template-columns:minmax(0,1fr);gap:48px}.rx-cn-mcta{display:inline-flex;margin-top:20px}}
+@media(max-width:640px){.rx-cn-price{grid-template-columns:minmax(0,1fr)}.rx-ig{gap:10px}.rx-ig-t{padding:16px 14px;grid-template-columns:minmax(0,1fr);grid-template-areas:"i" "l" "s"}.rx-ig-t span{margin-top:10px;font-size:15px}.rx-ig-t small{font-size:13px}.rx-cn-shots{padding:0 10% 64px 0}.rx-cn-shots .m{width:36%}}
+.rx-ft,.rx-bar{display:none!important}
+.rx-cnf{background:#082A20;color:#D9E1CE;padding-block:56px 32px;padding-inline:max(20px,env(safe-area-inset-left))}
+.rx-cnf-w{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:32px}
+.rx-cnf .b{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;color:#F7F6F1}
+.rx-cnf .b i{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:8px;background:#FF3D3D;color:#fff;font-size:12px;font-style:normal}
+.rx-cnf p{margin:12px 0 0;font-size:14px;line-height:1.55;color:rgba(217,225,206,.75);max-width:340px}
+.rx-cnf h4{margin:0 0 12px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--rx-gl)}
+.rx-cnf ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:14px}
+.rx-cnf a{color:#F7F6F1;text-decoration:none}.rx-cnf a:hover{text-decoration:underline}
+.rx-cnf-bt{max-width:1200px;margin:40px auto 0;padding-top:20px;border-top:1px solid rgba(217,225,206,.14);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:12px;color:rgba(217,225,206,.6)}
+.rx-cnf-bt ul{display:flex;flex-wrap:wrap;gap:6px 16px}
+.rx-cnf-bt a{color:rgba(217,225,206,.75)}
+@media(max-width:760px){.rx-cnf-w{grid-template-columns:minmax(0,1fr)}.rx-cnf{padding-bottom:110px}}
+@media(max-width:640px){.rx-cn-brand{flex-wrap:wrap;row-gap:4px}.rx-cn-brand small{flex-basis:100%;padding-left:36px}}
+</style>
+{%- if request.locale.iso_code == 'en' -%}
+<div class="rx rx-page" lang="en">
+<section class="rx-hero rx-dark rx-cn-hero" id="topo"><div class="rx-w rx-hero-g">
+<div>
+<span class="rx-cn-brand"><b aria-hidden="true">▶</b>Rumera Channels <small>· a Rumera project for YouTube creators</small></span>
+<h1>Your YouTube channel's website, <em>streaming style<svg viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M2 14 C 60 4, 140 4, 298 12" fill="none" stroke="#8EB648" stroke-width="5" stroke-linecap="round"/></svg></em>.</h1>
+<p class="rx-lead">For YouTubers and content creators: your videos organized on a website with your brand, a page for every video, subtitles in other languages and ad spaces. For gaming, cooking, education, music, podcast or vlog channels.</p>
+<a class="rx-btn rx-btn-lime rx-cn-mcta" href="#orcamento">Get a quote <span aria-hidden="true">↓</span></a>
+<ul class="rx-cn-ck"><li>From $1,290</li><li>Updates at $29 each</li><li>Live example: REDE VIRTUAL</li></ul>
+<div class="rx-hero-alt"><a class="rx-btn rx-btn-ghost" href="#case">See the example <span class="rx-ar">→</span></a><a class="rx-lk" href="{{ wa_en }}" target="_blank" rel="noopener">or chat on WhatsApp</a></div>
+</div>
+<div class="rx-rxc" id="orcamento"><div class="rx-rxc-h"><span class="rx-rxc-tag">Free quote</span><b>Tell us about your channel</b><small>Rumera replies within 1 business day with what goes into your site and the timeline.</small></div>
+{%- form 'contact', id: 'rx-canal-form-en' -%}
+{%- if form.posted_successfully? -%}<p class="rx-ok" role="status">Request received! Rumera will reply to your email within 1 business day.</p>{%- else -%}
+<input type="hidden" name="contact[tags]" value="site-canal,canal-page,canal-en"><input type="hidden" name="contact[Assunto]" value="Website for a YouTube channel (EN)">
+<div class="rx-rxc-g"><label for="cn-nome-en">Your name<input id="cn-nome-en" type="text" name="contact[name]" autocomplete="name" required></label><label for="cn-mail-en">Your email<input id="cn-mail-en" type="email" name="contact[email]" autocomplete="email" required></label><label class="rx-full" for="cn-canal-en">Your channel link<input id="cn-canal-en" type="url" pattern="https?://(www\.|m\.)?(youtube\.com|youtu\.be)/.+" name="contact[Canal]" placeholder="https://www.youtube.com/@yourchannel" title="Paste your YouTube channel link (youtube.com/...)" required></label><label class="rx-full" for="cn-msg-en">What you want on the site (optional)<textarea id="cn-msg-en" name="contact[body]" rows="2" placeholder="E.g.: a page per series, English subtitles, ad spaces."></textarea></label><button class="rx-btn rx-btn-lime rx-full" type="submit">Get a quote <span class="rx-ar">→</span></button></div>
+{%- if form.errors -%}<p class="rx-ok" role="alert">Please check the fields and try again.</p>{%- endif -%}
+{%- endif -%}
+{%- endform -%}
+<div class="rx-rxc-n"><span>No cost, no commitment</span><span>Reply within 1 business day</span></div></div>
+</div></section>
+
+<section class="rx-sec"><div class="rx-w">
+<div data-rx><span class="rx-k">Who it's for</span><h2 class="rx-h2">Your channel deserves a home<br>beyond YouTube.</h2></div>
+<ul class="rx-cn-chips" data-rx><li>Gaming</li><li>Cooking</li><li>Education</li><li>Music</li><li>Podcast</li><li>Vlog</li><li>Series and soap operas</li></ul>
+<div class="rx-pb-g">
+<div class="rx-pb" data-rx><span class="rx-n">01</span><h3>Your videos, your way</h3><p>On YouTube, the algorithm decides what shows up. On your site, you organize by series, topic or season.</p></div>
+<div class="rx-pb" data-rx><span class="rx-n">02</span><h3>Audiences abroad</h3><p>Subtitles in other languages open your channel to people who don't speak Portuguese.</p></div>
+<div class="rx-pb" data-rx><span class="rx-n">03</span><h3>One more revenue stream</h3><p>Ad spaces on the site add to what the channel already earns on YouTube.</p></div>
+</div></div></section>
+
+<section class="rx-sec" style="padding-top:0"><div class="rx-w">
+<div class="rx-head" data-rx><div><span class="rx-k">What you get</span><h2 class="rx-h2">A website that feels<br>like a streaming platform.</h2></div><p class="rx-lead" style="max-width:380px">Built for your channel, with your brand, working on mobile and desktop.</p></div>
+<ul class="rx-ig" aria-label="What goes into the channel website">
+<li class="rx-ig-t hot" data-rx><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 3 8l9 5 9-5z"/><path d="m3 13 9 5 9-5"/></svg><span>Your brand</span><small>channel name, colors and logo across the whole site</small></li>
+<li class="rx-ig-t" data-rx><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3z"/></svg><span>A page for every video</span><small>with a description Google can find</small></li>
+<li class="rx-ig-t" data-rx><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 11h4M7 15h7M14 11h3"/></svg><span>Subtitles in other languages</span><small>to reach audiences abroad</small></li>
+<li class="rx-ig-t" data-rx><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 14h8"/></svg><span>Ad spaces</span><small>one more revenue stream</small></li>
+</ul>
+</div></section>
+
+<section class="rx-sec rx-dark" id="case"><div class="rx-w">
+<div data-rx><span class="rx-k">Live example</span><h2 class="rx-h2">REDE VIRTUAL:<br>an online TV network built by Rumera.</h2></div>
+<div class="rx-cn-case">
+<div class="rx-cn-shots" data-rx><img class="d" src="{{ 'rede-virtual-home.jpg' | file_url }}" alt="REDE VIRTUAL website home page featuring a series" width="1200" height="667" loading="lazy"><img class="m" src="{{ 'rede-virtual-mobile-mock.webp' | file_url }}" alt="REDE VIRTUAL website on a phone" width="608" height="1059" loading="lazy"></div>
+<div data-rx><p class="rx-lead">REDE VIRTUAL publishes soap operas, series, films and music made with artificial intelligence on YouTube. The website brings it all together like a streaming platform.</p>
+<ul><li>A page for every soap opera, series and film</li><li>Highlights and a "Top 5" on the home page</li><li>An app to install on the phone</li><li>Members area with avatar, quiz and ratings</li><li>Contact and new-author forms</li></ul>
+<a class="rx-btn rx-btn-lime" href="https://redevirtualia.com.br/" target="_blank" rel="noopener">See the live site <span class="rx-ar">↗</span></a></div>
+</div>
+<p class="rx-lead" style="margin-top:56px;font-size:15px;max-width:640px">Features like the app, members area and quiz are scoped in the quote, based on what your channel needs.</p>
+</div></section>
+
+<section class="rx-sec rx-pk" id="precos"><div class="rx-w">
+<div class="rx-head" data-rx><div><span class="rx-k">Pricing</span><h2 class="rx-h2">Clear pricing,<br>no required monthly fee.</h2></div><p class="rx-lead" style="max-width:420px">You pay for the build once. After that, only the updates you ask for. Prices in US dollars.</p></div>
+<div class="rx-cn-price">
+<article class="rx-p rx-hot" data-rx><span class="rx-chip" style="background:rgba(142,182,72,.2);color:#F7F6F1">Build</span><h3>Your channel's website</h3><p class="rx-p-for"><span>For when</span>you want your channel on a site with your brand.</p><div class="rx-pr"><small style="font-size:16px;font-weight:600">from </small>$1,290</div><ul><li>Website with your brand</li><li>A page for every video</li><li>Subtitles in other languages</li><li>Ad spaces</li></ul><div class="rx-act"><a class="rx-btn rx-btn-lime" href="#orcamento">Get a quote</a><a class="rx-dt" href="{{ wa_en }}" target="_blank" rel="noopener" style="color:var(--rx-gl)">WhatsApp</a></div></article>
+<article class="rx-p" data-rx><span class="rx-chip">After launch</span><h3>Update</h3><p class="rx-p-for"><span>For when</span>you want to change or add something on the site.</p><div class="rx-pr">$29<small style="font-size:16px;font-weight:600"> each</small></div><ul><li>You only ask when you need it</li><li>What each update covers is agreed upfront</li></ul><div class="rx-act"><a class="rx-btn rx-btn-dark" href="{{ wa_en }}" target="_blank" rel="noopener">Chat on WhatsApp</a></div></article>
+</div></div></section>
+
+<section class="rx-sec" style="padding-top:0"><div class="rx-w">
+<div data-rx style="text-align:center"><span class="rx-k">FAQ</span><h2 class="rx-h2">Before you start.</h2></div>
+<div class="rx-cn-q" data-rx>
+<details><summary>Does it work for any kind of channel?<i>+</i></summary><p>Yes: gaming, cooking, education, music, podcast, vlog, soap operas and series. The site adapts to the way your channel organizes its videos.</p></details>
+<details><summary>What is a $29 update?<i>+</i></summary><p>Each change or addition you ask for after the site is live. Before we start, Rumera agrees with you on what each update covers.</p></details>
+<details><summary>Is there a monthly fee?<i>+</i></summary><p>The build is paid once. Updates are paid only when you ask for them. Domain and hosting costs are agreed in the quote.</p></details>
+<details><summary>How do I pay?<i>+</i></summary><p>Prices are in US dollars. Tell us where you are in the quote form and Rumera will reply with the payment options for your country.</p></details>
+</div></div></section>
+
+<section class="rx-sec rx-end rx-dark"><div class="rx-w">
+<div data-rx><span class="rx-k">Next step</span><h2>Take your channel to a site of its own.</h2><p class="rx-lead">Pick the path that suits you best.</p></div>
+<div class="rx-paths">
+<a class="rx-path" href="#orcamento" data-rx><b>Get a quote</b><span>Tell us about the channel and get the proposal by email.</span><em>Ask now →</em></a>
+<a class="rx-path" href="{{ wa_en }}" target="_blank" rel="noopener" data-rx><b>Chat on WhatsApp</b><span>Ask Rumera your questions directly.</span><em>Open chat →</em></a>
+<a class="rx-path" href="https://redevirtualia.com.br/" target="_blank" rel="noopener" data-rx><b>See the example</b><span>The REDE VIRTUAL website, built by Rumera.</span><em>Open the site ↗</em></a>
+</div></div></section>
+</div>
+{%- else -%}
+<div class="rx rx-page">
+<section class="rx-hero rx-dark rx-cn-hero" id="topo"><div class="rx-w rx-hero-g">
+<div>
+<span class="rx-cn-brand"><b aria-hidden="true">▶</b>Rumera Canais <small>· um projeto da Rumera para quem cria no YouTube</small></span>
+<h1>O site do seu canal do YouTube, <em>com cara de streaming<svg viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M2 14 C 60 4, 140 4, 298 12" fill="none" stroke="#8EB648" stroke-width="5" stroke-linecap="round"/></svg></em>.</h1>
+<p class="rx-lead">Para youtubers e criadores de conteúdo: seus vídeos organizados num site com a sua marca, uma página para cada vídeo, legendas em outros idiomas e espaços para anúncios. Para canais de games, culinária, educação, música, podcast ou vlog.</p>
+<a class="rx-btn rx-btn-lime rx-cn-mcta" href="#orcamento">Pedir orçamento <span aria-hidden="true">↓</span></a>
+<ul class="rx-cn-ck"><li>Criação a partir de R$ 5.000</li><li>Atualizações por R$ 100 cada</li><li>Exemplo no ar: REDE VIRTUAL</li></ul>
+<div class="rx-hero-alt"><a class="rx-btn rx-btn-ghost" href="#case">Ver o exemplo <span class="rx-ar">→</span></a><a class="rx-lk" href="{{ wa }}" target="_blank" rel="noopener">ou fale no WhatsApp</a></div>
+<p class="rx-cn-not">Não é Shopify: a Rumera Canais faz o site do canal. As lojas Shopify continuam nos <a href="{{ rt }}/#pacotes" style="color:var(--rx-gl)">pacotes da Rumera</a>.</p>
+</div>
+<div class="rx-rxc" id="orcamento"><div class="rx-rxc-h"><span class="rx-rxc-tag">Orçamento sem custo</span><b>Conte sobre o seu canal</b><small>A Rumera responde em até 1 dia útil com o que entra no seu site e o prazo.</small></div>
+{%- form 'contact', id: 'rx-canal-form' -%}
+{%- if form.posted_successfully? -%}<p class="rx-ok" role="status">Pedido recebido! A Rumera responde no seu e-mail em até 1 dia útil.</p>{%- else -%}
+<input type="hidden" name="contact[tags]" value="site-canal,canal-page"><input type="hidden" name="contact[Assunto]" value="Site para canal do YouTube">
+<div class="rx-rxc-g"><label for="cn-nome">Seu nome<input id="cn-nome" type="text" name="contact[name]" autocomplete="name" required></label><label for="cn-mail">Seu e-mail<input id="cn-mail" type="email" name="contact[email]" autocomplete="email" required></label><label class="rx-full" for="cn-canal">Link do seu canal<input id="cn-canal" type="url" pattern="https?://(www\.|m\.)?(youtube\.com|youtu\.be)/.+" name="contact[Canal]" placeholder="https://www.youtube.com/@seucanal" title="Cole o link do seu canal no YouTube (youtube.com/...)" required></label><label class="rx-full" for="cn-msg">O que você quer no site (opcional)<textarea id="cn-msg" name="contact[body]" rows="2" placeholder="Ex.: página por série, legendas em inglês, área para anúncios."></textarea></label><button class="rx-btn rx-btn-lime rx-full" type="submit">Pedir orçamento <span class="rx-ar">→</span></button></div>
+{%- if form.errors -%}<p class="rx-ok" role="alert">Confira os campos e tente de novo.</p>{%- endif -%}
+{%- endif -%}
+{%- endform -%}
+<div class="rx-rxc-n"><span>Sem custo e sem compromisso</span><span>Resposta em 1 dia útil</span></div></div>
+</div></section>
+
+<section class="rx-sec"><div class="rx-w">
+<div data-rx><span class="rx-k">Para quem é</span><h2 class="rx-h2">Seu canal merece uma casa<br>fora do YouTube.</h2></div>
+<ul class="rx-cn-chips" data-rx><li>Games</li><li>Culinária</li><li>Educação</li><li>Música</li><li>Podcast</li><li>Vlog</li><li>Novelas e séries</li></ul>
+<div class="rx-pb-g">
+<div class="rx-pb" data-rx><span class="rx-n">01</span><h3>Seus vídeos, do seu jeito</h3><p>No YouTube, o algoritmo decide o que aparece. No seu site, você organiza por série, tema ou temporada.</p></div>
+<div class="rx-pb" data-rx><span class="rx-n">02</span><h3>Público de outros países</h3><p>Legendas em outros idiomas abrem o canal para quem não fala português.</p></div>
+<div class="rx-pb" data-rx><span class="rx-n">03</span><h3>Mais uma fonte de receita</h3><p>Espaços para anúncios no site somam ao que o canal já ganha no YouTube.</p></div>
+</div></div></section>
+
+<section class="rx-sec" style="padding-top:0"><div class="rx-w">
+<div class="rx-head" data-rx><div><span class="rx-k">O que você recebe</span><h2 class="rx-h2">Um site com cara<br>de plataforma de streaming.</h2></div><p class="rx-lead" style="max-width:380px">Feito para o seu canal, com a sua marca, funcionando no celular e no computador.</p></div>
+<ul class="rx-ig" aria-label="O que entra no site do canal">
+<li class="rx-ig-t hot" data-rx><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 3 8l9 5 9-5z"/><path d="m3 13 9 5 9-5"/></svg><span>Sua marca</span><small>nome, cores e logo do canal no site inteiro</small></li>
+<li class="rx-ig-t" data-rx><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3z"/></svg><span>Página para cada vídeo</span><small>com descrição, para o Google encontrar</small></li>
+<li class="rx-ig-t" data-rx><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 11h4M7 15h7M14 11h3"/></svg><span>Legendas em outros idiomas</span><small>para alcançar público de fora</small></li>
+<li class="rx-ig-t" data-rx><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 14h8"/></svg><span>Espaços para anúncios</span><small>mais uma fonte de receita</small></li>
+</ul>
+</div></section>
+
+<section class="rx-sec rx-dark" id="case"><div class="rx-w">
+<div data-rx><span class="rx-k">Exemplo no ar</span><h2 class="rx-h2">REDE VIRTUAL:<br>uma emissora online feita pela Rumera.</h2></div>
+<div class="rx-cn-case">
+<div class="rx-cn-shots" data-rx><img class="d" src="{{ 'rede-virtual-home.jpg' | file_url }}" alt="Página inicial do site da REDE VIRTUAL com destaque para uma novela" width="1200" height="667" loading="lazy"><img class="m" src="{{ 'rede-virtual-mobile-mock.webp' | file_url }}" alt="Site da REDE VIRTUAL no celular" width="608" height="1059" loading="lazy"></div>
+<div data-rx><p class="rx-lead">A REDE VIRTUAL publica novelas, séries, filmes e músicas criados com inteligência artificial no YouTube. O site reúne tudo como uma plataforma de streaming.</p>
+<ul><li>Página para cada novela, série e filme</li><li>Destaques e "Top 5" na página inicial</li><li>App para instalar no celular</li><li>Área de membros com avatar, quiz e avaliações</li><li>Formulários de contato e de novos autores</li></ul>
+<a class="rx-btn rx-btn-lime" href="https://redevirtualia.com.br/" target="_blank" rel="noopener">Ver o site no ar <span class="rx-ar">↗</span></a></div>
+</div>
+<p class="rx-lead" style="margin-top:56px;font-size:15px;max-width:640px">Recursos como app, área de membros e quiz são combinados no orçamento, conforme o que o seu canal precisa.</p>
+</div></section>
+
+<section class="rx-sec rx-pk" id="precos"><div class="rx-w">
+<div class="rx-head" data-rx><div><span class="rx-k">Preço</span><h2 class="rx-h2">Preço claro,<br>sem mensalidade obrigatória.</h2></div><p class="rx-lead" style="max-width:420px">Você paga a criação uma vez. Depois, só as atualizações que pedir.</p></div>
+<div class="rx-cn-price">
+<article class="rx-p rx-hot" data-rx><span class="rx-chip" style="background:rgba(142,182,72,.2);color:#F7F6F1">Criação</span><h3>Site do seu canal</h3><p class="rx-p-for"><span>Para quando</span>você quer o canal num site com a sua marca.</p><div class="rx-pr"><small style="font-size:16px;font-weight:600">a partir de </small>R$ 5.000</div><ul><li>Site com a sua marca</li><li>Página para cada vídeo</li><li>Legendas em outros idiomas</li><li>Espaços para anúncios</li></ul><div class="rx-act"><a class="rx-btn rx-btn-lime" href="#orcamento">Pedir orçamento</a><a class="rx-dt" href="{{ wa }}" target="_blank" rel="noopener" style="color:var(--rx-gl)">WhatsApp</a></div></article>
+<article class="rx-p" data-rx><span class="rx-chip">Depois do site no ar</span><h3>Atualização</h3><p class="rx-p-for"><span>Para quando</span>você quer mudar ou incluir algo no site.</p><div class="rx-pr">R$ 100<small style="font-size:16px;font-weight:600"> cada</small></div><ul><li>Você pede só quando precisar</li><li>O que entra em cada atualização é combinado antes</li></ul><div class="rx-act"><a class="rx-btn rx-btn-dark" href="{{ wa }}" target="_blank" rel="noopener">Falar no WhatsApp</a></div></article>
+</div></div></section>
+
+<section class="rx-sec" style="padding-top:0"><div class="rx-w">
+<div data-rx style="text-align:center"><span class="rx-k">Dúvidas</span><h2 class="rx-h2">Antes de começar.</h2></div>
+<div class="rx-cn-q" data-rx>
+<details><summary>Preciso ter loja Shopify?<i>+</i></summary><p>Não. O site do canal não é uma loja e não usa Shopify. Se um dia você quiser vender produtos, aí sim entram os pacotes de loja da Rumera.</p></details>
+<details><summary>Serve para qualquer tipo de canal?<i>+</i></summary><p>Sim: games, culinária, educação, música, podcast, vlog, novelas e séries. O site se adapta ao jeito que o seu canal organiza os vídeos.</p></details>
+<details><summary>O que é uma atualização de R$ 100?<i>+</i></summary><p>Cada mudança ou inclusão que você pedir depois que o site estiver no ar. Antes de começar, a Rumera combina com você o que entra em cada atualização.</p></details>
+<details><summary>O site tem mensalidade?<i>+</i></summary><p>A criação é paga uma vez. As atualizações são pagas só quando você pede. Custos de domínio e hospedagem são combinados no orçamento.</p></details>
+</div></div></section>
+
+<section class="rx-sec rx-end rx-dark"><div class="rx-w">
+<div data-rx><span class="rx-k">Próximo passo</span><h2>Leve o seu canal para um site seu.</h2><p class="rx-lead">Escolha o caminho mais confortável para você.</p></div>
+<div class="rx-paths">
+<a class="rx-path" href="#orcamento" data-rx><b>Pedir orçamento</b><span>Conte sobre o canal e receba a proposta por e-mail.</span><em>Pedir agora →</em></a>
+<a class="rx-path" href="{{ wa }}" target="_blank" rel="noopener" data-rx><b>Falar no WhatsApp</b><span>Tire dúvidas direto com a Rumera.</span><em>Abrir conversa →</em></a>
+<a class="rx-path" href="https://redevirtualia.com.br/" target="_blank" rel="noopener" data-rx><b>Ver o exemplo</b><span>O site da REDE VIRTUAL, feito pela Rumera.</span><em>Abrir o site ↗</em></a>
+</div></div></section>
+</div>
+{%- endif -%}
+{%- if request.locale.iso_code == 'en' -%}
+<footer class="rx-cnf" aria-label="Rumera Channels"><div class="rx-cnf-w">
+<div><span class="b"><i aria-hidden="true">▶</i>Rumera Channels</span><p>Streaming-style websites for YouTube channels. A Rumera project.</p></div>
+<div><h4>This page</h4><ul><li><a href="#case">Live example</a></li><li><a href="#precos">Pricing</a></li><li><a href="#orcamento">Get a quote</a></li></ul></div>
+<div><h4>Talk to us</h4><ul><li><a href="{{ wa_en }}" target="_blank" rel="noopener">WhatsApp</a></li><li>contato@rumera.com.br</li><li>Reply within 1 business day</li></ul></div>
+</div><div class="rx-cnf-bt"><span>© {{ 'now' | date: '%Y' }} Rumera Channels · RW Serviços de Tecnologia e Consultoria Ltda. · CNPJ 65.689.054/0001-51 · Jundiaí/SP, Brazil</span><ul><li><a href="{{ rt }}/policies/privacy-policy">Privacy policy</a></li><li><a href="{{ rt }}/policies/terms-of-service">Terms of service</a></li><li><a href="#shopifyReshowConsentBanner">Cookie preferences</a></li></ul></div></footer>
+{%- else -%}
+<footer class="rx-cnf" aria-label="Rumera Canais"><div class="rx-cnf-w">
+<div><span class="b"><i aria-hidden="true">▶</i>Rumera Canais</span><p>Sites com cara de streaming para canais do YouTube. Um projeto da Rumera.</p></div>
+<div><h4>Nesta página</h4><ul><li><a href="#case">Exemplo no ar</a></li><li><a href="#precos">Preço</a></li><li><a href="#orcamento">Pedir orçamento</a></li></ul></div>
+<div><h4>Fale com a gente</h4><ul><li><a href="{{ wa }}" target="_blank" rel="noopener">WhatsApp</a></li><li>contato@rumera.com.br</li><li>Resposta em até 1 dia útil</li></ul></div>
+</div><div class="rx-cnf-bt"><span>© {{ 'now' | date: '%Y' }} Rumera Canais · RW Serviços de Tecnologia e Consultoria Ltda. · CNPJ 65.689.054/0001-51 · Jundiaí/SP</span><ul><li><a href="{{ rt }}/policies/privacy-policy">Política de privacidade</a></li><li><a href="{{ rt }}/policies/terms-of-service">Termos de serviço</a></li><li><a href="#shopifyReshowConsentBanner">Preferências de cookies</a></li></ul></div></footer>
+{%- endif -%}
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Site para canal do YouTube","serviceType":"Criação de site para canal do YouTube","description":"Site com cara de streaming para canais do YouTube: marca do canal, página para cada vídeo, legendas em outros idiomas e espaços para anúncios.","provider":{"@id":"{{ shop.url }}/#org"},"areaServed":"BR","url":"{{ shop.url }}/pages/site-para-canal","offers":{% if request.locale.iso_code == 'en' %}{"@type":"Offer","priceCurrency":"USD","priceSpecification":{"@type":"PriceSpecification","minPrice":1290,"priceCurrency":"USD"}}{% else %}{"@type":"Offer","priceCurrency":"BRL","priceSpecification":{"@type":"PriceSpecification","minPrice":5000,"priceCurrency":"BRL"}}{% endif %}}</script>

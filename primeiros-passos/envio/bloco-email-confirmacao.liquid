@@ -1,0 +1,66 @@
+{% comment %}
+  RUMERA · Bloco "Comece por aqui" para o e-mail de Confirmação do pedido (versão resumida dos guias)
+  Onde colar: Shopify › Configurações › Notificações › Notificações para clientes › Confirmação do pedido › Editar código
+  Posição: logo depois do parágrafo de agradecimento, antes do resumo do pedido.
+  Links dos PDFs (Conteúdo › Arquivos) já preenchidos.
+  Só aparece em pedidos em português (os guias ainda não têm versão em inglês).
+{% endcomment %}
+{% assign rx_pt = true %}{% if customer.locale and customer.locale contains 'en' %}{% assign rx_pt = false %}{% endif %}
+{% if rx_pt %}
+<table style="width:100%;border-collapse:collapse;margin:24px 0 8px;font-family:Arial,Helvetica,sans-serif">
+<tr><td style="background:#F7F6F1;border:1px solid #DCE3D3;border-radius:12px;padding:24px">
+
+  <p style="margin:0 0 6px;font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#4f7d1c">Comece por aqui · uns 15 minutos</p>
+  <h2 style="margin:0 0 8px;font-size:22px;line-height:1.25;color:#0E3B2E">Seu projeto começa quando você libera os acessos.</h2>
+  <p style="margin:0 0 20px;font-size:15px;line-height:1.5;color:#55665C">Siga os passos abaixo. <b style="color:#0E3B2E">Nenhuma senha é pedida.</b> O prazo do projeto começa a contar quando os acessos chegam.</p>
+
+  <!-- PARTE 1: SHOPIFY -->
+  <p style="margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#0E3B2E">Parte 1 · Shopify (todo mundo faz)</p>
+  <table style="width:100%;border-collapse:collapse;margin:0 0 8px">
+    <tr>
+      <td style="width:34px;vertical-align:top;padding:0 10px 14px 0"><div style="width:28px;height:28px;line-height:28px;border-radius:14px;background:#FF7A45;color:#fff;text-align:center;font-weight:700;font-size:14px">1</div></td>
+      <td style="vertical-align:top;padding:0 0 14px;font-size:15px;line-height:1.5;color:#0E3B2E">
+        <b>Copie o seu código de 4 números e mande agora pra gente.</b><br>
+        <span style="color:#55665C">No painel da Shopify: <b style="color:#0E3B2E">⚙ Configurações › Usuários › Segurança</b>. Desça até <b style="color:#0E3B2E">Colaboradores</b> e copie os 4 números. Mande no WhatsApp <b style="color:#0E3B2E">(11) 99535-9553</b>.</span>
+      </td>
+    </tr>
+    <tr>
+      <td style="width:34px;vertical-align:top;padding:0 10px 4px 0"><div style="width:28px;height:28px;line-height:28px;border-radius:14px;background:#FF7A45;color:#fff;text-align:center;font-weight:700;font-size:14px">2</div></td>
+      <td style="vertical-align:top;padding:0 0 4px;font-size:15px;line-height:1.5;color:#0E3B2E">
+        <b>Aceite o pedido da Rumera, quando chegar o e-mail.</b><br>
+        <span style="color:#55665C">Chega um e-mail da Shopify: <i>“Solicitação de acesso à loja de Rumera”</i>. Clique em <b style="color:#0E3B2E">Ver solicitação</b>, confira as permissões e clique em <b style="color:#0E3B2E">Aceitar</b>.</span><br>
+        <span style="display:inline-block;margin-top:6px;font-size:13px;color:#4f7d1c">✓ Pode liberar: loja virtual, produtos, arquivos, descontos, relatórios, apps, checkout e eventos do cliente.</span><br>
+        <span style="display:inline-block;font-size:13px;color:#a43d1a">✕ A gente não pede: financeiro, pagamentos nem dados dos seus clientes.</span>
+      </td>
+    </tr>
+  </table>
+
+  <!-- PARTE 2: ESCOLHA O SEU CASO -->
+  <p style="margin:18px 0 10px;font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#0E3B2E">Parte 2 · Google Analytics e Clarity (escolha o seu caso)</p>
+
+  <table style="width:100%;border-collapse:collapse;margin:0 0 12px">
+    <tr><td style="background:#ffffff;border:1px solid #DCE3D3;border-radius:10px;padding:16px">
+      <p style="margin:0 0 8px;font-size:15px;font-weight:700;color:#0E3B2E">A) Já tenho Google Analytics e Clarity</p>
+      <p style="margin:0 0 8px;font-size:14px;line-height:1.5;color:#55665C"><b style="color:#0E3B2E">3. Google Analytics:</b> em analytics.google.com, clique em <b style="color:#0E3B2E">⚙ Administrador › Gerenciamento de acesso à propriedade › + azul › Adicionar usuários</b>. Escreva <b style="color:#0E3B2E">contato@rumera.com.br</b>, marque a bolinha <b style="color:#0E3B2E">Editor</b> e clique em <b style="color:#0E3B2E">Adicionar</b>.</p>
+      <p style="margin:0;font-size:14px;line-height:1.5;color:#55665C"><b style="color:#0E3B2E">4. Clarity:</b> em clarity.microsoft.com, clique no ícone de bonequinhos <b style="color:#0E3B2E">👥 Equipe › Adicionar membro de equipe</b>. Escreva <b style="color:#0E3B2E">contato@rumera.com.br</b>, troque a função para <b style="color:#0E3B2E">Admin</b> e clique em <b style="color:#0E3B2E">Adicionar</b>. (Vai aparecer “Pendente” até a gente aceitar. É normal.)</p>
+    </td></tr>
+  </table>
+
+  <table style="width:100%;border-collapse:collapse;margin:0 0 4px">
+    <tr><td style="background:#0E3B2E;border-radius:10px;padding:16px">
+      <p style="margin:0 0 8px;font-size:15px;font-weight:700;color:#B9DA7E">B) Ainda não tenho (ou não sei)</p>
+      <p style="margin:0;font-size:14px;line-height:1.5;color:#D9E1CE"><b style="color:#ffffff">3. Mande pra gente um e-mail da loja</b> que entre no Google (de preferência um e-mail geral, como marketing@sualoja.com.br, e não o pessoal de alguém da equipe). A gente cria o Google Analytics e o Clarity, liga na sua loja e coloca esse e-mail como <b style="color:#ffffff">Administrador</b>. Depois você só abre os convites que chegarem.</p>
+    </td></tr>
+  </table>
+
+  <!-- FECHAMENTO -->
+  <p style="margin:20px 0 8px;font-size:15px;line-height:1.5;color:#0E3B2E"><b>Terminou? Manda no WhatsApp:</b> <i>“Acessos liberados!”</i> Em até 1 dia útil a gente confirma e marca a primeira conversa.</p>
+  <p style="margin:0 0 6px;font-size:13px;line-height:1.5;color:#55665C">Quer ver com prints de cada clique? Abra o guia completo:</p>
+  <p style="margin:0;font-size:14px;line-height:1.8">
+    <a href="https://cdn.shopify.com/s/files/1/0800/5281/3929/files/Rumera-Primeiros-passos-ja-tenho-GA4-e-Clarity.pdf" style="color:#0E3B2E;font-weight:700">📄 Guia A · Já tenho (PDF)</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://cdn.shopify.com/s/files/1/0800/5281/3929/files/Rumera-Primeiros-passos-ainda-nao-tenho-GA4-e-Clarity.pdf" style="color:#0E3B2E;font-weight:700">📄 Guia B · Ainda não tenho (PDF)</a>
+  </p>
+  <p style="margin:16px 0 0;font-size:12px;line-height:1.5;color:#55665C;border-top:1px solid #DCE3D3;padding-top:12px">Nada vai ao ar sem o seu ok · Você pode tirar nosso acesso a qualquer momento · No fim do projeto, a gente sai e avisa por escrito.</p>
+
+</td></tr>
+</table>
+{% endif %}

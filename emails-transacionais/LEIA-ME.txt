@@ -1,0 +1,43 @@
+E-mails transacionais da Rumera (serviço: sem frete, sem entrega física)
+
+Banners (1200x400), também em Shopify > Conteúdo > Arquivos:
+- rumera-email-pedido-recebido.jpg     -> confirmação de pedido com pagamento pendente (ex.: Pix aguardando)
+- rumera-email-pagamento-aprovado.jpg  -> confirmação de pedido já pago
+- rumera-email-projeto-entregue.jpg    -> e-mail disparado quando o pedido é marcado como "processado" (fim do projeto)
+
+Modelos prontos para colar (Configurações > Notificações > Notificações ao cliente > Editar código):
+- modelo-confirmacao-pedido.liquid -> "Confirmação do pedido"
+- modelo-projeto-entregue.liquid   -> "Confirmação de envio"
+  Assunto sugerido: Pedido {{ name }}: projeto entregue
+
+Status em 12/11/2026: a Shopify recusa salvar ("Shop is not eligible to edit email templates") por ser loja nova.
+Tentar de novo depois das primeiras vendas.
+
+ATUALIZAÇÃO 13/11/2026: "Confirmação do pedido" PUBLICADA na Shopify (a loja já pode editar e-mails).
+- Arquivo publicado: confirmacao-pedido-FINAL.liquid (= modelo-confirmacao-pedido + bloco "Comece por aqui").
+- O bloco "Comece por aqui" (passo a passo resumido + links dos 2 guias em PDF) só aparece quando o pagamento está aprovado
+  e em pedidos em português. Com Pix pendente, aparece só o banner "Pedido recebido".
+- Guias em PDF: Shopify > Conteúdo > Arquivos (Rumera-Primeiros-passos-*.pdf).
+- PENDENTE: o banner "pagamento-aprovado" diz "O briefing chega no seu e-mail em até 1 dia útil" -> trocar o texto da arte
+  para algo como "Os primeiros passos estão logo abaixo". "Confirmação de envio" (projeto entregue) ainda não publicado.
+
+--- Versão em inglês (13/11/2026) ---
+confirmacao-pedido-FINAL-EN.liquid = "Order confirmation" em inglês, PUBLICADO.
+Onde fica: Shopify › Notificações › Confirmação do pedido › botão "Translate" (app Translate & Adapt, coluna English).
+"Editar código" edita só a versão em português.
+Diferenças: cabeçalho em texto (os banners têm texto em PT), sem links dos PDFs (guias só em PT), WhatsApp em formato internacional.
+Para colar: LANG=en_US.UTF-8 pbcopy < arquivo (sem o LANG, os símbolos · › ⚙ quebram).
+
+13/11 v3: Duties só aparece se > 0; "Endereço de faturamento" virou "Cliente" (só nome e empresa). PT SHA 2ac53753af6a5124, publicado e conferido. EN publicado via Translate.
+
+--- Projeto entregue (13/11/2026) PUBLICADO ---
+Shopify: Notificações › "Shipping confirmation" (dispara quando o pedido é marcado como processado/fulfilled).
+PT: projeto-entregue-FINAL.liquid (SHA a8a79f3eae24850c) · assunto "Seu projeto Rumera foi entregue ({{ name }})".
+EN: projeto-entregue-FINAL-EN.liquid via Translate · assunto "Your Rumera project is delivered ({{ name }})".
+Conteúdo: banner, "O que acontece agora" (acessos removidos, leitura em 30 dias, pedido de depoimento), CTA Conversão Contínua. Rastreio e data de entrega desligados.
+Use "Marcar como processado" SEM rastreio para disparar.
+
+--- Raio-X automático (14/11/2026) ---
+raiox-resposta-PT.html / raiox-resposta-EN.html = e-mails do Shopify Messaging ("Code your own"), ligados ao Flow "Raio-X: resposta automática ao cliente (PT/EN)".
+
+14/11: banner pagamento-aprovado atualizado (subtítulo "Libere os acessos e o projeto começa. Veja abaixo."); template PT com ?v=20261114. Aviso do Raio-X vai para renatarottalopes@gmail.com.

@@ -1,0 +1,148 @@
+{%- comment -%} Rumera · Home em dois modos (17/11/2026). part: 'init' (CSS dos modos + lê ?loja=nao antes de pintar), 'top' (Para quem é, O que recebe, Como funciona, Preços) e 'end' (Dúvidas e Próximo passo). Conteúdo espelha a página /pages/loja-do-zero: ao mudar lá, mudar aqui também. {%- endcomment -%}
+{%- assign en = false -%}{%- if request.locale.iso_code == 'en' -%}{%- assign en = true -%}{%- endif -%}
+{%- assign rt = routes.root_url -%}{%- if rt == '/' -%}{%- assign rt = '' -%}{%- endif -%}
+{%- case part -%}
+{%- when 'init' -%}
+<script>(function(){try{var q=new URLSearchParams(location.search).get('loja'),s=null;try{s=sessionStorage.getItem('rxModo')}catch(e){}if(q==='nao'||(q!=='tem'&&s==='nao'))document.documentElement.classList.add('rx-nao')}catch(e){}})();</script>
+<style>
+html.rx-nao [data-m="tem"],html:not(.rx-nao) [data-m="nao"]{display:none!important}
+html.rx-nao .rx-mswap,html:not(.rx-nao) .rx-mswap{animation:rxMs .45s ease both}
+@keyframes rxMs{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.rx-mswap{animation:none!important}}
+.rx-sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media(min-width:1081px){.rx-steps.rx-steps8{grid-template-columns:repeat(8,minmax(0,1fr))}.rx-pk-g.rx-pk3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.rx-lz-inc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:48px}
+.rx-lz-inc>div{background:#fff;border:1px solid var(--rx-ln);border-radius:var(--rx-r);padding:26px}
+.rx-lz-inc h3{margin:0 0 12px;font-size:18px}
+.rx-lz-inc ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.rx-lz-inc li{position:relative;padding-left:26px;line-height:1.45}
+.rx-lz-inc .in li:before{content:"✓";position:absolute;left:0;color:#4f7d1c;font-weight:700}
+.rx-lz-inc .out li:before{content:"–";position:absolute;left:4px;color:rgba(14,59,46,.45);font-weight:700}
+.rx-lz-q{max-width:820px;margin:40px auto 0;display:grid;gap:10px}
+.rx-lz-q details{background:#fff;border:1px solid var(--rx-ln);border-radius:16px;padding:16px 20px}
+.rx-lz-q summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.rx-lz-q summary::-webkit-details-marker{display:none}
+.rx-lz-q details[open] summary i{transform:rotate(45deg)}
+.rx-lz-q summary i{font-style:normal;transition:transform .2s}
+.rx-lz-q p{margin:10px 0 0;line-height:1.55}
+@media(max-width:700px){.rx-lz-inc{grid-template-columns:minmax(0,1fr)}}
+</style>
+<p class="rx-sr" aria-live="polite" id="rx-modo-msg"></p>
+{%- when 'top' -%}
+<div data-m="nao">
+{%- if en -%}
+<section class="rx-sec"><div class="rx-w">
+<div data-rx><span class="rx-k">Who it's for</span><h2 class="rx-h2">You already sell.<br>Now sell on your own store.</h2></div>
+<div class="rx-pb-g">
+<div class="rx-pb" data-rx><span class="rx-n">01</span><h3>Instagram or WhatsApp</h3><p>Orders get lost in DMs, payments are manual and every sale depends on you answering in time.</p></div>
+<div class="rx-pb" data-rx><span class="rx-n">02</span><h3>Marketplace</h3><p>You sell, but the margin and the customer belong to the platform. Your own store gives you both back.</p></div>
+<div class="rx-pb" data-rx><span class="rx-n">03</span><h3>Physical store</h3><p>Customers ask to buy from far away. A store with Pix, card and shipping opens that door.</p></div>
+</div></div></section>
+<section class="rx-sec" style="padding-top:0"><div class="rx-w">
+<div class="rx-head" data-rx><div><span class="rx-k">What you get</span><h2 class="rx-h2">A store that sells,<br>not just a pretty one.</h2></div><p class="rx-lead" style="max-width:420px">Conversion patterns tested on real stores are built in from day one: visible free shipping, social proof, clear returns and WhatsApp.</p></div>
+<div class="rx-lz-inc">
+<div class="in" data-rx><h3>Included</h3><ul><li>Shopify store set up in your name, with your domain</li><li>Theme with your brand: home, collections, product page and cart</li><li>About, FAQ, Contact, Returns, Privacy and Terms pages</li><li>Up to 20 products listed, with photos and descriptions</li><li>Pix and card payments, shipping and order emails</li><li>Google Analytics, Clarity and Search Console ready at launch</li><li>A real test purchase, then refunded</li><li>1-hour training, a 30-day plan and 7 days of adjustments</li></ul></div>
+<div class="out" data-rx><h3>Not included</h3><ul><li>Shopify subscription, paid apps and domain (you pay them directly)</li><li>Product photos and content production</li><li>More than 20 products (extra batches of 10)</li><li>ERP, marketplace or external stock integrations</li><li>Ads and social media management</li><li>Stores on platforms other than Shopify</li></ul></div>
+</div></div></section>
+<section class="rx-sec rx-tr rx-dark" id="como-zero"><div class="rx-w">
+<div class="rx-tr-top" data-rx><div><span class="rx-k">How it works</span><h2 class="rx-h2">From blueprint to launch,<br>with only 2 meetings.</h2><p class="rx-lead">The store stays password-protected until the real test purchase passes. Everything else you approve by message.</p></div><div class="rx-big">10<small>business days</small></div></div>
+<div class="rx-steps rx-steps8" data-rx>
+<div class="rx-st"><small>Before</small><h3>Preparation</h3><p>Product sheet, photos and access.</p></div>
+<div class="rx-st"><small>Day 1</small><h3>Foundation</h3><p>Store, domain, market and email.</p></div>
+<div class="rx-st rx-meet"><small>Days 2–3</small><h3>Planning</h3><p>Menu, offer and pages.</p><span class="rx-mt">Meeting 1</span></div>
+<div class="rx-st"><small>Days 4–5</small><h3>Brand</h3><p>Only in the + Brand package.</p></div>
+<div class="rx-st"><small>Days 6–7</small><h3>Build</h3><p>Storefront and products.</p></div>
+<div class="rx-st"><small>Day 8</small><h3>Operations</h3><p>Payments, shipping, tracking.</p></div>
+<div class="rx-st"><small>Day 9</small><h3>Quality</h3><p>Real purchase, mobile tests.</p></div>
+<div class="rx-st rx-meet"><small>Day 10</small><h3>Launch</h3><p>Training and 30-day plan.</p><span class="rx-mt">Meeting 2</span></div>
+</div></div></section>
+<section class="rx-sec rx-pk" id="precos"><div class="rx-w">
+<div class="rx-head" data-rx><div><span class="rx-k">Pricing</span><h2 class="rx-h2">Pick the path to<br>your first online sale.</h2></div><p class="rx-lead" style="max-width:420px">Fixed price, timeline and deliverables. Prices in US dollars, paid through a secure invoice. Not sure? <a href="{{ rt }}/pages/contato#agenda">Book 30 minutes</a>.</p></div>
+<div class="rx-pk-g rx-pk3">
+<article class="rx-p" data-rx><span class="rx-chip">3 business days</span><h3>Store Planning</h3><p class="rx-p-for"><span>Best when</span>you want the blueprint before deciding.</p><div class="rx-pr">$490</div><ul><li>Categories, menu and pages</li><li>Offer: price, free shipping, bundles</li><li>Brand direction and monthly cost</li></ul><p class="rx-p-end"><span>Credit</span>100% toward a store package if you sign within 30 days.</p><div class="rx-act"><a class="rx-btn rx-btn-dark" href="{{ rt }}/pages/contato?pacote=planejamento#form">Request invoice</a><a class="rx-dt" href="{{ rt }}/products/planejamento-da-loja">See details</a></div></article>
+<article class="rx-p" data-rx><span class="rx-chip">7 business days</span><h3>Store from Scratch</h3><p class="rx-p-for"><span>Best when</span>you already have a logo and colors.</p><div class="rx-pr">$1,790</div><ul><li>Store with your brand, up to 20 products</li><li>Pix, card, shipping and order emails</li><li>Analytics and Clarity from day one</li></ul><p class="rx-p-end"><span>In the end, you have</span>your store open, tested with a real purchase.</p><div class="rx-act"><a class="rx-btn rx-btn-dark" href="{{ rt }}/pages/contato?pacote=lojazero#form">Request invoice</a><a class="rx-dt" href="{{ rt }}/products/loja-do-zero">See details</a></div></article>
+<article class="rx-p rx-hot" data-rx><span class="rx-badge">Recommended</span><span class="rx-chip" style="background:rgba(142,182,72,.2);color:#F7F6F1">10 business days</span><h3>Store from Scratch + Brand</h3><p class="rx-p-for"><span>Best when</span>you don't have a brand yet.</p><div class="rx-pr">$2,490</div><ul><li>Everything in Store from Scratch</li><li>Positioning, simple logo, colors, type and voice</li><li>Brand applied across the whole store</li></ul><p class="rx-p-end"><span>In the end, you have</span>brand and store born together, ready to sell.</p><div class="rx-act"><a class="rx-btn rx-btn-lime" href="{{ rt }}/pages/contato?pacote=lojazeromarca#form">Request invoice</a><a class="rx-dt" href="{{ rt }}/products/loja-do-zero-marca">See details</a></div></article>
+</div>
+<p class="rx-swipe" aria-hidden="true">Swipe to see all 3 options →</p>
+<div class="rx-note"><span>✓ 7 days of adjustments after launch</span><span>✓ Free store X-ray on day 30</span><span>✓ Extra batch of 10 products: $110</span></div>
+</div></section>
+
+{%- else -%}
+<section class="rx-sec"><div class="rx-w">
+<div data-rx><span class="rx-k">Para quem é</span><h2 class="rx-h2">Você já vende.<br>Agora venda na sua loja.</h2></div>
+<div class="rx-pb-g">
+<div class="rx-pb" data-rx><span class="rx-n">01</span><h3>Instagram ou WhatsApp</h3><p>Pedido se perde no direct, o pagamento é manual e cada venda depende de você responder a tempo.</p></div>
+<div class="rx-pb" data-rx><span class="rx-n">02</span><h3>Marketplace</h3><p>Você vende, mas a margem e a cliente são da plataforma. A loja própria devolve as duas.</p></div>
+<div class="rx-pb" data-rx><span class="rx-n">03</span><h3>Loja física</h3><p>Cliente pede para comprar de longe. Uma loja com Pix, cartão e frete abre essa porta.</p></div>
+</div></div></section>
+<section class="rx-sec" style="padding-top:0"><div class="rx-w">
+<div class="rx-head" data-rx><div><span class="rx-k">O que você recebe</span><h2 class="rx-h2">Loja que vende,<br>não só loja bonita.</h2></div><p class="rx-lead" style="max-width:420px">Os padrões de conversão testados em lojas reais entram desde o primeiro dia: frete grátis visível, prova social, troca clara e WhatsApp.</p></div>
+<div class="rx-lz-inc">
+<div class="in" data-rx><h3>Entra</h3><ul><li>Loja Shopify no seu nome, com o seu domínio</li><li>Tema com a sua marca: início, coleções, produto e sacola</li><li>Páginas Sobre, Dúvidas, Contato, Trocas, Privacidade e Termos</li><li>Até 20 produtos cadastrados, com fotos e descrição</li><li>Pagamento com Pix e cartão, frete e e-mails de pedido</li><li>Google Analytics, Clarity e Search Console prontos no lançamento</li><li>Uma compra real de teste, depois estornada</li><li>Treinamento de 1 hora, plano de 30 dias e 7 dias de ajustes</li></ul></div>
+<div class="out" data-rx><h3>Não entra</h3><ul><li>Mensalidade da Shopify, apps pagos e domínio (você paga direto)</li><li>Fotos de produto e produção de conteúdo</li><li>Mais de 20 produtos (lote extra de 10)</li><li>Integração com ERP, marketplace ou estoque externo</li><li>Gestão de anúncios e redes sociais</li><li>Loja em outra plataforma que não seja Shopify</li></ul></div>
+</div></div></section>
+<section class="rx-sec rx-tr rx-dark" id="como-zero"><div class="rx-w">
+<div class="rx-tr-top" data-rx><div><span class="rx-k">Como funciona</span><h2 class="rx-h2">Da planta ao lançamento,<br>com só 2 reuniões.</h2><p class="rx-lead">A loja fica fechada com senha até a compra real de teste passar. O resto você aprova por mensagem.</p></div><div class="rx-big">10<small>dias úteis</small></div></div>
+<div class="rx-steps rx-steps8" data-rx>
+<div class="rx-st"><small>Antes</small><h3>Preparação</h3><p>Planilha, fotos e acessos.</p></div>
+<div class="rx-st"><small>Dia 1</small><h3>Fundação</h3><p>Loja, domínio, mercado e e-mail.</p></div>
+<div class="rx-st rx-meet"><small>Dias 2 e 3</small><h3>Planejamento</h3><p>Menu, oferta e páginas.</p><span class="rx-mt">Reunião 1</span></div>
+<div class="rx-st"><small>Dias 4 e 5</small><h3>Marca</h3><p>Só no pacote + Marca.</p></div>
+<div class="rx-st"><small>Dias 6 e 7</small><h3>Construção</h3><p>Vitrine e produtos.</p></div>
+<div class="rx-st"><small>Dia 8</small><h3>Operação</h3><p>Pix, frete e medição.</p></div>
+<div class="rx-st"><small>Dia 9</small><h3>Qualidade</h3><p>Compra real e celular.</p></div>
+<div class="rx-st rx-meet"><small>Dia 10</small><h3>Lançamento</h3><p>Treinamento e plano de 30 dias.</p><span class="rx-mt">Reunião 2</span></div>
+</div></div></section>
+<section class="rx-sec rx-pk" id="precos"><div class="rx-w">
+<div class="rx-head" data-rx><div><span class="rx-k">Preços</span><h2 class="rx-h2">Qual caminho leva<br>à sua primeira venda online?</h2></div><p class="rx-lead" style="max-width:420px">Preço, prazo e entrega fechados. Pix ou cartão parcelado. Na dúvida, <a href="{{ rt }}/pages/contato#agenda">marque 30 minutos</a>.</p></div>
+<div class="rx-pk-g rx-pk3">
+{%- assign p = all_products['planejamento-da-loja'] -%}{%- assign prn = p.price | plus: 0 -%}
+<article class="rx-p" data-rx><span class="rx-chip">3 dias úteis</span><h3>Planejamento da loja</h3><p class="rx-p-for"><span>Para quando</span>você quer a planta antes de decidir.</p><div class="rx-pr">{% if prn > 0 %}{{ p.price | money_without_trailing_zeros }}{% else %}R$ 1.900{% endif %}</div><ul><li>Categorias, menu e páginas</li><li>Oferta: preço, frete grátis e kits</li><li>Direção de marca e custo mensal</li></ul><p class="rx-p-end"><span>Crédito</span>de 100% num pacote de loja se fechar em 30 dias.</p><div class="rx-act"><a class="rx-btn rx-btn-dark" href="{% if prn > 0 %}/cart/add?id={{ p.selected_or_first_available_variant.id }}&quantity=1{% else %}{{ rt }}/pages/contato{% endif %}">Contratar</a><a class="rx-dt" href="{{ rt }}/products/planejamento-da-loja">Ver detalhes</a></div></article>
+{%- assign p = all_products['loja-do-zero'] -%}{%- assign prn = p.price | plus: 0 -%}
+<article class="rx-p" data-rx><span class="rx-chip">7 dias úteis</span><h3>Loja do Zero</h3><p class="rx-p-for"><span>Para quando</span>você já tem logo e cores.</p><div class="rx-pr">{% if prn > 0 %}{{ p.price | money_without_trailing_zeros }}{% else %}R$ 6.900{% endif %}</div><ul><li>Loja com a sua marca, até 20 produtos</li><li>Pix, cartão, frete e e-mails de pedido</li><li>Analytics e Clarity desde o primeiro dia</li></ul><p class="rx-p-end"><span>No fim, você tem</span>a loja aberta, testada com uma compra real.</p><div class="rx-act"><a class="rx-btn rx-btn-dark" href="{% if prn > 0 %}/cart/add?id={{ p.selected_or_first_available_variant.id }}&quantity=1{% else %}{{ rt }}/pages/contato{% endif %}">Contratar</a><a class="rx-dt" href="{{ rt }}/products/loja-do-zero">Ver detalhes</a></div></article>
+{%- assign p = all_products['loja-do-zero-marca'] -%}{%- assign prn = p.price | plus: 0 -%}
+<article class="rx-p rx-hot" data-rx><span class="rx-badge">Recomendado</span><span class="rx-chip" style="background:rgba(142,182,72,.2);color:#F7F6F1">10 dias úteis</span><h3>Loja do Zero + Marca</h3><p class="rx-p-for"><span>Para quando</span>você ainda não tem marca.</p><div class="rx-pr">{% if prn > 0 %}{{ p.price | money_without_trailing_zeros }}{% else %}R$ 9.900{% endif %}</div><ul><li>Tudo da Loja do Zero</li><li>Posicionamento, logo simples, cores, letras e voz</li><li>Marca aplicada na loja inteira</li></ul><p class="rx-p-end"><span>No fim, você tem</span>marca e loja nascendo juntas, prontas para vender.</p><div class="rx-act"><a class="rx-btn rx-btn-lime" href="{% if prn > 0 %}/cart/add?id={{ p.selected_or_first_available_variant.id }}&quantity=1{% else %}{{ rt }}/pages/contato{% endif %}">Contratar</a><a class="rx-dt" href="{{ rt }}/products/loja-do-zero-marca">Ver detalhes</a></div></article>
+</div>
+<p class="rx-swipe" aria-hidden="true">Arraste para ver as 3 opções →</p>
+<div class="rx-note"><span>✓ 7 dias de ajustes depois do lançamento</span><span>✓ Raio-X grátis da loja nova no dia 30</span><span>✓ Lote extra de 10 produtos: R$ 400</span></div>
+</div></section>
+
+{%- endif -%}
+</div>
+{%- when 'end' -%}
+<div data-m="nao">
+{%- if en -%}
+<section class="rx-sec" id="duvidas-zero" style="padding-top:0"><div class="rx-w">
+<div data-rx style="text-align:center"><span class="rx-k">Questions</span><h2 class="rx-h2">Before you start.</h2></div>
+<div class="rx-lz-q" data-rx>
+<details><summary>How much does it cost to keep the store running?<i>+</i></summary><p>You pay Shopify's monthly plan, the payment provider's fee on each sale and the domain directly. Your free store plan lists these costs for your case. After launch, Rumera is optional.</p></details>
+<details><summary>Whose name is the store in?<i>+</i></summary><p>Yours. The account, domain and payments are in your name. Rumera joins as a collaborator and leaves at the end.</p></details>
+<details><summary>When does the timeline start?<i>+</i></summary><p>When the product sheet, photos and access are complete. Missing material or late approvals push the launch by the same number of days.</p></details>
+<details><summary>I don't have a brand yet. Is that a problem?<i>+</i></summary><p>No. Store from Scratch + Brand creates positioning, a simple logo, colors, type and voice together with the store.</p></details>
+</div></div></section>
+<section class="rx-sec rx-end rx-dark"><div class="rx-w">
+<div data-rx><span class="rx-k">Next step</span><h2>Toward your first store.</h2><p class="rx-lead">Pick the path that feels right.</p></div>
+<div class="rx-paths">
+<a class="rx-path" href="#raiox-form" data-rx><b>Get the free plan</b><span>A PDF with your store structure, cost and timeline.</span><em>Request it →</em></a>
+<a class="rx-path" href="{{ rt }}/pages/contato#agenda" data-rx><b>Book a call</b><span>30 minutes, free, to understand your business.</span><em>Pick a time →</em></a>
+<a class="rx-path" href="{{ rt }}/#raiox" data-rx data-rx-set="tem"><b>Already have a Shopify store?</b><span>Get a free X-ray with 3 fixes for your best-selling page.</span><em>Go to the X-ray →</em></a>
+</div></div></section>
+{%- else -%}
+<section class="rx-sec" id="duvidas-zero" style="padding-top:0"><div class="rx-w">
+<div data-rx style="text-align:center"><span class="rx-k">Dúvidas</span><h2 class="rx-h2">Antes de começar.</h2></div>
+<div class="rx-lz-q" data-rx>
+<details><summary>Quanto custa manter a loja depois?<i>+</i></summary><p>Você paga direto a mensalidade da Shopify, a taxa do meio de pagamento em cada venda e o domínio. O Plano da sua loja grátis mostra esses custos para o seu caso. Depois do lançamento, a Rumera é opcional.</p></details>
+<details><summary>A loja fica no nome de quem?<i>+</i></summary><p>No seu. Conta, domínio e pagamentos ficam no seu nome. A Rumera entra como colaboradora e sai no fim.</p></details>
+<details><summary>Quando o prazo começa a contar?<i>+</i></summary><p>Quando a planilha de produtos, as fotos e os acessos estão completos. Material faltando ou aprovação atrasada adia o lançamento pelo mesmo número de dias.</p></details>
+<details><summary>Ainda não tenho marca. Tem problema?<i>+</i></summary><p>Não. A Loja do Zero + Marca cria posicionamento, logo simples, cores, letras e voz junto com a loja.</p></details>
+</div></div></section>
+<section class="rx-sec rx-end rx-dark"><div class="rx-w">
+<div data-rx><span class="rx-k">Próximo passo</span><h2>Rumo à sua primeira loja.</h2><p class="rx-lead">Escolha o caminho mais confortável para você.</p></div>
+<div class="rx-paths">
+<a class="rx-path" href="#raiox-form" data-rx><b>Pedir o Plano grátis</b><span>Um PDF com a estrutura, o custo e o prazo da sua loja.</span><em>Pedir agora →</em></a>
+<a class="rx-path" href="{{ rt }}/pages/contato#agenda" data-rx><b>Marcar uma conversa</b><span>30 minutos, sem custo, para entender o seu negócio.</span><em>Escolher horário →</em></a>
+<a class="rx-path" href="{{ rt }}/#raiox" data-rx data-rx-set="tem"><b>Já tem loja Shopify?</b><span>Peça o Raio-X grátis com 3 correções para a página que mais vende.</span><em>Ir para o Raio-X →</em></a>
+</div></div></section>
+{%- endif -%}
+</div>
+{%- endcase -%}
